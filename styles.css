@@ -131,10 +131,12 @@ a { color: var(--acc); }
 .btn {
   font: inherit; font-size: 0.82rem; font-weight: 700; padding: 0.42rem 0.8rem;
   border-radius: var(--radius-sm); border: 1px solid var(--bd); background: var(--alt); color: var(--tx); cursor: pointer;
-  min-block-size: 2.25rem;
+  min-block-size: 2.25rem; transition: transform 80ms ease, filter 120ms ease, opacity 120ms ease;
 }
 .btn-primary { background: var(--acc); color: var(--surf); border-color: var(--acc); }
-.btn:hover { filter: brightness(1.06); }
+.btn:hover:not(:disabled) { filter: brightness(1.06); }
+.btn:active:not(:disabled) { transform: translateY(1px); }
+.btn:disabled { opacity: 0.65; cursor: progress; }
 
 /* Stack & Zones */
 .hub-stack { display: flex; flex-direction: column; gap: var(--gap); }

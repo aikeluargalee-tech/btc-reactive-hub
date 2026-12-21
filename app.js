@@ -169,16 +169,40 @@ function renderState(s) {
   document.getElementById("footer-links").replaceChildren(...links);
 }
 
-async function loadState() {
+let reloadResetTimer = null;
+
+async function loadState(manual = false) {
+  const btn = document.getElementById("reload-btn");
+  if (manual && btn) {
+    if (reloadResetTimer) { clearTimeout(reloadResetTimer); reloadResetTimer = null; }
+    btn.disabled = true;
+    btn.textContent = "Reloading…";
+  }
+  const started = Date.now();
   try {
     const r = await fetch(`./data/reactive_state.json?_=${Date.now()}`, { cache: "no-store" });
     if (!r.ok) throw new Error(`HTTP ${r.status}`);
-    renderState(await r.json());
-    document.getElementById("live-msg").textContent = "Reactive hub state loaded.";
+    const data = await r.json();
+    renderState(data);
+    const pno = data.pack_no ?? (data.verdict && data.verdict.pack_no);
+    const okTxt = (typeof pno === "number" && Number.isFinite(pno)) ? `✓ Pack #${pno}` : "✓ Reloaded";
+    document.getElementById("live-msg").textContent = `Reactive hub state loaded (${okTxt}).`;
+    if (manual && btn) {
+      const wait = Math.max(0, 260 - (Date.now() - started));
+      if (wait) await new Promise((res) => setTimeout(res, wait));
+      btn.textContent = okTxt;
+      btn.disabled = false;
+      reloadResetTimer = setTimeout(() => { btn.textContent = "Reload state"; }, 2200);
+    }
   } catch (err) {
     document.getElementById("verdict-band").textContent = "■ OFFLINE";
     document.getElementById("verdict-card").setAttribute("data-band", "HARD_VETO");
     document.getElementById("verdict-conf").textContent = String(err);
+    if (manual && btn) {
+      btn.textContent = "✕ Error";
+      btn.disabled = false;
+      reloadResetTimer = setTimeout(() => { btn.textContent = "Reload state"; }, 2500);
+    }
   }
 }
 
@@ -282,8 +306,8 @@ async function copyRawJson() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  document.getElementById("reload-btn").addEventListener("click", loadState);
+  document.getElementById("reload-btn").addEventListener("click", () => loadState(true));
   document.getElementById("copy-btn").addEventListener("click", copyAiPacket);
   document.getElementById("copy-raw-btn").addEventListener("click", copyRawJson);
-  loadState();
+  loadState(false);
 });
