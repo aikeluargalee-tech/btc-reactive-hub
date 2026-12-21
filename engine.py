@@ -529,6 +529,7 @@ def compile_state(
     now_ts: float | None = None,
     use_gemini: bool = False,
     gemini_api_key: str = "",
+    pack_no: int | None = None,
 ) -> tuple[dict[str, Any], dict[str, Any]]:
     """Build (reactive_state, synthesis_verdict_v1) purely deterministically."""
     ts = float(now_ts if now_ts is not None else dt.datetime.now(UTC).timestamp())
@@ -662,6 +663,7 @@ def compile_state(
 
     verdict_doc = {
         "schema_version": "1.0",
+        "pack_no": int(pack_no) if pack_no is not None else None,
         "verdict_id": f"SYN-{dt.datetime.fromtimestamp(ts, tz=UTC).strftime('%Y-%m-%dT%H%MZ')}",
         "llm_adapter": f"GEMINI_GROUNDED ({gemini_calls} calls)" if gemini_calls > 0 else ("GEMINI_ARMED_IDLE" if gemini_enabled else "DISABLED_DETERMINISTIC"),
         "evaluated_utc": fmt_iso_utc(ts),
@@ -700,6 +702,7 @@ def compile_state(
     state_doc = {
         "schema_version": "1.0",
         "app": "btc-reactive-hub",
+        "pack_no": int(pack_no) if pack_no is not None else None,
         "built_ts": round(ts, 0),
         "built_utc": fmt_utc(ts),
         "built_sgt": fmt_sgt(ts),
@@ -930,6 +933,17 @@ def main(argv: list[str] | None = None) -> int:
     if err:
         errors["coinglass"] = err
 
+    prev_pack_no = 0
+    prev_state_path = out_dir / "reactive_state.json"
+    if prev_state_path.exists():
+        try:
+            prev_doc = json.loads(prev_state_path.read_text(encoding="utf-8"))
+            if isinstance(prev_doc, dict) and isinstance(prev_doc.get("pack_no"), int) and not isinstance(prev_doc.get("pack_no"), bool):
+                prev_pack_no = prev_doc["pack_no"]
+        except (OSError, json.JSONDecodeError):
+            prev_pack_no = 0
+    next_pack_no = prev_pack_no + 1
+
     mem = load_tide_memory(mem_path)
     state_doc, verdict_doc = compile_state(
         nav=nav,
@@ -943,11 +957,12 @@ def main(argv: list[str] | None = None) -> int:
         errors=errors,
         use_gemini=args.use_gemini,
         gemini_api_key=os.environ.get("GEMINI_API_KEY", ""),
+        pack_no=next_pack_no,
     )
     (out_dir / "reactive_state.json").write_text(json.dumps(state_doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (out_dir / "synthesis_verdict.json").write_text(json.dumps(verdict_doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(
-        f"Built btc-reactive-hub | {state_doc['built_utc']} / {state_doc['built_sgt']} | "
+        f"Built btc-reactive-hub Pack #{next_pack_no} | {state_doc['built_utc']} / {state_doc['built_sgt']} | "
         f"band={verdict_doc['effective_band']} conf={verdict_doc['confidence_status']} | "
         f"boxes={state_doc['box_counts']} | clusters={len(verdict_doc['clusters'])} | "
         f"maint_filtered={state_doc['graduation']['scheduled_maintenance_filtered']}"

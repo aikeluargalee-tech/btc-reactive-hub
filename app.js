@@ -58,6 +58,11 @@ function renderState(s) {
   document.getElementById("verdict-band").textContent = BAND_META[band];
   document.getElementById("verdict-conf").textContent = `confidence: ${v.confidence_status || "UNKNOWN"} · ${v.llm_adapter || "DETERMINISTIC"}`;
 
+  const packChip = document.getElementById("pack-no-chip");
+  if (packChip) {
+    const pno = s.pack_no ?? v.pack_no;
+    packChip.textContent = (typeof pno === "number" && Number.isFinite(pno)) ? `Pack #${pno}` : "Pack #—";
+  }
   document.getElementById("ts-utc").textContent = s.built_utc || "N/A";
   document.getElementById("ts-sgt").textContent = s.built_sgt || "N/A";
 
@@ -177,13 +182,83 @@ async function loadState() {
   }
 }
 
-async function copyVerdict() {
-  if (!lastState || !lastState.verdict) return;
-  const txt = JSON.stringify(lastState.verdict, null, 2);
-  const btn = document.getElementById("copy-btn");
+const UTC_FMT = new Intl.DateTimeFormat("en-GB", {
+  timeZone: "UTC",
+  year: "numeric",
+  month: "2-digit",
+  day: "2-digit",
+  hour: "2-digit",
+  minute: "2-digit",
+  hour12: false,
+});
+
+const SGT_FMT = new Intl.DateTimeFormat("en-GB", {
+  timeZone: "Asia/Singapore",
+  year: "numeric",
+  month: "2-digit",
+  day: "2-digit",
+  hour: "2-digit",
+  minute: "2-digit",
+  hour12: false,
+});
+
+function fmtTzNow(fmt, label) {
+  const parts = fmt.formatToParts(new Date());
+  const map = {};
+  for (const p of parts) map[p.type] = p.value;
+  return `${map.year}-${map.month}-${map.day} ${map.hour}:${map.minute} ${label}`;
+}
+
+function formatAiDataPacket(s) {
+  const v = s.verdict || {};
+  const pno = s.pack_no ?? v.pack_no;
+  const packLabel = (typeof pno === "number" && Number.isFinite(pno)) ? `Pack #${pno}` : "Pack #UNNUMBERED";
+  const builtUtc = s.built_utc || v.evaluated_utc || "N/A";
+  const builtSgt = s.built_sgt || v.evaluated_sgt || "N/A";
+  const copiedUtc = fmtTzNow(UTC_FMT, "UTC");
+  const copiedSgt = fmtTzNow(SGT_FMT, "SGT");
+  const c = s.box_counts || {};
+  const vetoes = Array.isArray(v.active_veto_codes) && v.active_veto_codes.length ? v.active_veto_codes.join(", ") : "NONE";
+
+  const lines = [
+    `# BTC Reactive Hub — AI Data Packet (${packLabel})`,
+    `- pack_no: ${pno ?? "null"}`,
+    `- date_time_utc: ${builtUtc}`,
+    `- date_time_sgt: ${builtSgt}`,
+    `- copied_utc: ${copiedUtc}`,
+    `- copied_sgt: ${copiedSgt}`,
+    `- verdict_id: ${v.verdict_id || "N/A"}`,
+    `- effective_band: ${v.effective_band || "UNKNOWN"} | confidence_status: ${v.confidence_status || "UNKNOWN"} | active_veto_codes: ${vetoes}`,
+    `- box_counts: LIVE ${c.LIVE ?? 0} · PARTIAL ${c.PARTIAL ?? 0} · GAP ${c.GAP ?? 0} · SKIP ${c.SKIP ?? 0}`,
+    `- llm_adapter: ${v.llm_adapter || "DISABLED_DETERMINISTIC"}`,
+    "",
+    "## Master Prompt (Instructions for AI)",
+    "Audit this BTC Reactive Hub packet for an unleveraged spot-swing operator:",
+    "1. Obey the Strict Boundary Rule: keep Tide (T01-T09), Lightning (L10-L16), and Endogenous (E01-E12) separate — never blend internal mechanics into exogenous reads.",
+    "2. Flag any STALE, PARTIAL, DEGRADED_UNAVAILABLE, GAP, SKIP, or ESTIMATED inputs explicitly; never invent missing data or assume unstated facts.",
+    "3. Audit Step 1-3: verify which clusters truly drive direction vs routine noise, challenge Step 2 ('how much is priced in?' and 'what was not said?'), and state whether any WIND or HARD_VETO code warrants pausing resting buy limits.",
+    "4. Check advisory handoff_to_gate flags without overriding BTC-GATE-Protocol automatically. Keep all timestamps strictly in UTC and SGT (UTC+8).",
+    "5. Answer concisely: (a) Bottom-line posture, (b) Top 1-3 drivers, (c) Priced-in / Devil's Advocate check, (d) Data gaps or caveats, (e) What to watch next.",
+    "",
+    "## 28-Box Live Snapshot",
+  ];
+
+  for (const grp of ["TIDE", "LIGHTNING", "ENDOGENOUS"]) {
+    lines.push(`### ${grp}`);
+    for (const b of (s.boxes || []).filter((x) => x.group === grp)) {
+      const tag = b.tag ? ` [${b.tag}]` : "";
+      lines.push(`- ${b.id} [${b.status}]${tag} ${b.title}: ${b.reading || "N/A"} (${b.detail || "—"})`);
+    }
+  }
+
+  lines.push("", "## Synthesis Verdict JSON (synthesis_verdict_v1)", "```json", JSON.stringify(v, null, 2), "```");
+  return lines.join("\n");
+}
+
+async function copyText(txt, btnId, okLabel, idleLabel) {
+  const btn = document.getElementById(btnId);
   try {
     await navigator.clipboard.writeText(txt);
-    btn.textContent = "✓ Copied JSON";
   } catch {
     const ta = document.createElement("textarea");
     ta.value = txt;
@@ -191,13 +266,24 @@ async function copyVerdict() {
     ta.select();
     document.execCommand("copy");
     ta.remove();
-    btn.textContent = "✓ Copied JSON";
   }
-  setTimeout(() => { btn.textContent = "Copy synthesis JSON"; }, 2000);
+  btn.textContent = okLabel;
+  setTimeout(() => { btn.textContent = idleLabel; }, 2000);
+}
+
+async function copyAiPacket() {
+  if (!lastState || !lastState.verdict) return;
+  await copyText(formatAiDataPacket(lastState), "copy-btn", "✓ Copied packet", "Copy AI packet");
+}
+
+async function copyRawJson() {
+  if (!lastState || !lastState.verdict) return;
+  await copyText(JSON.stringify(lastState.verdict, null, 2), "copy-raw-btn", "✓ Copied JSON", "Raw JSON");
 }
 
 document.addEventListener("DOMContentLoaded", () => {
   document.getElementById("reload-btn").addEventListener("click", loadState);
-  document.getElementById("copy-btn").addEventListener("click", copyVerdict);
+  document.getElementById("copy-btn").addEventListener("click", copyAiPacket);
+  document.getElementById("copy-raw-btn").addEventListener("click", copyRawJson);
   loadState();
 });

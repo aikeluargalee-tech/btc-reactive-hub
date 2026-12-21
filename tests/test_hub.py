@@ -231,6 +231,24 @@ class HubTests(unittest.TestCase):
         self.assertFalse(pegs_warn["depeg_alert"])
         self.assertTrue(pegs_warn["single_venue_warn"])
 
+    def test_pack_no_and_ai_packet_headers(self) -> None:
+        st, vd = eng.compile_state(
+            nav=self._nav(),
+            gate_pack=self._gate_pack(),
+            gate_metrics=self._gate_metrics(),
+            news_latest={"generated_at_utc": "2026-12-21T07:00:00Z", "items": []},
+            news_status={"overall_status": "OK", "last_successful_cycle_at_utc": "2026-12-21T07:00:00Z"},
+            macro_ev={"timestamp_utc": "2026-12-21T07:00:00Z", "alert_state": "GREEN_NOISE"},
+            cg_latest={"generated": "2026-12-21T06:00:00Z", "batch": 23},
+            now_ts=NOW,
+            pack_no=7,
+        )
+        self.assertEqual(st["pack_no"], 7)
+        self.assertEqual(vd["pack_no"], 7)
+        app_txt = (ROOT / "app.js").read_text(encoding="utf-8")
+        for token in ("Master Prompt", "pack_no:", "date_time_utc:", "date_time_sgt:", "Pack #"):
+            self.assertIn(token, app_txt)
+
     def test_security_and_timezone_hygiene(self) -> None:
         bad_tz = re.compile(r"\b(EST|EDT|PST|PDT|CST|CDT|GMT|JST)\b")
         for fn in ("engine.py", "tide_memory.py", "lightning_sentinel.py", "index.html", "app.js"):

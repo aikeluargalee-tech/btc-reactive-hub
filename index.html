@@ -29,13 +29,15 @@
 
     <div class="hero-bar">
       <div class="tz-strip">
+        <span class="tz-chip" id="pack-no-chip">Pack #—</span>
         <span class="tz-chip" id="ts-utc">Loading UTC…</span>
         <span class="tz-chip" id="ts-sgt">Loading SGT…</span>
       </div>
       <ul class="source-strip" id="source-strip" aria-label="Upstream source health"></ul>
       <div class="hero-actions">
         <button type="button" class="btn" id="reload-btn">Reload state</button>
-        <button type="button" class="btn btn-primary" id="copy-btn">Copy synthesis JSON</button>
+        <button type="button" class="btn btn-primary" id="copy-btn">Copy AI packet</button>
+        <button type="button" class="btn" id="copy-raw-btn">Raw JSON</button>
       </div>
     </div>
     <p class="visually-hidden" id="live-msg" aria-live="polite"></p>
