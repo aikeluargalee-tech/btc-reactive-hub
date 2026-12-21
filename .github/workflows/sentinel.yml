@@ -1,0 +1,45 @@
+name: lightning sentinel (15m)
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reactive-hub
+  cancel-in-progress: false
+
+jobs:
+  sentinel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run non-price Lightning sentinel (L13/L15/T1 news + optional Telegram)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python -c "import json; from pathlib import Path; p=Path('data/public_status.json'); old=json.loads(p.read_text(encoding='utf-8')) if p.exists() else {}; Path('/tmp/old_sentinel.json').write_text(json.dumps({'alarm_state': old.get('alarm_state'), 'summary': old.get('summary')}), encoding='utf-8')"
+          python lightning_sentinel.py --once --out data/public_status.json --cooldown-file data/sentinel_cooldown.json
+      - name: Commit only on state/summary transition (avoids calm-market churn)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet -- data/sentinel_cooldown.json 2>/dev/null || python -c "import json; o=json.load(open('/tmp/old_sentinel.json')); n=json.load(open('data/public_status.json')); raise SystemExit(0 if (o.get('alarm_state')!=n.get('alarm_state') or o.get('summary')!=n.get('summary')) else 1)"; then
+            git add data/public_status.json
+            if [ -f data/sentinel_cooldown.json ]; then git add data/sentinel_cooldown.json; fi
+            if git diff --cached --quiet; then
+              echo "no staged change"
+            else
+              git commit -m "chore(sentinel): state transition $(date -u +%Y-%m-%dT%H:%MZ)"
+              git push
+            fi
+          else
+            echo "calm - no state transition, skipping commit (hourly build.yml refreshes timestamp)"
+          fi
