@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Visual 28-Box BTC Reactive Architecture Hub unifying Tide (T01–T09), Lightning (L10–L16), 3-Step Synthesis Engine, and Endogenous Mechanics (E01–E12).">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self' https://aikeluargalee-tech.github.io; img-src 'self' data:; object-src 'none'; base-uri 'none';">
+  <title>BTC Reactive Hub · 28-Box Architecture &amp; Synthesis</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a href="#main-title" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="hero-banner" aria-label="Synthesis verdict and system status">
+    <div class="hero-top">
+      <div class="hero-brand">
+        <p class="eyebrow">BTC Companion 2027 · Master Blueprint View</p>
+        <h1 id="main-title" tabindex="-1">The Reactive Approach to Bitcoin</h1>
+        <p class="hero-sub">16 Exogenous Lanes (Tide vs. Lightning) · 3-Step Synthesis · 12 Endogenous Mechanics</p>
+      </div>
+      <div class="hero-verdict" id="verdict-card" data-band="AMBIENT">
+        <span class="verdict-kicker">Effective Band (Step 3)</span>
+        <strong class="verdict-label" id="verdict-band">● LOADING</strong>
+        <span class="verdict-meta" id="verdict-conf">confidence: —</span>
+      </div>
+    </div>
+
+    <div class="hero-bar">
+      <div class="tz-strip">
+        <span class="tz-chip" id="ts-utc">Loading UTC…</span>
+        <span class="tz-chip" id="ts-sgt">Loading SGT…</span>
+      </div>
+      <ul class="source-strip" id="source-strip" aria-label="Upstream source health"></ul>
+      <div class="hero-actions">
+        <button type="button" class="btn" id="reload-btn">Reload state</button>
+        <button type="button" class="btn btn-primary" id="copy-btn">Copy synthesis JSON</button>
+      </div>
+    </div>
+    <p class="visually-hidden" id="live-msg" aria-live="polite"></p>
+  </header>
+
+  <main class="hub-stack">
+    <!-- STATUS SUMMARY STRIP -->
+    <section class="summary-strip" aria-label="28-Box coverage summary">
+      <div class="stat-pill" data-status="LIVE"><span aria-hidden="true">✓</span> <strong id="cnt-live">0</strong> LIVE</div>
+      <div class="stat-pill" data-status="PARTIAL"><span aria-hidden="true">◐</span> <strong id="cnt-partial">0</strong> PARTIAL</div>
+      <div class="stat-pill" data-status="GAP"><span aria-hidden="true">○</span> <strong id="cnt-gap">0</strong> GAP</div>
+      <div class="stat-pill" data-status="SKIP"><span aria-hidden="true">⊘</span> <strong id="cnt-skip">0</strong> SKIP</div>
+      <div class="stat-pill gate-chip">GATE: <strong id="gate-verdict-chip">—</strong></div>
+      <div class="stat-pill gate-chip">VETOES: <strong id="veto-count-chip">0</strong></div>
+    </section>
+
+    <!-- ZONE 1: TIDE -->
+    <section class="zone zone-tide" aria-labelledby="tide-heading">
+      <header class="zone-header">
+        <div>
+          <p class="zone-kicker">Top · Exogenous Collector 1</p>
+          <h2 id="tide-heading">🌊 The Tide Collector (Lanes T01–T09)</h2>
+        </div>
+        <p class="zone-note">Scheduled &amp; structural · Daily–weekly deterministic feeds · Macro swing wind</p>
+      </header>
+      <div class="box-grid grid-3" id="grid-tide"></div>
+    </section>
+
+    <!-- HANDOFF BRIDGE -->
+    <section class="handoff-bridge" aria-labelledby="bridge-heading">
+      <div class="bridge-inner">
+        <div>
+          <p class="zone-kicker">4-Gate Handoff Rule · Lightning → Tide</p>
+          <h2 id="bridge-heading">Durable shocks graduate into Tide memory (exogenous facts only)</h2>
+        </div>
+        <div class="bridge-metrics" id="bridge-metrics"></div>
+      </div>
+      <p class="gate-pills">
+        <span>1. PRIMARY + HARD_ACT</span>
+        <span>2. ≥72h or Irreversible</span>
+        <span>3. ≥10k BTC / ≥0.05% MCap / ≥1% Depeg 24h</span>
+        <span>4. Anti-flap 2× ≥6h</span>
+      </p>
+      <details class="drawer" id="grad-details">
+        <summary>Inspect graduation candidates &amp; filtered scheduled maintenance</summary>
+        <div class="drawer-body" id="grad-body"></div>
+      </details>
+    </section>
+
+    <!-- ZONE 2: LIGHTNING -->
+    <section class="zone zone-lightning" aria-labelledby="lightning-heading">
+      <header class="zone-header">
+        <div>
+          <p class="zone-kicker">Top · Exogenous Collector 2</p>
+          <h2 id="lightning-heading">⚡ The Lightning Collector (Lanes L10–L16)</h2>
+        </div>
+        <p class="zone-note">Unscheduled &amp; bursting · Tripwires &amp; T1 status feeds · Instant Hard Veto</p>
+      </header>
+      <div class="box-grid grid-4" id="grid-lightning"></div>
+    </section>
+
+    <!-- ZONE 3: 3-STEP AI SYNTHESIS ENGINE -->
+    <section class="zone zone-synth" aria-labelledby="synth-heading">
+      <header class="zone-header">
+        <div>
+          <p class="zone-kicker">Reaction Engine · synthesis_verdict_v1</p>
+          <h2 id="synth-heading">3-Step Synthesis Pipeline (Deterministic $0 Mode)</h2>
+        </div>
+        <p class="zone-note">Fail-closed priced_in_score: null when endogenous stale/offline · LLM cannot override Step 3</p>
+      </header>
+      <div class="synth-pipeline">
+        <article class="synth-step" id="step-1">
+          <p class="step-num">STEP 1</p>
+          <h3>Causal Clustering</h3>
+          <p class="muted" id="s1-summary">Loading…</p>
+        </article>
+        <article class="synth-step" id="step-2">
+          <p class="step-num">STEP 2</p>
+          <h3>Devil's Advocate (Priced In?)</h3>
+          <p class="muted" id="s2-summary">Loading…</p>
+        </article>
+        <article class="synth-step" id="step-3">
+          <p class="step-num">STEP 3</p>
+          <h3>Severity &amp; Veto</h3>
+          <p class="muted" id="s3-summary">Loading…</p>
+        </article>
+      </div>
+      <div class="handoff-flags" id="handoff-flags"></div>
+      <details class="drawer" id="cluster-details">
+        <summary>Inspect active causal clusters (<span id="cluster-count">0</span>)</summary>
+        <div class="drawer-body" id="cluster-body"></div>
+      </details>
+    </section>
+
+    <!-- STRICT BOUNDARY FIREWALL -->
+    <div class="firewall-divider" role="separator" aria-label="Strict boundary between exogenous forces and endogenous mechanics">
+      <span>STRICT BOUNDARY RULE · Exogenous Tide/Lightning ↑ &nbsp;|&nbsp; NEVER MIX &nbsp;|&nbsp; ↓ Endogenous Mechanics</span>
+    </div>
+
+    <!-- ZONE 4: ENDOGENOUS -->
+    <section class="zone zone-endo" aria-labelledby="endo-heading">
+      <header class="zone-header">
+        <div>
+          <p class="zone-kicker">Bottom · Internal Turbulence (Read-only Step 2 context)</p>
+          <h2 id="endo-heading">⚙ Endogenous Market Mechanics (Modules E01–E12)</h2>
+        </div>
+        <p class="zone-note">Spot swing focus · HFT slippage, stop-hunt maps, funding arb &amp; MEV marked SKIP</p>
+      </header>
+      <div class="box-grid grid-4" id="grid-endo"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Read-only synthesis hub · Zero duplicate exchange polling · Zero fabricated scores · All timestamps pinned to <strong>UTC</strong> and <strong>SGT (UTC+8)</strong>.</p>
+    <p id="footer-links"></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,37 @@
+name: build reactive hub
+
+on:
+  schedule:
+    - cron: "34 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reactive-hub
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Compile live 28-box reactive state & synthesis verdict
+        run: python engine.py
+      - name: Commit updated state if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/reactive_state.json data/synthesis_verdict.json data/tide_memory_events.jsonl
+          if git diff --cached --quiet; then
+            echo "no change"
+          else
+            git commit -m "chore(state): rebuild reactive hub $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
