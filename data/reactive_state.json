@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
   "app": "btc-reactive-hub",
-  "built_ts": 1797841071.0,
-  "built_utc": "2026-12-21 08:17 UTC",
-  "built_sgt": "2026-12-21 16:17 SGT",
-  "built_iso_utc": "2026-12-21T08:17:50Z",
+  "built_ts": 1797841156.0,
+  "built_utc": "2026-12-21 08:19 UTC",
+  "built_sgt": "2026-12-21 16:19 SGT",
+  "built_iso_utc": "2026-12-21T08:19:15Z",
   "sources": {
     "nav": {
       "name": "BTC-AI-Navigator",
@@ -37,32 +37,32 @@
   "source_health": {
     "nav": {
       "status": "OK",
-      "age_h": 1.06,
+      "age_h": 1.09,
       "error": null
     },
     "gate": {
       "status": "OK",
-      "age_h": 2.63,
+      "age_h": 2.66,
       "torn": false,
       "error": null
     },
     "news": {
       "status": "DEGRADED",
-      "age_min": 64.1,
+      "age_min": 65.5,
       "healthy": 28,
       "failed": 1,
       "error": null
     },
     "macro": {
       "status": "GREEN_NOISE",
-      "age_min": 66.6,
+      "age_min": 68.0,
       "score": 0,
       "tradfi_open": true,
       "error": null
     },
     "coinglass": {
       "status": "OK",
-      "age_h": 2.79,
+      "age_h": 2.81,
       "batch": 23,
       "error": null
     }
@@ -75,17 +75,17 @@
   },
   "verdict": {
     "schema_version": "1.0",
-    "verdict_id": "SYN-2026-12-21T0817Z",
+    "verdict_id": "SYN-2026-12-21T0819Z",
     "llm_adapter": "DISABLED_DETERMINISTIC",
-    "evaluated_utc": "2026-12-21T08:17:50Z",
-    "evaluated_sgt": "2026-12-21 16:17 SGT",
-    "expires_utc": "2026-12-21T12:17:50Z",
-    "expires_sgt": "2026-12-21 20:17 SGT",
+    "evaluated_utc": "2026-12-21T08:19:15Z",
+    "evaluated_sgt": "2026-12-21 16:19 SGT",
+    "expires_utc": "2026-12-21T12:19:15Z",
+    "expires_sgt": "2026-12-21 20:19 SGT",
     "confidence_status": "PARTIAL",
     "input_health": {
-      "tide_age_h": 1.06,
-      "lightning_age_min": 64.1,
-      "endogenous_age_h": 1.06,
+      "tide_age_h": 1.09,
+      "lightning_age_min": 65.5,
+      "endogenous_age_h": 1.09,
       "gate_status": "OK",
       "macro_matrix_state": "GREEN_NOISE",
       "coinglass_status": "OK",
@@ -93,7 +93,7 @@
     },
     "clusters": [
       {
-        "cluster_id": "L-L12-9082",
+        "cluster_id": "L-L12-3510",
         "stream": "LIGHTNING",
         "lanes": [
           "L12"
@@ -119,7 +119,7 @@
         "devils_advocate": {
           "priced_in_score": 0,
           "exhaustion_flag": true,
-          "latency_min": 377.8,
+          "latency_min": 379.3,
           "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
           "missing_evidence": [],
           "endogenous_refs": {
@@ -138,7 +138,7 @@
         }
       },
       {
-        "cluster_id": "L-L15-4172",
+        "cluster_id": "L-L15-3650",
         "stream": "LIGHTNING",
         "lanes": [
           "L15"
@@ -161,7 +161,7 @@
         "devils_advocate": {
           "priced_in_score": 0,
           "exhaustion_flag": true,
-          "latency_min": 232.0,
+          "latency_min": 233.4,
           "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
           "missing_evidence": [],
           "endogenous_refs": {
@@ -180,7 +180,7 @@
         }
       },
       {
-        "cluster_id": "L-L10-2211",
+        "cluster_id": "L-L10-0644",
         "stream": "LIGHTNING",
         "lanes": [
           "L10"
@@ -203,7 +203,7 @@
         "devils_advocate": {
           "priced_in_score": 0,
           "exhaustion_flag": true,
-          "latency_min": 274.5,
+          "latency_min": 275.9,
           "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
           "missing_evidence": [],
           "endogenous_refs": {
@@ -222,7 +222,7 @@
         }
       },
       {
-        "cluster_id": "T-T09-3954",
+        "cluster_id": "T-T09-1964",
         "stream": "TIDE",
         "lanes": [
           "T09"
@@ -250,7 +250,7 @@
         "devils_advocate": {
           "priced_in_score": 0,
           "exhaustion_flag": true,
-          "latency_min": 475.4,
+          "latency_min": 476.8,
           "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
           "missing_evidence": [],
           "endogenous_refs": {
@@ -269,7 +269,7 @@
         }
       },
       {
-        "cluster_id": "T-T09-1364",
+        "cluster_id": "T-T09-4163",
         "stream": "TIDE",
         "lanes": [
           "T09"
@@ -293,7 +293,7 @@
         "devils_advocate": {
           "priced_in_score": 0,
           "exhaustion_flag": true,
-          "latency_min": 193.8,
+          "latency_min": 195.2,
           "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
           "missing_evidence": [],
           "endogenous_refs": {
@@ -312,7 +312,7 @@
         }
       },
       {
-        "cluster_id": "T-T01-9580",
+        "cluster_id": "T-T01-5643",
         "stream": "TIDE",
         "lanes": [
           "T01"
@@ -338,7 +338,7 @@
         "devils_advocate": {
           "priced_in_score": 0,
           "exhaustion_flag": true,
-          "latency_min": 459.8,
+          "latency_min": 461.3,
           "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
           "missing_evidence": [],
           "endogenous_refs": {
@@ -357,7 +357,7 @@
         }
       },
       {
-        "cluster_id": "T-T06-0760",
+        "cluster_id": "T-T06-4823",
         "stream": "TIDE",
         "lanes": [
           "T06"
@@ -383,7 +383,7 @@
         "devils_advocate": {
           "priced_in_score": 0,
           "exhaustion_flag": true,
-          "latency_min": 419.8,
+          "latency_min": 421.3,
           "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
           "missing_evidence": [],
           "endogenous_refs": {
@@ -402,7 +402,7 @@
         }
       },
       {
-        "cluster_id": "T-T01-5908",
+        "cluster_id": "T-T01-3689",
         "stream": "TIDE",
         "lanes": [
           "T01"
@@ -426,7 +426,7 @@
         "devils_advocate": {
           "priced_in_score": 0,
           "exhaustion_flag": true,
-          "latency_min": 121.8,
+          "latency_min": 123.3,
           "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
           "missing_evidence": [],
           "endogenous_refs": {
@@ -445,7 +445,7 @@
         }
       },
       {
-        "cluster_id": "T-T09-0881",
+        "cluster_id": "T-T09-3727",
         "stream": "TIDE",
         "lanes": [
           "T09"
@@ -468,7 +468,7 @@
         "devils_advocate": {
           "priced_in_score": 0,
           "exhaustion_flag": true,
-          "latency_min": 127.6,
+          "latency_min": 129.1,
           "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
           "missing_evidence": [],
           "endogenous_refs": {
@@ -487,7 +487,7 @@
         }
       },
       {
-        "cluster_id": "T-T01-0694",
+        "cluster_id": "T-T01-8926",
         "stream": "TIDE",
         "lanes": [
           "T01"
@@ -512,7 +512,7 @@
         "devils_advocate": {
           "priced_in_score": 0,
           "exhaustion_flag": true,
-          "latency_min": 431.2,
+          "latency_min": 432.6,
           "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
           "missing_evidence": [],
           "endogenous_refs": {
@@ -531,7 +531,7 @@
         }
       },
       {
-        "cluster_id": "T-T09-4690",
+        "cluster_id": "T-T09-6616",
         "stream": "TIDE",
         "lanes": [
           "T09"
@@ -554,7 +554,7 @@
         "devils_advocate": {
           "priced_in_score": 0,
           "exhaustion_flag": true,
-          "latency_min": 346.9,
+          "latency_min": 348.3,
           "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
           "missing_evidence": [],
           "endogenous_refs": {
@@ -573,7 +573,7 @@
         }
       },
       {
-        "cluster_id": "T-T09-8562",
+        "cluster_id": "T-T09-8253",
         "stream": "TIDE",
         "lanes": [
           "T09"
@@ -596,7 +596,7 @@
         "devils_advocate": {
           "priced_in_score": 0,
           "exhaustion_flag": true,
-          "latency_min": 409.8,
+          "latency_min": 411.3,
           "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
           "missing_evidence": [],
           "endogenous_refs": {
@@ -629,7 +629,7 @@
     "status": "OK",
     "verdict": "WAIT",
     "torn": false,
-    "age_h": 2.63,
+    "age_h": 2.66,
     "built_ts": 1797831585.0,
     "layer_g": "CLEAR",
     "layer_a": "MID_RANGE",
