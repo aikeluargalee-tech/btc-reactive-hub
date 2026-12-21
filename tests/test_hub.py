@@ -232,15 +232,17 @@ class HubTests(unittest.TestCase):
         self.assertTrue(pegs_warn["single_venue_warn"])
 
     def test_pack_no_and_ai_packet_headers(self) -> None:
-        st, vd = eng.compile_state(
-            nav=self._nav(),
-            gate_pack=self._gate_pack(),
-            gate_metrics=self._gate_metrics(),
-            news_latest={"generated_at_utc": "2026-12-21T07:00:00Z", "items": []},
-            news_status={"overall_status": "OK", "last_successful_cycle_at_utc": "2026-12-21T07:00:00Z"},
-            macro_ev={"timestamp_utc": "2026-12-21T07:00:00Z", "alert_state": "GREEN_NOISE"},
-            cg_latest={"generated": "2026-12-21T06:00:00Z", "batch": 23},
-            now_ts=NOW,
+        now = dt.datetime(2026, 12, 21, 9, 0, 0, tzinfo=dt.timezone.utc).timestamp()
+        gp, gm = _gate(now - 600)
+        st, vd = engine.compile_state(
+            nav=_nav(now - 300),
+            gate_pack=gp,
+            gate_metrics=gm,
+            news_latest={"generated_at_utc": "2026-12-21T08:50:00Z", "items": []},
+            news_status={"overall_status": "OK", "last_successful_cycle_at_utc": "2026-12-21T08:50:00Z"},
+            macro_ev={"timestamp_utc": "2026-12-21T08:50:00Z", "alert_state": "GREEN_NOISE"},
+            cg_latest={"generated": "2026-12-21T08:00:00Z", "batch": 23},
+            now_ts=now,
             pack_no=7,
         )
         self.assertEqual(st["pack_no"], 7)
