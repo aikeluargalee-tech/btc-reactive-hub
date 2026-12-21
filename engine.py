@@ -742,6 +742,9 @@ def _build_28_boxes(
 ) -> list[dict[str, Any]]:
     real10y = _num(_get(nav, "macro", "real10y", "value"))
     us10y = _num(_get(nav, "macro", "us10y", "value"))
+    net_liq_b = _num(_get(nav, "macro", "liquidity_and_credit", "net_liquidity_usd_b"))
+    ecb_dfr = _num(_get(nav, "macro", "liquidity_and_credit", "ecb_dfr_pct"))
+    hy_oas = _num(_get(nav, "macro", "liquidity_and_credit", "hy_oas_pct"))
     dxy = _num(_get(nav, "macro", "dxy", "value"))
     vix = _num(_get(nav, "macro", "vix", "value"))
     spx = _num(_get(nav, "macro", "spx", "value"))
@@ -791,18 +794,18 @@ def _build_28_boxes(
 
     return [
         # --- TIDE (T01–T09) ---
-        box("T01", "TIDE", "Central Banks & Liquidity", "PARTIAL",
+        box("T01", "TIDE", "Central Banks & Liquidity", "LIVE" if (net_liq_b is not None and ecb_dfr is not None) else "PARTIAL",
             f"10Y {us10y:.2f}% · Real {real10y:.2f}%" if us10y is not None and real10y is not None else "US yields N/A",
-            f"{_count_lane(tide_items,'T01')} active items · Fed/BLS RSS · no BOJ/ECB/M2 yet", "NAV + News + Matrix"),
+            (f"NetLiq ${net_liq_b/1000:.2f}T · ECB {ecb_dfr:.2f}% · {_count_lane(tide_items,'T01')} items" if (net_liq_b is not None and ecb_dfr is not None) else f"{_count_lane(tide_items,'T01')} active items · Fed/BLS RSS · no BOJ/ECB/M2 yet"), "NAV + News + Matrix"),
         box("T02", "TIDE", "Geopolitics & Energy", "PARTIAL",
             f"Matrix: {ms_state}",
             f"{_count_lane(tide_items,'T02')} active items · WTI tiebreaker · no Brent/TTF", "Matrix + News"),
         box("T03", "TIDE", "Sovereign Debt & FX", "PARTIAL",
             f"DXY {dxy:.2f}" if dxy is not None else "DXY N/A",
             f"USDJPY/US10Y in Matrix · no deficit/auction-tail feed", "NAV + GATE + Matrix"),
-        box("T04", "TIDE", "Cross-Asset Risk & Credit", "PARTIAL",
+        box("T04", "TIDE", "Cross-Asset Risk & Credit", "LIVE" if (hy_oas is not None and spx is not None and vix is not None) else "PARTIAL",
             f"SPX {spx:,.0f} · VIX {vix:.1f}" if spx is not None and vix is not None else "Cross-asset N/A",
-            f"60d corr {corr:+.2f} · BTC/Gold Z52 {gz:+.2f} · no HY credit OAS" if corr is not None and gz is not None else "No HY credit OAS", "NAV + Matrix"),
+            (f"HY OAS {hy_oas:.2f}% · 60d corr {corr:+.2f} · Z52 {gz:+.2f}" if (hy_oas is not None and corr is not None and gz is not None) else (f"60d corr {corr:+.2f} · BTC/Gold Z52 {gz:+.2f} · no HY credit OAS" if corr is not None and gz is not None else "No HY credit OAS")), "NAV + Matrix"),
         box("T05", "TIDE", "Institutional & ETF Flows", "PARTIAL",
             f"1D {_fmt_usd_compact(etf1, True)} · 20D {_fmt_usd_compact(etf20, True)}",
             f"{_count_lane(tide_items,'T05')} active items · no AUM/issuer split", "NAV + CG + News"),

@@ -210,9 +210,30 @@ class HubTests(unittest.TestCase):
             self.assertEqual(retired["residual_overhang"]["value"], 0.0)
             self.assertEqual(len(tm.due_events([retired], self.NOW + 40 * 86400)), 0)
 
+    def test_sentinel_tripwires_and_allowlist(self) -> None:
+        import lightning_sentinel as ls
+
+        pegs_storm = ls.evaluate_stablecoin_pegs({"coinbase_usdt": 0.985, "kraken_usdt": 0.987, "bitstamp_usdc": 1.000})
+        self.assertTrue(pegs_storm["depeg_alert"])
+        pub, alerts = ls.evaluate_sentinel_status(
+            tip={"ok": True, "mempool_height": 981040, "blockstream_height": 981040, "diff": 0, "hashes_match": True, "split_alert": False},
+            pegs=pegs_storm,
+            news_latest={"items": []},
+            now_ts=self.NOW,
+            telegram_active=False,
+        )
+        self.assertEqual(pub["alarm_state"], "STORM")
+        self.assertEqual(len(alerts), 1)
+        self.assertEqual(set(pub.keys()), {"schema_version", "built_ts", "evaluated_utc", "evaluated_sgt", "alarm_state", "summary", "telegram_active", "gaps"})
+
+        # Single-venue dip is WATCH, not STORM
+        pegs_warn = ls.evaluate_stablecoin_pegs({"coinbase_usdt": 0.985, "kraken_usdt": 0.999})
+        self.assertFalse(pegs_warn["depeg_alert"])
+        self.assertTrue(pegs_warn["single_venue_warn"])
+
     def test_security_and_timezone_hygiene(self) -> None:
         bad_tz = re.compile(r"\b(EST|EDT|PST|PDT|CST|CDT|GMT|JST)\b")
-        for fn in ("engine.py", "tide_memory.py", "index.html", "app.js"):
+        for fn in ("engine.py", "tide_memory.py", "lightning_sentinel.py", "index.html", "app.js"):
             p = ROOT / fn
             if p.exists():
                 self.assertIsNone(bad_tz.search(p.read_text(encoding="utf-8")), f"Forbidden TZ in {fn}")
