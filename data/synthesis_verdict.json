@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0",
-  "verdict_id": "SYN-2026-12-21T0824Z",
+  "verdict_id": "SYN-2026-12-21T0826Z",
   "llm_adapter": "DISABLED_DETERMINISTIC",
-  "evaluated_utc": "2026-12-21T08:24:49Z",
-  "evaluated_sgt": "2026-12-21 16:24 SGT",
-  "expires_utc": "2026-12-21T12:24:49Z",
-  "expires_sgt": "2026-12-21 20:24 SGT",
+  "evaluated_utc": "2026-12-21T08:26:04Z",
+  "evaluated_sgt": "2026-12-21 16:26 SGT",
+  "expires_utc": "2026-12-21T12:26:04Z",
+  "expires_sgt": "2026-12-21 20:26 SGT",
   "confidence_status": "PARTIAL",
   "input_health": {
-    "tide_age_h": 1.18,
-    "lightning_age_min": 71.0,
-    "endogenous_age_h": 1.18,
+    "tide_age_h": 0.03,
+    "lightning_age_min": 72.3,
+    "endogenous_age_h": 0.03,
     "gate_status": "OK",
     "macro_matrix_state": "GREEN_NOISE",
     "coinglass_status": "OK",
@@ -18,7 +18,7 @@
   },
   "clusters": [
     {
-      "cluster_id": "L-L12-7291",
+      "cluster_id": "L-L12-4000",
       "stream": "LIGHTNING",
       "lanes": [
         "L12"
@@ -44,14 +44,14 @@
       "devils_advocate": {
         "priced_in_score": 0,
         "exhaustion_flag": true,
-        "latency_min": 384.8,
+        "latency_min": 386.1,
         "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
         "missing_evidence": [],
         "endogenous_refs": {
-          "okx_funding_pctl_90d": 60.7,
+          "okx_funding_pctl_90d": 77.0,
           "oi_mcap_pctl": 92.0,
           "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 141646856.02,
+          "liq_24h_total_usd": 143613164.15,
           "fear_greed": 14.0,
           "price_chg_24h_pct": -1.64
         }
@@ -63,7 +63,7 @@
       }
     },
     {
-      "cluster_id": "L-L15-0764",
+      "cluster_id": "L-L15-1003",
       "stream": "LIGHTNING",
       "lanes": [
         "L15"
@@ -86,14 +86,14 @@
       "devils_advocate": {
         "priced_in_score": 0,
         "exhaustion_flag": true,
-        "latency_min": 238.9,
+        "latency_min": 240.2,
         "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
         "missing_evidence": [],
         "endogenous_refs": {
-          "okx_funding_pctl_90d": 60.7,
+          "okx_funding_pctl_90d": 77.0,
           "oi_mcap_pctl": 92.0,
           "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 141646856.02,
+          "liq_24h_total_usd": 143613164.15,
           "fear_greed": 14.0,
           "price_chg_24h_pct": -1.64
         }
@@ -105,7 +105,7 @@
       }
     },
     {
-      "cluster_id": "L-L10-0350",
+      "cluster_id": "L-L10-5623",
       "stream": "LIGHTNING",
       "lanes": [
         "L10"
@@ -128,14 +128,14 @@
       "devils_advocate": {
         "priced_in_score": 0,
         "exhaustion_flag": true,
-        "latency_min": 281.5,
+        "latency_min": 282.7,
         "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
         "missing_evidence": [],
         "endogenous_refs": {
-          "okx_funding_pctl_90d": 60.7,
+          "okx_funding_pctl_90d": 77.0,
           "oi_mcap_pctl": 92.0,
           "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 141646856.02,
+          "liq_24h_total_usd": 143613164.15,
           "fear_greed": 14.0,
           "price_chg_24h_pct": -1.64
         }
@@ -147,7 +147,7 @@
       }
     },
     {
-      "cluster_id": "T-T09-0247",
+      "cluster_id": "T-T09-4290",
       "stream": "TIDE",
       "lanes": [
         "T09"
@@ -175,14 +175,14 @@
       "devils_advocate": {
         "priced_in_score": 0,
         "exhaustion_flag": true,
-        "latency_min": 482.3,
+        "latency_min": 483.6,
         "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
         "missing_evidence": [],
         "endogenous_refs": {
-          "okx_funding_pctl_90d": 60.7,
+          "okx_funding_pctl_90d": 77.0,
           "oi_mcap_pctl": 92.0,
           "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 141646856.02,
+          "liq_24h_total_usd": 143613164.15,
           "fear_greed": 14.0,
           "price_chg_24h_pct": -1.64
         }
@@ -194,7 +194,7 @@
       }
     },
     {
-      "cluster_id": "T-T09-5600",
+      "cluster_id": "T-T09-5309",
       "stream": "TIDE",
       "lanes": [
         "T09"
@@ -218,14 +218,14 @@
       "devils_advocate": {
         "priced_in_score": 0,
         "exhaustion_flag": true,
-        "latency_min": 200.7,
+        "latency_min": 202.0,
         "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
         "missing_evidence": [],
         "endogenous_refs": {
-          "okx_funding_pctl_90d": 60.7,
+          "okx_funding_pctl_90d": 77.0,
           "oi_mcap_pctl": 92.0,
           "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 141646856.02,
+          "liq_24h_total_usd": 143613164.15,
           "fear_greed": 14.0,
           "price_chg_24h_pct": -1.64
         }
@@ -237,7 +237,7 @@
       }
     },
     {
-      "cluster_id": "T-T01-1707",
+      "cluster_id": "T-T01-5330",
       "stream": "TIDE",
       "lanes": [
         "T01"
@@ -263,14 +263,14 @@
       "devils_advocate": {
         "priced_in_score": 0,
         "exhaustion_flag": true,
-        "latency_min": 466.8,
+        "latency_min": 468.1,
         "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
         "missing_evidence": [],
         "endogenous_refs": {
-          "okx_funding_pctl_90d": 60.7,
+          "okx_funding_pctl_90d": 77.0,
           "oi_mcap_pctl": 92.0,
           "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 141646856.02,
+          "liq_24h_total_usd": 143613164.15,
           "fear_greed": 14.0,
           "price_chg_24h_pct": -1.64
         }
@@ -282,7 +282,7 @@
       }
     },
     {
-      "cluster_id": "T-T06-8413",
+      "cluster_id": "T-T06-3274",
       "stream": "TIDE",
       "lanes": [
         "T06"
@@ -308,14 +308,14 @@
       "devils_advocate": {
         "priced_in_score": 0,
         "exhaustion_flag": true,
-        "latency_min": 426.8,
+        "latency_min": 428.1,
         "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
         "missing_evidence": [],
         "endogenous_refs": {
-          "okx_funding_pctl_90d": 60.7,
+          "okx_funding_pctl_90d": 77.0,
           "oi_mcap_pctl": 92.0,
           "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 141646856.02,
+          "liq_24h_total_usd": 143613164.15,
           "fear_greed": 14.0,
           "price_chg_24h_pct": -1.64
         }
@@ -327,7 +327,7 @@
       }
     },
     {
-      "cluster_id": "T-T01-6870",
+      "cluster_id": "T-T01-1742",
       "stream": "TIDE",
       "lanes": [
         "T01"
@@ -351,14 +351,14 @@
       "devils_advocate": {
         "priced_in_score": 0,
         "exhaustion_flag": true,
-        "latency_min": 128.8,
+        "latency_min": 130.1,
         "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
         "missing_evidence": [],
         "endogenous_refs": {
-          "okx_funding_pctl_90d": 60.7,
+          "okx_funding_pctl_90d": 77.0,
           "oi_mcap_pctl": 92.0,
           "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 141646856.02,
+          "liq_24h_total_usd": 143613164.15,
           "fear_greed": 14.0,
           "price_chg_24h_pct": -1.64
         }
@@ -370,7 +370,7 @@
       }
     },
     {
-      "cluster_id": "T-T09-9885",
+      "cluster_id": "T-T09-8947",
       "stream": "TIDE",
       "lanes": [
         "T09"
@@ -393,14 +393,14 @@
       "devils_advocate": {
         "priced_in_score": 0,
         "exhaustion_flag": true,
-        "latency_min": 134.6,
+        "latency_min": 135.9,
         "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
         "missing_evidence": [],
         "endogenous_refs": {
-          "okx_funding_pctl_90d": 60.7,
+          "okx_funding_pctl_90d": 77.0,
           "oi_mcap_pctl": 92.0,
           "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 141646856.02,
+          "liq_24h_total_usd": 143613164.15,
           "fear_greed": 14.0,
           "price_chg_24h_pct": -1.64
         }
@@ -412,7 +412,7 @@
       }
     },
     {
-      "cluster_id": "T-T01-1415",
+      "cluster_id": "T-T01-8817",
       "stream": "TIDE",
       "lanes": [
         "T01"
@@ -437,14 +437,14 @@
       "devils_advocate": {
         "priced_in_score": 0,
         "exhaustion_flag": true,
-        "latency_min": 438.2,
+        "latency_min": 439.4,
         "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
         "missing_evidence": [],
         "endogenous_refs": {
-          "okx_funding_pctl_90d": 60.7,
+          "okx_funding_pctl_90d": 77.0,
           "oi_mcap_pctl": 92.0,
           "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 141646856.02,
+          "liq_24h_total_usd": 143613164.15,
           "fear_greed": 14.0,
           "price_chg_24h_pct": -1.64
         }
@@ -456,7 +456,7 @@
       }
     },
     {
-      "cluster_id": "T-T09-3817",
+      "cluster_id": "T-T09-4875",
       "stream": "TIDE",
       "lanes": [
         "T09"
@@ -479,14 +479,14 @@
       "devils_advocate": {
         "priced_in_score": 0,
         "exhaustion_flag": true,
-        "latency_min": 353.9,
+        "latency_min": 355.1,
         "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
         "missing_evidence": [],
         "endogenous_refs": {
-          "okx_funding_pctl_90d": 60.7,
+          "okx_funding_pctl_90d": 77.0,
           "oi_mcap_pctl": 92.0,
           "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 141646856.02,
+          "liq_24h_total_usd": 143613164.15,
           "fear_greed": 14.0,
           "price_chg_24h_pct": -1.64
         }
@@ -498,7 +498,7 @@
       }
     },
     {
-      "cluster_id": "T-T09-0257",
+      "cluster_id": "T-T09-9286",
       "stream": "TIDE",
       "lanes": [
         "T09"
@@ -521,14 +521,14 @@
       "devils_advocate": {
         "priced_in_score": 0,
         "exhaustion_flag": true,
-        "latency_min": 416.8,
+        "latency_min": 418.1,
         "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
         "missing_evidence": [],
         "endogenous_refs": {
-          "okx_funding_pctl_90d": 60.7,
+          "okx_funding_pctl_90d": 77.0,
           "oi_mcap_pctl": 92.0,
           "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 141646856.02,
+          "liq_24h_total_usd": 143613164.15,
           "fear_greed": 14.0,
           "price_chg_24h_pct": -1.64
         }
