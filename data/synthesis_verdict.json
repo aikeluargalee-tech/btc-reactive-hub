@@ -1,16 +1,17 @@
 {
   "schema_version": "1.0",
-  "verdict_id": "SYN-2026-12-21T0833Z",
+  "pack_no": 1,
+  "verdict_id": "SYN-2026-12-21T0913Z",
   "llm_adapter": "DISABLED_DETERMINISTIC",
-  "evaluated_utc": "2026-12-21T08:33:30Z",
-  "evaluated_sgt": "2026-12-21 16:33 SGT",
-  "expires_utc": "2026-12-21T12:33:30Z",
-  "expires_sgt": "2026-12-21 20:33 SGT",
+  "evaluated_utc": "2026-12-21T09:13:11Z",
+  "evaluated_sgt": "2026-12-21 17:13 SGT",
+  "expires_utc": "2026-12-21T13:13:11Z",
+  "expires_sgt": "2026-12-21 21:13 SGT",
   "confidence_status": "PARTIAL",
   "input_health": {
-    "tide_age_h": 0.16,
-    "lightning_age_min": 2.7,
-    "endogenous_age_h": 0.16,
+    "tide_age_h": 0.41,
+    "lightning_age_min": 38.9,
+    "endogenous_age_h": 0.41,
     "gate_status": "OK",
     "macro_matrix_state": "GREEN_NOISE",
     "coinglass_status": "OK",
@@ -18,7 +19,7 @@
   },
   "clusters": [
     {
-      "cluster_id": "L-L12-2154",
+      "cluster_id": "L-L12-8772",
       "stream": "LIGHTNING",
       "lanes": [
         "L12"
@@ -30,10 +31,10 @@
       "sources": [
         "gn_btc_protocol_quantum"
       ],
-      "item_count": 9,
-      "earliest_pub_ts": 1797824100.0,
-      "earliest_pub_utc": "2026-12-21 03:35 UTC",
-      "earliest_pub_sgt": "2026-12-21 11:35 SGT",
+      "item_count": 8,
+      "earliest_pub_ts": 1797828816.0,
+      "earliest_pub_utc": "2026-12-21 04:53 UTC",
+      "earliest_pub_sgt": "2026-12-21 12:53 SGT",
       "primary_urls": [
         "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRE8tcTVVWDVRR2tNbEw0d05kbm04aXhkX1FZRG55UkJKZmZlTE1ZV29hbW9zSUFZeHFsU0VDQWpNX3JMNXUwTVllNVRWZXlVZk1ZYnhISDRIUFlNNXlkUDlFN25XSXpRdTFUNW9WcDlPVFMzVmd0eHd0MTF0WEVrQUFTTUQydEItVmk3V0s3ZGx0cnBMbE1Ldg?oc=5",
         "https://news.google.com/rss/articles/CBMinwFBVV95cUxNREZFRHNjQ3JfTzJlckZ2eHlvZnVqemZPcll4ZnVER2xyX3JrbmZQZmh5dlU2YmlwMHJPcGIxbHBHM1B5dzNadmZNMFBLNjVibWtvU2xlb1ZOemQ2Q2NaQXV2NHRkdEhuN09fbEFIZFBrYUYyc2pKUXEycWFvR19LR0c4VkFtNm5EWHlOaS1pbVdpYXZkOVNUTmVpNGZseFU?oc=5",
@@ -44,14 +45,14 @@
       "devils_advocate": {
         "priced_in_score": 0,
         "exhaustion_flag": true,
-        "latency_min": 298.5,
+        "latency_min": 259.6,
         "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
         "missing_evidence": [],
         "endogenous_refs": {
-          "okx_funding_pctl_90d": 77.0,
+          "okx_funding_pctl_90d": 80.0,
           "oi_mcap_pctl": 92.0,
           "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 143613164.15,
+          "liq_24h_total_usd": 144960990.65,
           "fear_greed": 14.0,
           "price_chg_24h_pct": -1.64
         }
@@ -63,7 +64,7 @@
       }
     },
     {
-      "cluster_id": "L-L10-0105",
+      "cluster_id": "L-L10-4352",
       "stream": "LIGHTNING",
       "lanes": [
         "L10"
@@ -87,14 +88,14 @@
       "devils_advocate": {
         "priced_in_score": 0,
         "exhaustion_flag": true,
-        "latency_min": 290.2,
+        "latency_min": 329.9,
         "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
         "missing_evidence": [],
         "endogenous_refs": {
-          "okx_funding_pctl_90d": 77.0,
+          "okx_funding_pctl_90d": 80.0,
           "oi_mcap_pctl": 92.0,
           "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 143613164.15,
+          "liq_24h_total_usd": 144960990.65,
           "fear_greed": 14.0,
           "price_chg_24h_pct": -1.64
         }
@@ -106,37 +107,38 @@
       }
     },
     {
-      "cluster_id": "L-L15-6336",
+      "cluster_id": "L-L15-9507",
       "stream": "LIGHTNING",
       "lanes": [
         "L15"
       ],
-      "root_driver": "Stablecoin Market Cap Recovers $1.45 Billion From December Low as Outflows Ease - bloomingbit",
+      "root_driver": "The GENIUS Act: New Rules Set to Transform the US Stablecoin Market in 2027 - MEXC",
       "news_type": "SOFT_CHATTER",
       "source_tier": "UNVERIFIED",
       "independent_sources_n": 1,
       "sources": [
         "gn_stablecoin_liquidity"
       ],
-      "item_count": 1,
+      "item_count": 2,
       "earliest_pub_ts": 1797827153.0,
       "earliest_pub_utc": "2026-12-21 04:25 UTC",
       "earliest_pub_sgt": "2026-12-21 12:25 SGT",
       "primary_urls": [
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xTHhxMWd3MnNBOXVTWkMycENGUk5GdjYtdjRWVDhVNmk1OXVxLTFJUVJPSDVoaTZCZWFwRnh2X2dHSHZ6MGpqSHh4bHJPZ1VDTkxWTUowV1NWM0wtbnpoNEExZGlyMDFzM2lmdFVIaVk?oc=5",
         "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hNlN6WGlCWW5QX09LMHF6eklLaERTaTkwOG9uTG54RHlTMHZZX0ZkN2ZOaGlEcVIzRzQzRGV3ZXpyN2N1SG5jLWVLRm9PcUhkamRiRQ?oc=5"
       ],
       "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
       "devils_advocate": {
         "priced_in_score": 0,
         "exhaustion_flag": true,
-        "latency_min": 247.6,
+        "latency_min": 287.3,
         "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
         "missing_evidence": [],
         "endogenous_refs": {
-          "okx_funding_pctl_90d": 77.0,
+          "okx_funding_pctl_90d": 80.0,
           "oi_mcap_pctl": 92.0,
           "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 143613164.15,
+          "liq_24h_total_usd": 144960990.65,
           "fear_greed": 14.0,
           "price_chg_24h_pct": -1.64
         }
@@ -148,7 +150,52 @@
       }
     },
     {
-      "cluster_id": "T-T09-6719",
+      "cluster_id": "T-T01-5687",
+      "stream": "TIDE",
+      "lanes": [
+        "T01"
+      ],
+      "root_driver": "Federal Reserve Bank of Dallas: Outlook for Oil and Gas Explorati... - Industrial Info Resources",
+      "news_type": "SOFT_CHATTER",
+      "source_tier": "UNVERIFIED",
+      "independent_sources_n": 1,
+      "sources": [
+        "gn_macro_fed"
+      ],
+      "item_count": 18,
+      "earliest_pub_ts": 1797824520.0,
+      "earliest_pub_utc": "2026-12-21 03:42 UTC",
+      "earliest_pub_sgt": "2026-12-21 11:42 SGT",
+      "primary_urls": [
+        "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQlQ3cnh1QjU0NnVrVHJ1WjZHYVBYU2s1bkd2OEhmcktUM2x6RnUzLWx3YW15Tmd3dnBXb0RNMEN2eEYxeHJORTJqYjhYWlhJQ3pmQ3hZQmRFdnNzVkZaM1Bfa0hpN3dKVW9NUTltNWhaam10WU0wUnJyVWFrWFlKcmxYbGc3TzhFZEFqbTRFc0s5cWppaWhsaHpiYmhfLVhrRmZHNHNwZDVjS3VHc3gwNV9WM0lERWt1RXVBbG1tUHBTaG9PZGpIZVpIUFRQZUJRazQtTVVMY2lXbHJPYWVNTmJOek4?oc=5",
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xNWNEMU12aS1YclBFSFJHN2VCX0p3a1BrdVRSVGZRYnFBcnVRR0lYcDNhMUVvd1N4MzY0bkNJdFVBanVPMXdoVlFFSnpvTjlDMm9wdUVMaC1kYUtRTUMzOWN4MW1MNHJmWThTams4b2JzS1lIUXRHN2pR?oc=5",
+        "https://news.google.com/rss/articles/CBMiigJBVV95cUxOSjV5WGtlRXZTTVdQSng5elpzVFREYnlRaGNiQXVzM1Y3cF9qN09rYlRuaFhnZ2cxTWRMTm4xSVY2MF95UzlWdW9MclR5NmN2NjZpTDdpaFNKODNSYzQ3QnJmRDVoOFpBN1B4Y0pyWjVadUxUUEdIek9ZUUczNnVlZERxS24xLW9RbTMyM3UyRjlPRnVrem1QWFY4alFGSlcxX29hcVg3eEpGci1wS3I4LXMwZWxVTkxCY1lENG1kY291NnVMcTZiM2NQRG1uR2pkb1J6Rl92NmdTSGNVZF9JMlNwUWRPSksxWHR1ZnN1OXRkZmhubWc2UlhyNkJXSzJ6cWNZYWU0TWVmZw?oc=5",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE81aFJ5Unc5ckQ5V3c3YmFOcFE2WC11c0kxX25xTS1zaTRocHhCby1IV3o5aWs0RGt4OW1yTjFfLUdDNHVHdWlzS2k1THJRdzVSVklEVXk5RjZFcEpfWFQ1TG9XT3JaaXhxYmc?oc=5"
+      ],
+      "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
+      "devils_advocate": {
+        "priced_in_score": 0,
+        "exhaustion_flag": true,
+        "latency_min": 331.2,
+        "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
+        "missing_evidence": [],
+        "endogenous_refs": {
+          "okx_funding_pctl_90d": 80.0,
+          "oi_mcap_pctl": 92.0,
+          "dvol_pctl_251d": 95.6,
+          "liq_24h_total_usd": 144960990.65,
+          "fear_greed": 14.0,
+          "price_chg_24h_pct": -1.64
+        }
+      },
+      "reaction": {
+        "band": "AMBIENT",
+        "veto_codes": [],
+        "rule_triggered": "DEFAULT_AMBIENT"
+      }
+    },
+    {
+      "cluster_id": "T-T09-4407",
       "stream": "TIDE",
       "lanes": [
         "T09"
@@ -162,10 +209,10 @@
         "gn_btc_breaking",
         "theblock_all"
       ],
-      "item_count": 28,
-      "earliest_pub_ts": 1797822937.0,
-      "earliest_pub_utc": "2026-12-21 03:15 UTC",
-      "earliest_pub_sgt": "2026-12-21 11:15 SGT",
+      "item_count": 27,
+      "earliest_pub_ts": 1797826247.0,
+      "earliest_pub_utc": "2026-12-21 04:10 UTC",
+      "earliest_pub_sgt": "2026-12-21 12:10 SGT",
       "primary_urls": [
         "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
         "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
@@ -176,14 +223,14 @@
       "devils_advocate": {
         "priced_in_score": 0,
         "exhaustion_flag": true,
-        "latency_min": 317.9,
+        "latency_min": 302.4,
         "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
         "missing_evidence": [],
         "endogenous_refs": {
-          "okx_funding_pctl_90d": 77.0,
+          "okx_funding_pctl_90d": 80.0,
           "oi_mcap_pctl": 92.0,
           "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 143613164.15,
+          "liq_24h_total_usd": 144960990.65,
           "fear_greed": 14.0,
           "price_chg_24h_pct": -1.64
         }
@@ -195,52 +242,7 @@
       }
     },
     {
-      "cluster_id": "T-T01-9725",
-      "stream": "TIDE",
-      "lanes": [
-        "T01"
-      ],
-      "root_driver": "Middle East - MUFG Research",
-      "news_type": "SOFT_CHATTER",
-      "source_tier": "UNVERIFIED",
-      "independent_sources_n": 1,
-      "sources": [
-        "gn_macro_fed"
-      ],
-      "item_count": 17,
-      "earliest_pub_ts": 1797824520.0,
-      "earliest_pub_utc": "2026-12-21 03:42 UTC",
-      "earliest_pub_sgt": "2026-12-21 11:42 SGT",
-      "primary_urls": [
-        "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xNWNEMU12aS1YclBFSFJHN2VCX0p3a1BrdVRSVGZRYnFBcnVRR0lYcDNhMUVvd1N4MzY0bkNJdFVBanVPMXdoVlFFSnpvTjlDMm9wdUVMaC1kYUtRTUMzOWN4MW1MNHJmWThTams4b2JzS1lIUXRHN2pR?oc=5",
-        "https://news.google.com/rss/articles/CBMiigJBVV95cUxOSjV5WGtlRXZTTVdQSng5elpzVFREYnlRaGNiQXVzM1Y3cF9qN09rYlRuaFhnZ2cxTWRMTm4xSVY2MF95UzlWdW9MclR5NmN2NjZpTDdpaFNKODNSYzQ3QnJmRDVoOFpBN1B4Y0pyWjVadUxUUEdIek9ZUUczNnVlZERxS24xLW9RbTMyM3UyRjlPRnVrem1QWFY4alFGSlcxX29hcVg3eEpGci1wS3I4LXMwZWxVTkxCY1lENG1kY291NnVMcTZiM2NQRG1uR2pkb1J6Rl92NmdTSGNVZF9JMlNwUWRPSksxWHR1ZnN1OXRkZmhubWc2UlhyNkJXSzJ6cWNZYWU0TWVmZw?oc=5",
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE81aFJ5Unc5ckQ5V3c3YmFOcFE2WC11c0kxX25xTS1zaTRocHhCby1IV3o5aWs0RGt4OW1yTjFfLUdDNHVHdWlzS2k1THJRdzVSVklEVXk5RjZFcEpfWFQ1TG9XT3JaaXhxYmc?oc=5",
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNWxzU21udHRSZHpfZDJiOTJoeUl4bHRXQXVXZzJpbEpDOVhjcVFPM2QtaTJSU25NRS12eWgyOWtNVFpUQkRBeXJRSklRSzVEV1lPeWZWNHhvXzZvVkRraEhadEkwc1FhSjdfa0szRFpIa3l3bGExWGN3bjBORXNrZS1rSlRVcjF4c2NnaXNWRTJXTXhDZ1pmRDBnMFlWYThDSEdaTHEzTW9oa2xIWVNGRGFRUmxITHFSTS15c1RJNGE?oc=5"
-      ],
-      "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
-      "devils_advocate": {
-        "priced_in_score": 0,
-        "exhaustion_flag": true,
-        "latency_min": 291.5,
-        "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
-        "missing_evidence": [],
-        "endogenous_refs": {
-          "okx_funding_pctl_90d": 77.0,
-          "oi_mcap_pctl": 92.0,
-          "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 143613164.15,
-          "fear_greed": 14.0,
-          "price_chg_24h_pct": -1.64
-        }
-      },
-      "reaction": {
-        "band": "AMBIENT",
-        "veto_codes": [],
-        "rule_triggered": "DEFAULT_AMBIENT"
-      }
-    },
-    {
-      "cluster_id": "T-T09-7249",
+      "cluster_id": "T-T09-3734",
       "stream": "TIDE",
       "lanes": [
         "T09"
@@ -265,14 +267,14 @@
       "devils_advocate": {
         "priced_in_score": 0,
         "exhaustion_flag": true,
-        "latency_min": 209.4,
+        "latency_min": 249.1,
         "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
         "missing_evidence": [],
         "endogenous_refs": {
-          "okx_funding_pctl_90d": 77.0,
+          "okx_funding_pctl_90d": 80.0,
           "oi_mcap_pctl": 92.0,
           "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 143613164.15,
+          "liq_24h_total_usd": 144960990.65,
           "fear_greed": 14.0,
           "price_chg_24h_pct": -1.64
         }
@@ -284,7 +286,7 @@
       }
     },
     {
-      "cluster_id": "T-T06-3855",
+      "cluster_id": "T-T06-6315",
       "stream": "TIDE",
       "lanes": [
         "T06"
@@ -310,14 +312,14 @@
       "devils_advocate": {
         "priced_in_score": 0,
         "exhaustion_flag": true,
-        "latency_min": 289.8,
+        "latency_min": 329.5,
         "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
         "missing_evidence": [],
         "endogenous_refs": {
-          "okx_funding_pctl_90d": 77.0,
+          "okx_funding_pctl_90d": 80.0,
           "oi_mcap_pctl": 92.0,
           "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 143613164.15,
+          "liq_24h_total_usd": 144960990.65,
           "fear_greed": 14.0,
           "price_chg_24h_pct": -1.64
         }
@@ -329,7 +331,7 @@
       }
     },
     {
-      "cluster_id": "T-T01-1230",
+      "cluster_id": "T-T01-0386",
       "stream": "TIDE",
       "lanes": [
         "T01"
@@ -353,14 +355,14 @@
       "devils_advocate": {
         "priced_in_score": 0,
         "exhaustion_flag": true,
-        "latency_min": 137.5,
+        "latency_min": 177.2,
         "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
         "missing_evidence": [],
         "endogenous_refs": {
-          "okx_funding_pctl_90d": 77.0,
+          "okx_funding_pctl_90d": 80.0,
           "oi_mcap_pctl": 92.0,
           "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 143613164.15,
+          "liq_24h_total_usd": 144960990.65,
           "fear_greed": 14.0,
           "price_chg_24h_pct": -1.64
         }
@@ -372,7 +374,7 @@
       }
     },
     {
-      "cluster_id": "T-T09-3470",
+      "cluster_id": "T-T09-7337",
       "stream": "TIDE",
       "lanes": [
         "T09"
@@ -395,14 +397,14 @@
       "devils_advocate": {
         "priced_in_score": 0,
         "exhaustion_flag": true,
-        "latency_min": 143.3,
+        "latency_min": 183.0,
         "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
         "missing_evidence": [],
         "endogenous_refs": {
-          "okx_funding_pctl_90d": 77.0,
+          "okx_funding_pctl_90d": 80.0,
           "oi_mcap_pctl": 92.0,
           "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 143613164.15,
+          "liq_24h_total_usd": 144960990.65,
           "fear_greed": 14.0,
           "price_chg_24h_pct": -1.64
         }
@@ -414,7 +416,7 @@
       }
     },
     {
-      "cluster_id": "T-T01-3734",
+      "cluster_id": "T-T01-3767",
       "stream": "TIDE",
       "lanes": [
         "T01"
@@ -438,14 +440,14 @@
       "devils_advocate": {
         "priced_in_score": 0,
         "exhaustion_flag": true,
-        "latency_min": 201.5,
+        "latency_min": 241.2,
         "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
         "missing_evidence": [],
         "endogenous_refs": {
-          "okx_funding_pctl_90d": 77.0,
+          "okx_funding_pctl_90d": 80.0,
           "oi_mcap_pctl": 92.0,
           "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 143613164.15,
+          "liq_24h_total_usd": 144960990.65,
           "fear_greed": 14.0,
           "price_chg_24h_pct": -1.64
         }
@@ -457,7 +459,7 @@
       }
     },
     {
-      "cluster_id": "T-T01-6176",
+      "cluster_id": "T-T01-2912",
       "stream": "TIDE",
       "lanes": [
         "T01"
@@ -480,14 +482,14 @@
       "devils_advocate": {
         "priced_in_score": 0,
         "exhaustion_flag": true,
-        "latency_min": 243.5,
+        "latency_min": 283.2,
         "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
         "missing_evidence": [],
         "endogenous_refs": {
-          "okx_funding_pctl_90d": 77.0,
+          "okx_funding_pctl_90d": 80.0,
           "oi_mcap_pctl": 92.0,
           "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 143613164.15,
+          "liq_24h_total_usd": 144960990.65,
           "fear_greed": 14.0,
           "price_chg_24h_pct": -1.64
         }
@@ -499,7 +501,7 @@
       }
     },
     {
-      "cluster_id": "T-T09-2044",
+      "cluster_id": "T-T09-4121",
       "stream": "TIDE",
       "lanes": [
         "T09"
@@ -523,14 +525,14 @@
       "devils_advocate": {
         "priced_in_score": 0,
         "exhaustion_flag": true,
-        "latency_min": 281.5,
+        "latency_min": 321.2,
         "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
         "missing_evidence": [],
         "endogenous_refs": {
-          "okx_funding_pctl_90d": 77.0,
+          "okx_funding_pctl_90d": 80.0,
           "oi_mcap_pctl": 92.0,
           "dvol_pctl_251d": 95.6,
-          "liq_24h_total_usd": 143613164.15,
+          "liq_24h_total_usd": 144960990.65,
           "fear_greed": 14.0,
           "price_chg_24h_pct": -1.64
         }
