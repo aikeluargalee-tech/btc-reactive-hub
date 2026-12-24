@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
   "app": "btc-reactive-hub",
-  "pack_no": 10,
-  "built_ts": 1798068424.0,
-  "built_utc": "2026-12-23 23:27 UTC",
-  "built_sgt": "2026-12-24 07:27 SGT",
-  "built_iso_utc": "2026-12-23T23:27:03Z",
+  "pack_no": 11,
+  "built_ts": 1798083603.0,
+  "built_utc": "2026-12-24 03:40 UTC",
+  "built_sgt": "2026-12-24 11:40 SGT",
+  "built_iso_utc": "2026-12-24T03:40:03Z",
   "sources": {
     "nav": {
       "name": "BTC-AI-Navigator",
@@ -38,33 +38,33 @@
   "source_health": {
     "nav": {
       "status": "PARTIAL",
-      "age_h": 0.58,
+      "age_h": 0.44,
       "error": null
     },
     "gate": {
       "status": "OK",
-      "age_h": 17.46,
+      "age_h": 21.68,
       "torn": false,
       "error": null
     },
     "news": {
       "status": "DEGRADED",
-      "age_min": 108.6,
+      "age_min": 101.2,
       "healthy": 29,
       "failed": 1,
       "error": null
     },
     "macro": {
       "status": "GREEN_NOISE",
-      "age_min": 36.2,
+      "age_min": 28.4,
       "score": 0,
-      "tradfi_open": false,
+      "tradfi_open": true,
       "error": null
     },
     "coinglass": {
       "status": "OK",
-      "age_h": 3.51,
-      "batch": 32,
+      "age_h": 3.38,
+      "batch": 33,
       "error": null
     }
   },
@@ -76,18 +76,18 @@
   },
   "verdict": {
     "schema_version": "1.0",
-    "pack_no": 10,
-    "verdict_id": "SYN-2026-12-23T2327Z",
+    "pack_no": 11,
+    "verdict_id": "SYN-2026-12-24T0340Z",
     "llm_adapter": "DISABLED_DETERMINISTIC",
-    "evaluated_utc": "2026-12-23T23:27:03Z",
-    "evaluated_sgt": "2026-12-24 07:27 SGT",
-    "expires_utc": "2026-12-24T03:27:03Z",
-    "expires_sgt": "2026-12-24 11:27 SGT",
+    "evaluated_utc": "2026-12-24T03:40:03Z",
+    "evaluated_sgt": "2026-12-24 11:40 SGT",
+    "expires_utc": "2026-12-24T07:40:03Z",
+    "expires_sgt": "2026-12-24 15:40 SGT",
     "confidence_status": "PARTIAL",
     "input_health": {
-      "tide_age_h": 0.58,
-      "lightning_age_min": 108.6,
-      "endogenous_age_h": 0.58,
+      "tide_age_h": 0.44,
+      "lightning_age_min": 101.2,
+      "endogenous_age_h": 0.44,
       "gate_status": "OK",
       "macro_matrix_state": "GREEN_NOISE",
       "coinglass_status": "OK",
@@ -95,50 +95,95 @@
     },
     "clusters": [
       {
-        "cluster_id": "L-L16-1025",
+        "cluster_id": "L-L15-3468",
         "stream": "LIGHTNING",
         "lanes": [
-          "L16"
+          "L15"
         ],
-        "root_driver": "GOT (Gothenburg) on 2026-12-23",
-        "news_type": "HARD_ACT",
-        "source_tier": "PRIMARY",
+        "root_driver": "OCC reviews 12-month stablecoin backstop after warnings on issuer viability - Cryptopolitan",
+        "news_type": "SOFT_CHATTER",
+        "source_tier": "UNVERIFIED",
         "independent_sources_n": 1,
         "sources": [
-          "cloudflare_status"
+          "gn_stablecoin_liquidity"
         ],
-        "item_count": 2,
-        "earliest_pub_ts": 1798049280.0,
-        "earliest_pub_utc": "2026-12-23 18:08 UTC",
-        "earliest_pub_sgt": "2026-12-24 02:08 SGT",
+        "item_count": 5,
+        "earliest_pub_ts": 1798058700.0,
+        "earliest_pub_utc": "2026-12-23 20:45 UTC",
+        "earliest_pub_sgt": "2026-12-24 04:45 SGT",
         "primary_urls": [
-          "https://www.cloudflarestatus.com/incidents/5z3l0i5ws5b1",
-          "https://www.cloudflarestatus.com/incidents/k05f87xs977v"
+          "https://news.google.com/rss/articles/CBMifEFVX3lxTE04bUFqRXhtaFZMSVRjbXNJelh6X2pJX3JZS1pxcUp0dUMxQURpWXBlQjJqaXhTV18zekJhVDVLSEV4dHVoeG9KMURpTWNJb1FCaTVzMGlOMTRlNW11VXk1UWo1NHhzMHBGZFF5N2RJTURFX2FwRi14YnpIMDQ?oc=5",
+          "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTU1xSDlSMjk2UW1lcVBGY09ZUVF0ampZR2dhSFBvX0hfczhqZlQ3MmR3aHkwb2lWZnAxbzRzZXJHRGMtMXpsWWk4ZFo3RGFlNm1kX0tOajBWRVVlNF9ia2ZsR2tlVlByNzZ3M3RhRUV5YXRiZTdVZ1A1d2YwRWc1amk2bDdsYUh1QnM1YklEbVRzOFpjYmNlN2t3NA?oc=5",
+          "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMjhnOUdmUUJidzVDZktQVmhyWVBlenN6UTFGSE1OSGhqMngydVdxb0xWYXFJdDRTN2dKTzV2SW1GVDlhbHhPNm9WYU03U3MwazFrUlY3RFBWWWQxaS13YWxUc2dJcHhnNWVQVzg2M1dNWEp5SjYyb3lRN1J6V1NzdlN4TEQwYl9WeVc2UzZR?oc=5",
+          "https://news.google.com/rss/articles/CBMisgFBVV95cUxNekh3T0xkMUhEQzRvTlhTMEk1NHdvTFBiUEpxNXd2eUoyemlGQ1lSNE82OGY2MzAxVXpqYVRyRmlPWlZNV3FicGdaSzJmYTUxOWpyY3BLYkRxdFMyQ2ZNbG13ZzdvSVFfSHNEby1rVVJ1WFJZMVUtQ0FxUXh0eHphTVRVX0hZSElJYlk5aTAyQTU5NlREYlpINnRPU2dwVVhMdG9WWFRpVWRyaVVjSnFWdVFR?oc=5"
         ],
         "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
         "devils_advocate": {
           "priced_in_score": 0,
           "exhaustion_flag": true,
-          "latency_min": 319.1,
+          "latency_min": 415.1,
           "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
           "missing_evidence": [],
           "endogenous_refs": {
-            "okx_funding_pctl_90d": 82.2,
-            "oi_mcap_pctl": 93.0,
-            "dvol_pctl_251d": 92.0,
-            "liq_24h_total_usd": 106161795.7,
-            "fear_greed": 10.0,
-            "price_chg_24h_pct": 3.69
+            "okx_funding_pctl_90d": 76.3,
+            "oi_mcap_pctl": 96.0,
+            "dvol_pctl_251d": 91.6,
+            "liq_24h_total_usd": 55588948.34,
+            "fear_greed": 13.0,
+            "price_chg_24h_pct": -1.72
           }
         },
         "reaction": {
           "band": "AMBIENT",
           "veto_codes": [],
-          "rule_triggered": "T1_NON_CORE_OR_ALTCOIN_ITEM"
+          "rule_triggered": "DEFAULT_AMBIENT"
         }
       },
       {
-        "cluster_id": "L-L11-7354",
+        "cluster_id": "L-L12-8697",
+        "stream": "LIGHTNING",
+        "lanes": [
+          "L12"
+        ],
+        "root_driver": "Citrix Adds Post-Quantum Cryptography to NetScaler and VDI - THE ELEC, Korea Electronics Industry Media",
+        "news_type": "SOFT_CHATTER",
+        "source_tier": "UNVERIFIED",
+        "independent_sources_n": 1,
+        "sources": [
+          "gn_btc_protocol_quantum"
+        ],
+        "item_count": 2,
+        "earliest_pub_ts": 1798066309.0,
+        "earliest_pub_utc": "2026-12-23 22:51 UTC",
+        "earliest_pub_sgt": "2026-12-24 06:51 SGT",
+        "primary_urls": [
+          "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtdk5mTnUtVVdJd09UaGwyWDgxSm4wTVRwOGNjWWZlRFBERGIyOW92b1pySXlTSE84SU5vbEVuZWQwakhSQ09vSmdzbXIwZGhKSUZCX2Fod1d5LVIwSEFwU2lsdXRoVmc?oc=5",
+          "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ202WDdMRXhHYnZTZVN1MmN0N2lDbFpXMmVmYUZzTjdjTlBaVlA3X3hpUHpjZHhGR3ZjOUxOVmk0X2hWdFhORWVvM1JsZ1FKREV5bEVBQVZNLVVGMkt4Qk9zNmtQUUxsVU5lSk83OHhOR3NwNnh5Q0Z1RGhQS0FUX196NkJjdDJCY3ZPRjhyTGNZUzVERU1lLUFfNWd6Mlh4OHQ1MHZUQ2RhcnpudlRJRUN0cFhtbjFxaUtwZGFGajd2YXB0YS15NkRLODBfcXpRYWtfZG5aT3JHX0l6akE?oc=5"
+        ],
+        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
+        "devils_advocate": {
+          "priced_in_score": 0,
+          "exhaustion_flag": true,
+          "latency_min": 288.2,
+          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
+          "missing_evidence": [],
+          "endogenous_refs": {
+            "okx_funding_pctl_90d": 76.3,
+            "oi_mcap_pctl": 96.0,
+            "dvol_pctl_251d": 91.6,
+            "liq_24h_total_usd": 55588948.34,
+            "fear_greed": 13.0,
+            "price_chg_24h_pct": -1.72
+          }
+        },
+        "reaction": {
+          "band": "AMBIENT",
+          "veto_codes": [],
+          "rule_triggered": "DEFAULT_AMBIENT"
+        }
+      },
+      {
+        "cluster_id": "L-L11-1226",
         "stream": "LIGHTNING",
         "lanes": [
           "L11"
@@ -150,27 +195,28 @@
         "sources": [
           "ledger_status"
         ],
-        "item_count": 1,
+        "item_count": 2,
         "earliest_pub_ts": 1798061752.0,
         "earliest_pub_utc": "2026-12-23 21:35 UTC",
         "earliest_pub_sgt": "2026-12-24 05:35 SGT",
         "primary_urls": [
+          "https://status.ledger.com/incidents/0697d8ppjzcl",
           "https://status.ledger.com/incidents/5ckzx9nf57xc"
         ],
         "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
         "devils_advocate": {
           "priced_in_score": -1,
           "exhaustion_flag": true,
-          "latency_min": 111.2,
+          "latency_min": 364.2,
           "counter_thesis": "Fresh T1 core Lightning event against elevated OI/funding positioning — treat as unpriced until confirmed.",
           "missing_evidence": [],
           "endogenous_refs": {
-            "okx_funding_pctl_90d": 82.2,
-            "oi_mcap_pctl": 93.0,
-            "dvol_pctl_251d": 92.0,
-            "liq_24h_total_usd": 106161795.7,
-            "fear_greed": 10.0,
-            "price_chg_24h_pct": 3.69
+            "okx_funding_pctl_90d": 76.3,
+            "oi_mcap_pctl": 96.0,
+            "dvol_pctl_251d": 91.6,
+            "liq_24h_total_usd": 55588948.34,
+            "fear_greed": 13.0,
+            "price_chg_24h_pct": -1.72
           }
         },
         "reaction": {
@@ -180,127 +226,84 @@
         }
       },
       {
-        "cluster_id": "L-L15-8406",
+        "cluster_id": "L-L16-5214",
         "stream": "LIGHTNING",
         "lanes": [
-          "L15"
+          "L16"
         ],
-        "root_driver": "VanEck Automated U.S. Government Liquidity Trust - Holdings, Costs, Key Risks - Seeking Alpha",
-        "news_type": "SOFT_CHATTER",
-        "source_tier": "UNVERIFIED",
+        "root_driver": "GOT (Gothenburg) on 2026-12-23",
+        "news_type": "HARD_ACT",
+        "source_tier": "PRIMARY",
         "independent_sources_n": 1,
         "sources": [
-          "gn_stablecoin_liquidity"
-        ],
-        "item_count": 3,
-        "earliest_pub_ts": 1798050873.0,
-        "earliest_pub_utc": "2026-12-23 18:34 UTC",
-        "earliest_pub_sgt": "2026-12-24 02:34 SGT",
-        "primary_urls": [
-          "https://news.google.com/rss/articles/CBMisgFBVV95cUxNekh3T0xkMUhEQzRvTlhTMEk1NHdvTFBiUEpxNXd2eUoyemlGQ1lSNE82OGY2MzAxVXpqYVRyRmlPWlZNV3FicGdaSzJmYTUxOWpyY3BLYkRxdFMyQ2ZNbG13ZzdvSVFfSHNEby1rVVJ1WFJZMVUtQ0FxUXh0eHphTVRVX0hZSElJYlk5aTAyQTU5NlREYlpINnRPU2dwVVhMdG9WWFRpVWRyaVVjSnFWdVFR?oc=5",
-          "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdzQxWHltUHYtT0tHZkNwQ1gyeHdpX3VOekZXeWVfbm9BSjJVcmJuUWNwUTBZU2hFWXY2Tndka2k1MWNWVjlMSDBOVGVOVm9CUGhvQllqV1Jwd1M1OVBMOER6QXUwQUlKR1dLdVhxWTNqOTZ0ekVUOXBCM3RmT1hlSmZLNy15Y0VZOExSaF9XcjROVGhGVk5NMXZGb2x5a3JiMFRhcmc4NXlKRGk0cXFLenlrZW9ER3pzSVRWWk94Nl85TVg1VDZNLVFwVmRiVGVsZ3F5REVDWEw1bTNzTEhJeXhLY2ZaZ3hf?oc=5",
-          "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tSUNPa05mQU8tOGlWdFV6alppaEtKQUFMeVNJamoyaThlR3lyS1E1ZHViTWluaVF0bC1CZk83eEZNWlgtcEN1Ykt5alYzX2ZKeHR3cnZGNlFUWWM4VFFLN3FEdEJqOXBPbHZLdkUzNA?oc=5"
-        ],
-        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
-        "devils_advocate": {
-          "priced_in_score": 0,
-          "exhaustion_flag": true,
-          "latency_min": 292.5,
-          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
-          "missing_evidence": [],
-          "endogenous_refs": {
-            "okx_funding_pctl_90d": 82.2,
-            "oi_mcap_pctl": 93.0,
-            "dvol_pctl_251d": 92.0,
-            "liq_24h_total_usd": 106161795.7,
-            "fear_greed": 10.0,
-            "price_chg_24h_pct": 3.69
-          }
-        },
-        "reaction": {
-          "band": "AMBIENT",
-          "veto_codes": [],
-          "rule_triggered": "DEFAULT_AMBIENT"
-        }
-      },
-      {
-        "cluster_id": "L-L12-9736",
-        "stream": "LIGHTNING",
-        "lanes": [
-          "L12"
-        ],
-        "root_driver": "PLANET Technology USA Brings Post-Quantum Cryptography to Edge and OT Networks - Newswire",
-        "news_type": "SOFT_CHATTER",
-        "source_tier": "UNVERIFIED",
-        "independent_sources_n": 1,
-        "sources": [
-          "gn_btc_protocol_quantum"
-        ],
-        "item_count": 3,
-        "earliest_pub_ts": 1798049069.0,
-        "earliest_pub_utc": "2026-12-23 18:04 UTC",
-        "earliest_pub_sgt": "2026-12-24 02:04 SGT",
-        "primary_urls": [
-          "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRXNUa2JMQUhJck12bzFDTHRXYXhuV2VXZklCdkg2NVNOTllKT0czeDM3OGRod05yOUdGMll5ZUwza0ZfYXJic01QcDJnZlIwX245czdPUlA1R29ldGJhTTRiOVUzT21nRnRHdV9QczJ5UHc2eFFYN0tSTS1pNzZmNjJEVTVpdzJsVFhUZVFwMTI0cXZiU2dJVDBBNDdtR3Z0NEhSMVZIVWZhU1hpWjNUY2dTU2FwQnd0OG1XQXV6bi02eVk2b1lXcnlhUm9pM0gydE5HMGh3dm1jQm1Odzd1UDgyYU0?oc=5",
-          "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZemZpM05fbUsySmxWaExZTzJTOUxOUDFESUxtRlNYeGNnNHNoS0UxazR3S3VQS1RzcFAyVkZPXzFETVRqbGhEUkM0V0lRcnRuWGZJUkhBZWUwWDVkV1BpbU5Za3hLZzAwaXpzeUZ3R1dqa1c5UFE?oc=5",
-          "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRaDBaNUxqekhSYWpSMFl3eTBFZGo3Zmx0UTBXNWVyVVZtUTFoRlV3WDVoOUlnQjExMEk1WE9aRk9qU21mODlXZnlJLVpXV1k1N0d0dGNOemM0WEJBMThZdVZwM2dlR3ZhRTdPcGxab1ZmN3pCZ0hr?oc=5"
-        ],
-        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
-        "devils_advocate": {
-          "priced_in_score": 0,
-          "exhaustion_flag": true,
-          "latency_min": 322.6,
-          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
-          "missing_evidence": [],
-          "endogenous_refs": {
-            "okx_funding_pctl_90d": 82.2,
-            "oi_mcap_pctl": 93.0,
-            "dvol_pctl_251d": 92.0,
-            "liq_24h_total_usd": 106161795.7,
-            "fear_greed": 10.0,
-            "price_chg_24h_pct": 3.69
-          }
-        },
-        "reaction": {
-          "band": "AMBIENT",
-          "veto_codes": [],
-          "rule_triggered": "DEFAULT_AMBIENT"
-        }
-      },
-      {
-        "cluster_id": "L-L10-5434",
-        "stream": "LIGHTNING",
-        "lanes": [
-          "L10"
-        ],
-        "root_driver": "Evernode Exploit Drains Over 2,000 Accounts as EVR Token Plunges - Bitcoin News",
-        "news_type": "SOFT_CHATTER",
-        "source_tier": "UNVERIFIED",
-        "independent_sources_n": 1,
-        "sources": [
-          "gn_crypto_exchange_risk"
+          "cloudflare_status"
         ],
         "item_count": 1,
-        "earliest_pub_ts": 1798056147.0,
-        "earliest_pub_utc": "2026-12-23 20:02 UTC",
-        "earliest_pub_sgt": "2026-12-24 04:02 SGT",
+        "earliest_pub_ts": 1798066800.0,
+        "earliest_pub_utc": "2026-12-23 23:00 UTC",
+        "earliest_pub_sgt": "2026-12-24 07:00 SGT",
         "primary_urls": [
-          "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZThVd0luRi1YVE9tTVpKOEhyY2E0TXVobUJFcnA1LXhjSHByVEl3YnN0Ym9TbkQ2aWl2cEtzVWM1X2ttbnZ5cjE2aG5RWTBQXzNoQzN4VXQ2NVpwUGZfQjI4WW5IeUhwQ2x3X0lVVGJOSHEzWUVfZm54VW5BSzNYMFg0b3hTTUpSMy00azdRT1VFMElLeTZUMExvWQ?oc=5"
+          "https://www.cloudflarestatus.com/incidents/5z3l0i5ws5b1"
         ],
         "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
         "devils_advocate": {
           "priced_in_score": 0,
           "exhaustion_flag": true,
-          "latency_min": 204.6,
+          "latency_min": 280.1,
           "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
           "missing_evidence": [],
           "endogenous_refs": {
-            "okx_funding_pctl_90d": 82.2,
-            "oi_mcap_pctl": 93.0,
-            "dvol_pctl_251d": 92.0,
-            "liq_24h_total_usd": 106161795.7,
-            "fear_greed": 10.0,
-            "price_chg_24h_pct": 3.69
+            "okx_funding_pctl_90d": 76.3,
+            "oi_mcap_pctl": 96.0,
+            "dvol_pctl_251d": 91.6,
+            "liq_24h_total_usd": 55588948.34,
+            "fear_greed": 13.0,
+            "price_chg_24h_pct": -1.72
+          }
+        },
+        "reaction": {
+          "band": "AMBIENT",
+          "veto_codes": [],
+          "rule_triggered": "T1_NON_CORE_OR_ALTCOIN_ITEM"
+        }
+      },
+      {
+        "cluster_id": "T-T09-2935",
+        "stream": "TIDE",
+        "lanes": [
+          "T09"
+        ],
+        "root_driver": "Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One Crucial Signal - Benzinga",
+        "news_type": "SOFT_CHATTER",
+        "source_tier": "UNVERIFIED",
+        "independent_sources_n": 1,
+        "sources": [
+          "gn_btc_breaking"
+        ],
+        "item_count": 4,
+        "earliest_pub_ts": 1798072260.0,
+        "earliest_pub_utc": "2026-12-24 00:31 UTC",
+        "earliest_pub_sgt": "2026-12-24 08:31 SGT",
+        "primary_urls": [
+          "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVzk5TnhJdVB1bVNoSlNSSFZtRzlnY0x1b0EtM1d4M0c3ZFRHeFR6VjQyeFU3UUpNSWM4Rzdkc2dkaUJacHlaRkljNDA5dXU0dGhFazYwamFrNkJzUGJOVUs2MURnaWtYRVRVZHFES0RmQVgyNEVwN1I3eDZ6MzF4WlRYMlFLNkt5MUxUTk82ay1BVzJqWmF4OWptQ2VBWDFvSXljN0JqMXJjeV9r?oc=5",
+          "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdnZYT2RyaE9uaVN5Y3lLVm1VeFlEdWJFWlQ3Rng1QWFpWGhsNmtwcHlZbW5odDdWZnpDdy1uUkVzSmVFdThUZ2dfOHlfU1VCNXFmNlU2Z2Znb0pqYXM0c2V0TTRuX1NTV0pxSFAxYkJqRllTY2syb3pIUUVpazVaUkR0ekxGck8yWnpKYzVHdFYyZw?oc=5",
+          "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVUZYT1pvQ3ZtUEUzSFNLWC11bkxYMWRwM1RtaTd5T0lxT1lZVkVGYXhnV2RYVWdTX055NWpoMGRpazBwMk0wUHRDZEpkd29fUFdlTjh1ZW9FWm5Hb21aOEJLZkRmQnhFaEVsZVl0SHRrcmpDZGFtZDk3cDNRVDNtSkVTMEk5RjVaeExrY0x4RWtvVXhCSktNV0tlcEpYZXBuQ28tam5tb1NoWmtkRW11b0RubFVCV2ZvYkhic3VCdw?oc=5",
+          "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcWYxbExOR3ZLS3dHSGNVOHU2OWhjWE9KWlUtOEpnNXlSRE9NVXZrZVNtMFRtakNuOXVxeGROOV92VlNCQjhKNTcwY0dIN0hQM2gtNEFqVjlIV1VkMlI3RGlnYlhnM3hpSGRqTGM1NXZmdVVpUmJ1cnBfZmxuU3R2aEx6aGlZcFNYUXVTdFlPczBOeC1nelc2dDBmVTd2NmYzUG5Yc0hlSkp4X1NmN2dHM0VpY3JlWWtpaGJWam51VWtYMlA3cExLVHpR?oc=5"
+        ],
+        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
+        "devils_advocate": {
+          "priced_in_score": 0,
+          "exhaustion_flag": true,
+          "latency_min": 189.1,
+          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
+          "missing_evidence": [],
+          "endogenous_refs": {
+            "okx_funding_pctl_90d": 76.3,
+            "oi_mcap_pctl": 96.0,
+            "dvol_pctl_251d": 91.6,
+            "liq_24h_total_usd": 55588948.34,
+            "fear_greed": 13.0,
+            "price_chg_24h_pct": -1.72
           }
         },
         "reaction": {
@@ -310,42 +313,87 @@
         }
       },
       {
-        "cluster_id": "T-T01-5876",
+        "cluster_id": "T-T06-7613",
+        "stream": "TIDE",
+        "lanes": [
+          "T06"
+        ],
+        "root_driver": "Zelensky Signs Law Regulating Ukraine’s Crypto Market and Taxing Gains - Law Commentary",
+        "news_type": "SOFT_CHATTER",
+        "source_tier": "UNVERIFIED",
+        "independent_sources_n": 1,
+        "sources": [
+          "gn_crypto_regulation"
+        ],
+        "item_count": 6,
+        "earliest_pub_ts": 1798071283.0,
+        "earliest_pub_utc": "2026-12-24 00:14 UTC",
+        "earliest_pub_sgt": "2026-12-24 08:14 SGT",
+        "primary_urls": [
+          "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUU5XZWlka1ZzdTJZaE9Sb0E1N21DLWFNVGJYdXQwanJCaUt1WTdZbWxhU1Jad0w1eG5ySDd3dXRjOENpQ0E1eGJ0Qlh2VkRDVmNwQlNCZVpOY2VONk9iUmhlSFRZbVJma3JmUDZIV2lYWnJCT2FVY1ZPcFJZNGVUVDJFcm5SZUU5ekcycXF3N0t2RTcyVE5qSFpURQ?oc=5",
+          "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaXRNbEVwUlZFYVpMQ3VJb2xqd0ZOMFJhN1NLaFJzV0NpM2VIMHZSYmhXU2NQb2lZa1gyWkNlN1dRbU9UWFRLd3Jja01KSGxKZm1LZmxjV0p4b2hHaUlhcjZMNl8xNlcxR0RnaVRNdTlraUJwS0x1VU4yYU5WazdkVQ?oc=5",
+          "https://news.google.com/rss/articles/CBMie0FVX3lxTE02b3BveGM1M1d0Y295S2ctN0ZSQjh0NTQwaFQyUldhdVlEczlXUE54SGtCRmdjWmM4bW1ZLVpYNUFKdGxta2ZNQ0poN1lvQkU5N2ZGSDFiTVdtR0NQaXNiUXRsbFUybHpJM21jQl9NSU5xT3NJUjU4c2s2Yw?oc=5",
+          "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRTI3ZFJfVFVsXzhxbFZuMXY5aWZ5NGRlaUFiR3YyckZkUTRsN1BDSjFmMHA0eF8zY1k1bDEyaGMwZ3RSV2FnYzZZMDhHcGV2UVoyRTVyWk44LUp1SlQ0MlJwMWs3dTBGbE9WVnJnMkhaQnJNWHVrVjdaeGJCRXBDQ0xpYURBbjVtY3JjdV9YSWNZbUFIRkNUWnNSZklyMzVXYVBic3JNQQ?oc=5"
+        ],
+        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
+        "devils_advocate": {
+          "priced_in_score": 0,
+          "exhaustion_flag": true,
+          "latency_min": 205.3,
+          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
+          "missing_evidence": [],
+          "endogenous_refs": {
+            "okx_funding_pctl_90d": 76.3,
+            "oi_mcap_pctl": 96.0,
+            "dvol_pctl_251d": 91.6,
+            "liq_24h_total_usd": 55588948.34,
+            "fear_greed": 13.0,
+            "price_chg_24h_pct": -1.72
+          }
+        },
+        "reaction": {
+          "band": "AMBIENT",
+          "veto_codes": [],
+          "rule_triggered": "DEFAULT_AMBIENT"
+        }
+      },
+      {
+        "cluster_id": "T-T01-9120",
         "stream": "TIDE",
         "lanes": [
           "T01"
         ],
-        "root_driver": "US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation - Yahoo Finance Singapore",
+        "root_driver": "British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets - FXStreet",
         "news_type": "SOFT_CHATTER",
         "source_tier": "UNVERIFIED",
         "independent_sources_n": 1,
         "sources": [
           "gn_macro_fed"
         ],
-        "item_count": 32,
-        "earliest_pub_ts": 1798044358.0,
-        "earliest_pub_utc": "2026-12-23 16:45 UTC",
-        "earliest_pub_sgt": "2026-12-24 00:45 SGT",
+        "item_count": 6,
+        "earliest_pub_ts": 1798070760.0,
+        "earliest_pub_utc": "2026-12-24 00:06 UTC",
+        "earliest_pub_sgt": "2026-12-24 08:06 SGT",
         "primary_urls": [
-          "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRDE3NkFQVFpabG1KY0l0SFg1SHFvNFdqaHhBRjd0UEpxOTVSTGJMWWRiSk9FYVd1SGlmbkJpdzZ6OXdhTjFTNHlZVEZUVExkeWdmQ21UMzhUekx1X3VsM25aLTNEaWpxeFFWVVJjUDVFTFFUV251N3haZ0U3SkxjY1ZudVl3M3Q0?oc=5",
-          "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdXN3WllOLW1DU3d4NGc1RmZ2aVBCTG1Kelk3TmE4SDZVUHRyb1BlVHZzdEJuWU5HcURuX1hpekZFazlKamM5OVZ2SEY3ZUJaNDZXdk1WSlpRZkt4Z2pRNVRQX0FBU3U5WTByMEhqMFQ1OHRDd0NtcmhWLS1ISDB6eF9FYkpXenZyNnFtWTRWZjZMUGczclhBX1dzN1hNelMzMnRkTU9jQmxfZHBWM01IRXlLMW1kNVRfZ2k5T1p0ZDBKUl9jZm1MTmEyemdIbjBQOExwR1hlcjdhWVMz?oc=5",
-          "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2UzU2NTRwOF9sOURTOFphOUpuYjJZTUJlZzUyaEIySF9GWllqSUNFd0RJcHRuY0JNaWdhUm9Cb0c3WFV0bnVVR2E2aE9XQi1pdHljSkFDbHRocFJvcGNDM1A0b08tQmxlUDhGUld3YjJHS2VIcHhPNlhB?oc=5",
-          "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iZS1ZdzZpRTNaaHU4R2ZYUk9jVUx3ald2QUJ3dHZTYng4UEtfQXowa19hMklrbzlVd0RnaTR4WFhfZUpsdlBUdDRsbGlFUUVTX2ZiUklwUUI3eFBMV0NoTUpzeUU?oc=5"
+          "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYjVWdDkwQk9MaDNMX2E2NlhUQkJiWm1UbXdsTElpVWFuZTl1X190aVJCNFNBMkRMU29Vd1hJamNKRVY5VzkzOTBnazF3M0UtaWJldzlJNG9Ecmd3aWdMNTNsbm1NY0h1TkFELVNPdkt0MEZNRHo0TXVITlg0MXRvU3p0WXJ3aE1IQTJWODJGUDJfV1RvVHFBVzdUaW1RVTMzYjNZYUZyX0w3Nzh3U2FPUkpjTU1zZllpMlFYY1lRRjNwYmM?oc=5",
+          "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04S1UybVVKNnRZZm5XRFRCc0VmLTdQam1VVnBmVTFnYVNDZ2treFNrd1BJY2Rjdk90OXZPaE9HZkxaVDBXdmp0MXhncGROcS1pOC1qZVc2UU16LW9MNERQdzJQeE5Cd9IBa0FVX3lxTE1teVFIckZCeHpmNEl2UWhhdXdVcmY5dTItbFowTW9ZbHlpQzEzdkZNTFd5UXBCdlBEbXJaQkdLV0tBdlo0ZjhYN281VnZUTXZYbzlULTdVdkdrR0Q4eDI3eTVYMVktQnpiTy1j?oc=5",
+          "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaXgzWnZPTEhZNExvZDNNbmt2aWsweHpNNjEzbTlYNlFzbmdlQk1KYlBMWnRqZVU5akdaSmhwZGNXdDlFQlJtSU1XSFYwU185cXlJSnhIMWpuUEJTTTFQbkRHN2xVdThvUEVjcDhNc2l2emtWWFBVR0sxZGZRY1NhOFBRRlA2NlR3dF9DcWJ5Y1NObnZqZ3ZxWGFScTB3ajVjai0zWVcwbEF5VmxvaXhnSXYzTXRFdWRI?oc=5",
+          "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xMHFKc2FEQ05MTVVWWXZLbkRDV3UwNTdmQUJITnVpM0NQWVBVMS05SFJVWWdzWkhocHhXZXNKOW9yVll6WVlxdmxXV1U0cHJWZGVwTDhHdWtERlEyamRoZ0RoUWdGUnhHTGZGUlZ1dThMcC1uU0lrdg?oc=5"
         ],
         "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
         "devils_advocate": {
           "priced_in_score": 0,
           "exhaustion_flag": true,
-          "latency_min": 401.1,
+          "latency_min": 214.1,
           "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
           "missing_evidence": [],
           "endogenous_refs": {
-            "okx_funding_pctl_90d": 82.2,
-            "oi_mcap_pctl": 93.0,
-            "dvol_pctl_251d": 92.0,
-            "liq_24h_total_usd": 106161795.7,
-            "fear_greed": 10.0,
-            "price_chg_24h_pct": 3.69
+            "okx_funding_pctl_90d": 76.3,
+            "oi_mcap_pctl": 96.0,
+            "dvol_pctl_251d": 91.6,
+            "liq_24h_total_usd": 55588948.34,
+            "fear_greed": 13.0,
+            "price_chg_24h_pct": -1.72
           }
         },
         "reaction": {
@@ -355,84 +403,39 @@
         }
       },
       {
-        "cluster_id": "T-T06-1888",
+        "cluster_id": "T-T05-1872",
         "stream": "TIDE",
         "lanes": [
-          "T06"
+          "T05"
         ],
-        "root_driver": "Sam Altman says OpenAI’s AI safety commitment does not depend on regulation - Crypto Briefing",
+        "root_driver": "BlackRock and Fidelity Account for Nearly 90% of Bitcoin ETF Gross Outflows - Coinpaper",
         "news_type": "SOFT_CHATTER",
         "source_tier": "UNVERIFIED",
         "independent_sources_n": 1,
         "sources": [
-          "gn_crypto_regulation"
-        ],
-        "item_count": 7,
-        "earliest_pub_ts": 1798054902.0,
-        "earliest_pub_utc": "2026-12-23 19:41 UTC",
-        "earliest_pub_sgt": "2026-12-24 03:41 SGT",
-        "primary_urls": [
-          "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwanVmSkI3ZHpkNEYxWTVuMUJEX3Q5aXBaUkJBSkFiWUhVZ2xvZGswRC0tbXdSd0NIbkN0dHZUVzZUSmpPS0ZZTjdzcUVkbHlHdkJYRkFUZzhfa1RTZ3BsSnFFM3NEbmlaNG1DdVZDNXlmVFRq?oc=5",
-          "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbk9KWVBnZUJUNW9wX2Fpek9IVVljT0pBeDJGdUhsZlZHMnhiWmJLYTNEbWtrMlhaNkNud1RVekxOeDBSdl9tcUVlSzdXck5TRl9BNldPdXJtT0o5Wmp0b0VTd0xfbmRUWDRoeG5CVzZlbWd5cnd1cDFhOWtXYVJUYnozVDJGQU5aLXEzZEFTdXU1Zk96QkpTS2ZVd1h0dVVJR1NZNmRZMEptaWlqV05NSWZnTQ?oc=5",
-          "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM1I4WlFKSUpsNFRqVlpLM3Q4Sl9EdDBzSnN2LXdwTzBfcjVuT1A5SVBNQUt5cEJXY3dIX3RkaTI2VGtnTUpQWk1McmNGMDQ3YU9XZWUweFA3VUdVNnJpWEp2WVVoNEtXNGsyTS1qVHpwMjZfblhXaDlRamVHQVZTZUtFcW5Fdm1ldHdEVWNOOG5YWVBaXzRpbmdkcEFSVmlMRTRJSFU1QQ?oc=5",
-          "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uTkFjTTJkU0FhX1ZpNHpFdXBnd3VlZmxqODd4RUxFSkVjNmZ3eWw1QU5ZU1ZuWm9PVWc2bENGR2Fidk1wLU5sT2FQV2lULV9FRzJwQw?oc=5"
-        ],
-        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
-        "devils_advocate": {
-          "priced_in_score": 0,
-          "exhaustion_flag": true,
-          "latency_min": 225.4,
-          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
-          "missing_evidence": [],
-          "endogenous_refs": {
-            "okx_funding_pctl_90d": 82.2,
-            "oi_mcap_pctl": 93.0,
-            "dvol_pctl_251d": 92.0,
-            "liq_24h_total_usd": 106161795.7,
-            "fear_greed": 10.0,
-            "price_chg_24h_pct": 3.69
-          }
-        },
-        "reaction": {
-          "band": "AMBIENT",
-          "veto_codes": [],
-          "rule_triggered": "DEFAULT_AMBIENT"
-        }
-      },
-      {
-        "cluster_id": "T-T09-3387",
-        "stream": "TIDE",
-        "lanes": [
-          "T09"
-        ],
-        "root_driver": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
-        "news_type": "HARD_THREAT",
-        "source_tier": "FORENSIC_SECONDARY",
-        "independent_sources_n": 1,
-        "sources": [
-          "theblock_all"
+          "gn_btc_etf_institutional"
         ],
         "item_count": 1,
-        "earliest_pub_ts": 1798060367.0,
-        "earliest_pub_utc": "2026-12-23 21:12 UTC",
-        "earliest_pub_sgt": "2026-12-24 05:12 SGT",
+        "earliest_pub_ts": 1798074803.0,
+        "earliest_pub_utc": "2026-12-24 01:13 UTC",
+        "earliest_pub_sgt": "2026-12-24 09:13 SGT",
         "primary_urls": [
-          "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655"
+          "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbVQ4MjFaNFprVXpUcVJ3emZOYWliaE44d3dhQ0ttaE52bHl4QTlGajJaeFc3QTJmTWxqbnZxV2s3Znk2Qmw3TEh3d0dpbFRXemlfLXZZN3paSTk5R0JVOU55bjF4MGZkU2N2V2JJRC1CVkRvbXpIR29BQmZHWEtnX3UtUzFaMVgzTnV4WEtXcEhGWWpGZTJwQTZmeEk1S3U4Y19kX0J3?oc=5"
         ],
         "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
         "devils_advocate": {
           "priced_in_score": 0,
           "exhaustion_flag": true,
-          "latency_min": 134.3,
+          "latency_min": 146.7,
           "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
           "missing_evidence": [],
           "endogenous_refs": {
-            "okx_funding_pctl_90d": 82.2,
-            "oi_mcap_pctl": 93.0,
-            "dvol_pctl_251d": 92.0,
-            "liq_24h_total_usd": 106161795.7,
-            "fear_greed": 10.0,
-            "price_chg_24h_pct": 3.69
+            "okx_funding_pctl_90d": 76.3,
+            "oi_mcap_pctl": 96.0,
+            "dvol_pctl_251d": 91.6,
+            "liq_24h_total_usd": 55588948.34,
+            "fear_greed": 13.0,
+            "price_chg_24h_pct": -1.72
           }
         },
         "reaction": {
@@ -442,100 +445,12 @@
         }
       },
       {
-        "cluster_id": "T-T06-9156",
-        "stream": "TIDE",
-        "lanes": [
-          "T06"
-        ],
-        "root_driver": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs - The Block",
-        "news_type": "SOFT_CHATTER",
-        "source_tier": "UNVERIFIED",
-        "independent_sources_n": 1,
-        "sources": [
-          "gn_crypto_regulation"
-        ],
-        "item_count": 1,
-        "earliest_pub_ts": 1798060320.0,
-        "earliest_pub_utc": "2026-12-23 21:12 UTC",
-        "earliest_pub_sgt": "2026-12-24 05:12 SGT",
-        "primary_urls": [
-          "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMFdFQnowdnBHdnVYQ1podDFRLUxBSTFkZXpraHJuWjVuREJTX0RaYkg1Y2xUaV9WeUg1cExxUDlUcUtacUlSQlIwd2ZtV2ZzSko4S2lObUtWRVZoWUpXa1EtNWZLeVNheVFsTzRqVkRZTno2aXdVN19Zb1o1bGVpZUNaaHlXSjA1YXRMYS1URVU3eXZYVk9WeG1MLVE2QXQyOFpwa2xHOEc0YXl3UV8zZlVhNGlLQ09mV1VObDk0VWJCVFRWa3RSclpyVFpzWHBQZmNoYWphdlI?oc=5"
-        ],
-        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
-        "devils_advocate": {
-          "priced_in_score": 0,
-          "exhaustion_flag": true,
-          "latency_min": 135.1,
-          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
-          "missing_evidence": [],
-          "endogenous_refs": {
-            "okx_funding_pctl_90d": 82.2,
-            "oi_mcap_pctl": 93.0,
-            "dvol_pctl_251d": 92.0,
-            "liq_24h_total_usd": 106161795.7,
-            "fear_greed": 10.0,
-            "price_chg_24h_pct": 3.69
-          }
-        },
-        "reaction": {
-          "band": "AMBIENT",
-          "veto_codes": [],
-          "rule_triggered": "DEFAULT_AMBIENT"
-        }
-      },
-      {
-        "cluster_id": "T-T09-3128",
+        "cluster_id": "T-T09-2156",
         "stream": "TIDE",
         "lanes": [
           "T09"
         ],
-        "root_driver": "Bitcoin’s Attention Vacuum",
-        "news_type": "HARD_THREAT",
-        "source_tier": "FORENSIC_SECONDARY",
-        "independent_sources_n": 2,
-        "sources": [
-          "gn_btc_breaking",
-          "theblock_all"
-        ],
-        "item_count": 23,
-        "earliest_pub_ts": 1798044396.0,
-        "earliest_pub_utc": "2026-12-23 16:46 UTC",
-        "earliest_pub_sgt": "2026-12-24 00:46 SGT",
-        "primary_urls": [
-          "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
-          "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRmRpWFhEMEsyZ0dOekJhRkt4WTlJWUlFbDhwWXFyTXdyWTFXLTl0NHlxd0pSc1dFVjg3aWphMGpaWDhKUjZMVENOUHNKTDU3YVFPRkZySGtGdlNiaWhOMFdoRWUtUTlqVFlXXy1ONnBYb1B3bWhPX2V3eGQ2R0hkWENPZTROT3dlWjg3VmZyQ3dYOFNaS28wRmJlaWl4ZldBRWpHcU1MNUhsU0luNzdj?oc=5",
-          "https://news.google.com/rss/articles/CBMizwFBVV95cUxNY1Q3WlpVSlZYTERqakdmVm5BSjdpNHMyUVU4MzZZWnZQd1R1Ul9Vd0lPWUFjVTVDTWhWUDQtb1M5aUZCZHVuOGoybVM4cndtdjN1X2UzRVRaZFQ4ejJnbVB1UlVuUEtDSURub3hadWpsLTJmTjNndWwyemw4YllhQm9hM0JheVVMUExiUHVZRGR0T0pRR3FGc28wYkdIX0xtcE5HLWlsWUUxeWVUNGpkSy1KVG05bXJtSFp6TE1JcUQ4X0x5ek0tenRUYnZzbTA?oc=5",
-          "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSUxDVzBjdkJGLVFieWRySzZvUzk2VEZ1bTJCVTJza1hnWEpIbERmeVNsOGZkNno5c3EwdU5TMDhNTHZkc1pFTkNTZ3NrU1NQRkFMSmxlc2VhdFdOS2JwWDExbnFaQzVkeDdnT3AzSWVTcVB2UUswQzRDa0NiakczZUhGajh1cVNjU3F3eDA0MFU0a0JGb00xOHNrZw?oc=5"
-        ],
-        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
-        "devils_advocate": {
-          "priced_in_score": 0,
-          "exhaustion_flag": true,
-          "latency_min": 400.5,
-          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
-          "missing_evidence": [],
-          "endogenous_refs": {
-            "okx_funding_pctl_90d": 82.2,
-            "oi_mcap_pctl": 93.0,
-            "dvol_pctl_251d": 92.0,
-            "liq_24h_total_usd": 106161795.7,
-            "fear_greed": 10.0,
-            "price_chg_24h_pct": 3.69
-          }
-        },
-        "reaction": {
-          "band": "AMBIENT",
-          "veto_codes": [],
-          "rule_triggered": "DEFAULT_AMBIENT"
-        }
-      },
-      {
-        "cluster_id": "T-T09-8990",
-        "stream": "TIDE",
-        "lanes": [
-          "T09"
-        ],
-        "root_driver": "Bitcoin's December 2026 crash: liquidations by leverage for COINBASE:BTCUSD by SignalCheckerHQ - TradingView",
+        "root_driver": "BTC price at 9 PM EST on Dec 23, 2026 - Robinhood",
         "news_type": "SOFT_CHATTER",
         "source_tier": "UNVERIFIED",
         "independent_sources_n": 1,
@@ -543,26 +458,26 @@
           "gn_btc_breaking"
         ],
         "item_count": 1,
-        "earliest_pub_ts": 1798058311.0,
-        "earliest_pub_utc": "2026-12-23 20:38 UTC",
-        "earliest_pub_sgt": "2026-12-24 04:38 SGT",
+        "earliest_pub_ts": 1798074336.0,
+        "earliest_pub_utc": "2026-12-24 01:05 UTC",
+        "earliest_pub_sgt": "2026-12-24 09:05 SGT",
         "primary_urls": [
-          "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSktTVkNORHBVWVgyQ2FUZjZLa0dKd1N5ZVg2QUV5RjJoUnU4M3lXc2FrSWVJbXU3bjRoRzB2TVVySDBpQlI4WGVrOVVySWMzSHRWcnF6YU9jUW1kc3hMYmp5cFRrTktmZlZ0OUJkSERWOUtncWJIR2VYeG8zdUZ5Rm1lY0dzTWVtX05RTWNSYWdfYnhjMW1TVk5lN0FmdnFqMHpsVjRPSzM?oc=5"
+          "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeFlFMmpXLU5Id1EyYkVMM0EwQzRjM1QwRlViM2hoTmRGRlRTWHRPQ09TNkxsMkdBYXEwX0ozbjJSeWtDWWhrLTVfWk9MdFRhZTJpUFdZbXdEeFJsakI3ZTdlSjB5QmtxNzM4Q00yQ2JGTk5QUTdFY1N1WVUzSFlOQnVmbUk3MENXeTVUOUxwUVdDc1U0WmhBVXlYYkhIaHdjbkVQZ09hSUsyVUcyLU80?oc=5"
         ],
         "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
         "devils_advocate": {
           "priced_in_score": 0,
           "exhaustion_flag": true,
-          "latency_min": 168.5,
+          "latency_min": 154.5,
           "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
           "missing_evidence": [],
           "endogenous_refs": {
-            "okx_funding_pctl_90d": 82.2,
-            "oi_mcap_pctl": 93.0,
-            "dvol_pctl_251d": 92.0,
-            "liq_24h_total_usd": 106161795.7,
-            "fear_greed": 10.0,
-            "price_chg_24h_pct": 3.69
+            "okx_funding_pctl_90d": 76.3,
+            "oi_mcap_pctl": 96.0,
+            "dvol_pctl_251d": 91.6,
+            "liq_24h_total_usd": 55588948.34,
+            "fear_greed": 13.0,
+            "price_chg_24h_pct": -1.72
           }
         },
         "reaction": {
@@ -572,40 +487,129 @@
         }
       },
       {
-        "cluster_id": "T-T01-9408",
+        "cluster_id": "T-T02-7769",
+        "stream": "TIDE",
+        "lanes": [
+          "T02"
+        ],
+        "root_driver": "How central bank communication can affect bond yields amid geopolitical uncertainty - CEPR",
+        "news_type": "SOFT_CHATTER",
+        "source_tier": "UNVERIFIED",
+        "independent_sources_n": 1,
+        "sources": [
+          "gn_geopolitical_financial"
+        ],
+        "item_count": 1,
+        "earliest_pub_ts": 1798071799.0,
+        "earliest_pub_utc": "2026-12-24 00:23 UTC",
+        "earliest_pub_sgt": "2026-12-24 08:23 SGT",
+        "primary_urls": [
+          "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzVCRDZ3UTdla2U5YV9EeVBsUmk3M3Z2QWVlM255cFJlRk1fZUxaZ1JhOHVrc2hYeUxCTEZRQUJLMzQ3VGZWSFBGQ2lPanNoV21NdmtHTFcxSUhjcVR0WnV3WmhxaXBRRjVXdThxeEtHaEFHcVdMVnpqbDBiVTE2ejJjRUE1TGRzX2EtNk9qQlpPcW5NOW8tTWhZTHlXRWx4Q1RiUXA5cEpkZWhwYjlhV0NycU8?oc=5"
+        ],
+        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
+        "devils_advocate": {
+          "priced_in_score": 0,
+          "exhaustion_flag": true,
+          "latency_min": 196.7,
+          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
+          "missing_evidence": [],
+          "endogenous_refs": {
+            "okx_funding_pctl_90d": 76.3,
+            "oi_mcap_pctl": 96.0,
+            "dvol_pctl_251d": 91.6,
+            "liq_24h_total_usd": 55588948.34,
+            "fear_greed": 13.0,
+            "price_chg_24h_pct": -1.72
+          }
+        },
+        "reaction": {
+          "band": "AMBIENT",
+          "veto_codes": [],
+          "rule_triggered": "DEFAULT_AMBIENT"
+        }
+      },
+      {
+        "cluster_id": "T-T06-6875",
+        "stream": "TIDE",
+        "lanes": [
+          "T06"
+        ],
+        "root_driver": "XRP Accounts for 9% of T. Rowe Price's Crypto ETF: What SEC Filings Reveal - Coinpaper",
+        "news_type": "SOFT_CHATTER",
+        "source_tier": "UNVERIFIED",
+        "independent_sources_n": 1,
+        "sources": [
+          "gn_crypto_regulation"
+        ],
+        "item_count": 6,
+        "earliest_pub_ts": 1798060080.0,
+        "earliest_pub_utc": "2026-12-23 21:08 UTC",
+        "earliest_pub_sgt": "2026-12-24 05:08 SGT",
+        "primary_urls": [
+          "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbnFLNVpncHhqV2t6dU1qdU5SdDJoYkx0cVpNMjFQbGlYeHBINnBPWXJreUw5eXdHaTRRNGRmZ1luY25sbXFmMzlSM0ZaZVhZVy10Q0FSUWo1ZHZGXzduZHRfcVNwVENHdHBaOWR2T2szdlQ2bC15aFduT1FUdXlSMElWamhMOGI0THh0anZjMTRQTFJYeE44eGhfbVczQlp2?oc=5",
+          "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWDRuV3dCQ28yTHE1V0dkODZ4MUw0Q1A0WlVJSkMwdzE5WGtvekJtY2hOa3Q3cDVsUzhDU3VJM0VUdk1FWmJzcDBRTDBpMFVxc1p4R29OTkxCWHdXLVYzM3NvWUhFMkRNUHRpVzF3TU9nT2JhSkRqRXpsSXlpbWFKTVdJN09lRWtBdFAxV25ZNzFjN21GRGdBNEg4Y3VEMjRaTWV2UmF1YTNMTk5jUHc?oc=5",
+          "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb3M5MHZIa0NZaE80VjhzamZLOUJwUW5pRmgyQzFUZHVhTjJVRTZxNmxYVGZxc3JZd05qMl8zYnhkNGw1TGJrMEdCdk1Fck04UGdiQzlLNzFabTVEeE9VOGFyQWFsejgyVi1mU25OR3RlLXZWTi12MWVVb2t2bGNXM3VIeVBNQkpYTnI0?oc=5",
+          "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwanVmSkI3ZHpkNEYxWTVuMUJEX3Q5aXBaUkJBSkFiWUhVZ2xvZGswRC0tbXdSd0NIbkN0dHZUVzZUSmpPS0ZZTjdzcUVkbHlHdkJYRkFUZzhfa1RTZ3BsSnFFM3NEbmlaNG1DdVZDNXlmVFRq?oc=5"
+        ],
+        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
+        "devils_advocate": {
+          "priced_in_score": 0,
+          "exhaustion_flag": true,
+          "latency_min": 392.1,
+          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
+          "missing_evidence": [],
+          "endogenous_refs": {
+            "okx_funding_pctl_90d": 76.3,
+            "oi_mcap_pctl": 96.0,
+            "dvol_pctl_251d": 91.6,
+            "liq_24h_total_usd": 55588948.34,
+            "fear_greed": 13.0,
+            "price_chg_24h_pct": -1.72
+          }
+        },
+        "reaction": {
+          "band": "AMBIENT",
+          "veto_codes": [],
+          "rule_triggered": "DEFAULT_AMBIENT"
+        }
+      },
+      {
+        "cluster_id": "T-T01-6864",
         "stream": "TIDE",
         "lanes": [
           "T01"
         ],
-        "root_driver": "Second Wave Of Inflation: Core Services PCE Price Index Keeps Surging As Inflation Infests The Broad Economy - Seeking Alpha",
+        "root_driver": "NYC’s prices grew much faster than US average — but one city’s inflation was even worse - New York Post",
         "news_type": "SOFT_CHATTER",
         "source_tier": "UNVERIFIED",
         "independent_sources_n": 1,
         "sources": [
           "gn_macro_fed"
         ],
-        "item_count": 2,
-        "earliest_pub_ts": 1798050765.0,
-        "earliest_pub_utc": "2026-12-23 18:32 UTC",
-        "earliest_pub_sgt": "2026-12-24 02:32 SGT",
+        "item_count": 15,
+        "earliest_pub_ts": 1798057823.0,
+        "earliest_pub_utc": "2026-12-23 20:30 UTC",
+        "earliest_pub_sgt": "2026-12-24 04:30 SGT",
         "primary_urls": [
-          "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTFY1OU82T0VZTVc4dFZNcC10V0R4VUlKNDVHZHVibmJtR0I2dDdWdDVjR1BJSUZITEl3cUMtUFpqQ3FneU1YVUdxQlY4VjUwSmNmaXBjRGFVc3RYeUtqTmJYbVpKX256MGU0czJEOTh4dklSVUhDRmtqcGlJN0xGTEdKc0w2a0lGTlN5aU1aUEZteEs0OGlsUklycENYc1NheE1pUV9hS2dNYm5Qa3ZNNE1WRUJqcGxURE96a0hCY1VmRmJ1RVVRWlZ0NzFGd2xkaGFYemV2NVQ?oc=5",
-          "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVlhJYUVGR2hibGhBTkhReWpXT05sTmlHcS1GREVTeG4xTWxGMVhzUVJ1Vms4S2M3Z2doeUMwWlF1aUFSM3JPVHVZWExaRy1wc0lXVk00ZFFCWW1qZ0w2dHREalE3MXljNEt4U2VqNUdaQUNaZzRYbE11NDNiSEdPbWVBdXVfNjRWbXFia0lHRzFVUURENVVXOTFyeE11bzAxZjdOcFdIQTE0aXJ6MFNObW03Z2VtNXpYSTRic2NXRjBocTZLQ1JZNHdaS19FdzVVSUxaZDktZTNRQQ?oc=5"
+          "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTEJxaTh2dnBGTnYwaWdpbXpjM3V0OWpPc3NvTXNOU0FKNWFFX0padmFmRkl5ZFVpWlBMakRmeWc0cXQ2R1lCaHZTZUhVbWZxRFFtY252OWVFQzhuVzBTMFdiYUttTmMxTTFfMzF5VDE4eHFWS2tkOUxKQVN5eXZPc2l6aTA0WDVOS0pLOXlPMmdyRVNKeFRLRloza085bThEcEpOMU55SGFEZTcteEtscVNHYl9qSG9XX3BSNThOTQ?oc=5",
+          "https://news.google.com/rss/articles/CBMilAFBVV95cUxQczlPOHFCdnVRdFJhZGhOWk45YktESjRGRWl0Q2xSbS1UU25sbXNkemxicXZFc1lNbUFTOGtQVVljYjlKR2ZxanltbDhWRmo5c3pjVmVFMmJESVVvRmtFM2VFa01oTVJvazhzRkhhR1QzSkcyaEJGY0YtN3ZuWFI5U1ExOUhHZUx1T3F6RGdKV2VCWnVW?oc=5",
+          "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdGswVFVYejJ4eWNyckllLWtrVW5WM2dVMFVrTmlTOTFJeVIzenBTb1g5M0NKc3NpZFdyS216amtScXFYQTMyajZlUnBxVVpUXzVmVENkT09ub2FOS1VWVjhmUHkzc3lXZURVQjBVRzhKZUxzSTdhR1liVy1VRVl6Rmt3ejFWbDgxbFF6SktBM3d6YnE2TWE3S2xNYl80NGcta0FzelJpeWdhb0ppS0xfaUctXzJrcktxNEpEN1h1c2lFbFlsUHdZeWtB?oc=5",
+          "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMjZNZm01MGNHV2EyVjAtUXY2V3k5WFlVaDR2VVBjbmwwMFVFLU9oYUhUOFc4VXpteUJMTnRETERPNmFjalRTdVN2U2N3Mng4NjZvOTV0a21TVm13MHIxZDJQWldZVDhGSDIwbklzLVA5bm10cWFIUmRPTDhqeWFHdXhIaThPcVVTQUNJb296aFlvTUwxSXN5dkozdGtrZGYwQ3BleFNLQzZyTFI5ZFdxSUFJVVBISW5oUFpiZmM4dHRETXVXX3RJOElSa9IBywFBVV95cUxNSHZ2Tk50eXBTNGZSU3RIZ0M5TmVveFBoUTFmZEVLWERyYmhDN0l5Zk9OeVVEa2k2Z2lZNXp0Zm9LMXc2b3I0VU83MlhDT1UzUEVzQmJFZXllMXY3bWdsbExlYTl6b3JENEUtdVdaWDRINFBZTWtOVkp5cGFiZG5VdEpmNU1HSy1NQWg5djdMek4zV3NVbFJUYk5lVzg3SWFvVndOVFE0RkVNX3RsWG9HSC1HV0hGaFhwT0d3SnNWdDdsLWhLc0RBZ1hTZw?oc=5"
         ],
         "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
         "devils_advocate": {
           "priced_in_score": 0,
           "exhaustion_flag": true,
-          "latency_min": 294.3,
+          "latency_min": 429.7,
           "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
           "missing_evidence": [],
           "endogenous_refs": {
-            "okx_funding_pctl_90d": 82.2,
-            "oi_mcap_pctl": 93.0,
-            "dvol_pctl_251d": 92.0,
-            "liq_24h_total_usd": 106161795.7,
-            "fear_greed": 10.0,
-            "price_chg_24h_pct": 3.69
+            "okx_funding_pctl_90d": 76.3,
+            "oi_mcap_pctl": 96.0,
+            "dvol_pctl_251d": 91.6,
+            "liq_24h_total_usd": 55588948.34,
+            "fear_greed": 13.0,
+            "price_chg_24h_pct": -1.72
           }
         },
         "reaction": {
@@ -629,7 +633,7 @@
     "status": "OK",
     "verdict": "WAIT",
     "torn": false,
-    "age_h": 17.46,
+    "age_h": 21.68,
     "built_ts": 1798005562.0,
     "layer_g": "CLEAR",
     "layer_a": "MID_RANGE",
@@ -645,7 +649,7 @@
     "memory_events": [],
     "candidates": [
       {
-        "cluster_id": "L-L11-7354",
+        "cluster_id": "L-L11-1226",
         "origin_lane": "L11",
         "headline": "Robinhood (HOOD) Mainnet Degraded Service",
         "source_tier": "PRIMARY",
@@ -657,10 +661,10 @@
           "materiality_10k_btc_or_0_05pct": "PENDING_HUMAN_CHECK",
           "anti_flap_2x_6h": "PENDING_OBSERVATION"
         },
-        "url": "https://status.ledger.com/incidents/5ckzx9nf57xc"
+        "url": "https://status.ledger.com/incidents/0697d8ppjzcl"
       }
     ],
-    "scheduled_maintenance_filtered": 7,
+    "scheduled_maintenance_filtered": 9,
     "scheduled_samples": [
       {
         "source_id": "cloudflare_status",
@@ -719,7 +723,7 @@
       "title": "Central Banks & Liquidity",
       "status": "LIVE",
       "reading": "10Y 5.03% · Real 2.86%",
-      "detail": "NetLiq $5.90T · ECB 2.75% · 37 items",
+      "detail": "NetLiq $5.90T · ECB 2.75% · 25 items",
       "owner": "NAV + News + Matrix",
       "tag": null
     },
@@ -729,7 +733,7 @@
       "title": "Geopolitics & Energy",
       "status": "PARTIAL",
       "reading": "Matrix: GREEN_NOISE",
-      "detail": "0 active items · WTI tiebreaker · no Brent/TTF",
+      "detail": "1 active items · WTI tiebreaker · no Brent/TTF",
       "owner": "Matrix + News",
       "tag": null
     },
@@ -738,7 +742,7 @@
       "group": "TIDE",
       "title": "Sovereign Debt & FX",
       "status": "PARTIAL",
-      "reading": "DXY 106.34",
+      "reading": "DXY 106.21",
       "detail": "USDJPY/US10Y in Matrix · no deficit/auction-tail feed",
       "owner": "NAV + GATE + Matrix",
       "tag": null
@@ -758,8 +762,8 @@
       "group": "TIDE",
       "title": "Institutional & ETF Flows",
       "status": "PARTIAL",
-      "reading": "1D -$54.0M · 20D -$3.41B",
-      "detail": "2 active items · no AUM/issuer split",
+      "reading": "1D -$30.3M · 20D -$3.20B",
+      "detail": "3 active items · no AUM/issuer split",
       "owner": "NAV + CG + News",
       "tag": null
     },
@@ -768,7 +772,7 @@
       "group": "TIDE",
       "title": "Policy, Tax & Regulation",
       "status": "PARTIAL",
-      "reading": "10 active (72h)",
+      "reading": "14 active (72h)",
       "detail": "SEC + CFTC press & enf. LIVE · no tax/bill tracker",
       "owner": "News Radar",
       "tag": null
@@ -778,7 +782,7 @@
       "group": "TIDE",
       "title": "Fiat Rails & Stablecoins",
       "status": "LIVE",
-      "reading": "$278.98B (-0.73% 7D)",
+      "reading": "$278.67B (-0.62% 7D)",
       "detail": "DefiLlama peggedUSD + CORTEX S1 peg rails",
       "owner": "NAV + CORTEX",
       "tag": null
@@ -798,8 +802,8 @@
       "group": "TIDE",
       "title": "Media & Retail Narrative",
       "status": "PARTIAL",
-      "reading": "F&G 10/100 (Extreme Fear)",
-      "detail": "26 headlines (72h) · no search-trend index",
+      "reading": "F&G 13/100 (Extreme Fear)",
+      "detail": "30 headlines (72h) · no search-trend index",
       "owner": "NAV + News",
       "tag": null
     },
@@ -808,7 +812,7 @@
       "group": "LIGHTNING",
       "title": "Exchange & Custodian Breaches",
       "status": "PARTIAL",
-      "reading": "1 active (72h)",
+      "reading": "0 active (72h)",
       "detail": "Coinbase/Kraken status + T3 · no Binance/OKX RSS",
       "owner": "News + CORTEX",
       "tag": null
@@ -818,7 +822,7 @@
       "group": "LIGHTNING",
       "title": "Wallet & AI-Exploit Security",
       "status": "PARTIAL",
-      "reading": "1 active (72h)",
+      "reading": "2 active (72h)",
       "detail": "CISA + Ledger status + Trezor blog LIVE",
       "owner": "News Radar",
       "tag": null
@@ -828,7 +832,7 @@
       "group": "LIGHTNING",
       "title": "Cryptography & Quantum",
       "status": "PARTIAL",
-      "reading": "3 active (72h)",
+      "reading": "2 active (72h)",
       "detail": "NIST news + T3 quantum · no CSRC/IACR feed",
       "owner": "News + CORTEX",
       "tag": null
@@ -838,7 +842,7 @@
       "group": "LIGHTNING",
       "title": "Protocol Core & Consensus",
       "status": "LIVE",
-      "reading": "Tip #981357 · MATCH",
+      "reading": "Tip #981383 · MATCH",
       "detail": "Core RSS + GH releases + dual-explorer canary",
       "owner": "NAV + News",
       "tag": null
@@ -858,7 +862,7 @@
       "group": "LIGHTNING",
       "title": "Stablecoin Depegs & Bank Runs",
       "status": "PARTIAL",
-      "reading": "3 active (72h)",
+      "reading": "5 active (72h)",
       "detail": "CORTEX S1 peg veto is loopback/Telegram only",
       "owner": "CORTEX + News",
       "tag": null
@@ -868,8 +872,8 @@
       "group": "LIGHTNING",
       "title": "Cyber-War & Infrastructure",
       "status": "PARTIAL",
-      "reading": "2 active (72h)",
-      "detail": "Cloudflare/AWS/GCP LIVE (7 maint. filtered)",
+      "reading": "1 active (72h)",
+      "detail": "Cloudflare/AWS/GCP LIVE (9 maint. filtered)",
       "owner": "News Radar",
       "tag": null
     },
@@ -878,8 +882,8 @@
       "group": "ENDOGENOUS",
       "title": "Liquidation Cascades & Leverage",
       "status": "LIVE",
-      "reading": "OI $36.46B · Liq $106.2M",
-      "detail": "OI/MCap 93th pct · heatmaps ESTIMATED",
+      "reading": "OI $37.01B · Liq $55.6M",
+      "detail": "OI/MCap 96th pct · heatmaps ESTIMATED",
       "owner": "NAV + CG + CORTEX",
       "tag": "ESTIMATED"
     },
@@ -889,7 +893,7 @@
       "title": "Order Book Depth & Magnets",
       "status": "LIVE",
       "reading": "30D POC $46,850",
-      "detail": "L2 ±1% imb +1.4% (3 venues)",
+      "detail": "L2 ±1% imb +5.5% (3 venues)",
       "owner": "NAV + SR-Bands",
       "tag": null
     },
@@ -898,7 +902,7 @@
       "group": "ENDOGENOUS",
       "title": "Microstructure & Order Flow",
       "status": "LIVE",
-      "reading": "Spot 24H -1,528 BTC",
+      "reading": "Spot 24H -1,362 BTC",
       "detail": "Perp 7D +6,967 BTC · HFT slippage SKIP",
       "owner": "NAV + Whale-Flow",
       "tag": "SKIP SUB"
@@ -908,8 +912,8 @@
       "group": "ENDOGENOUS",
       "title": "Derivatives, Options & Vol",
       "status": "LIVE",
-      "reading": "DVOL 63.9 (92th pct)",
-      "detail": "P/C 0.696 · Max Pain $46,000",
+      "reading": "DVOL 63.6 (92th pct)",
+      "detail": "P/C 0.695 · Max Pain $46,000",
       "owner": "NAV + OFI + CORTEX",
       "tag": "ESTIMATED"
     },
@@ -918,8 +922,8 @@
       "group": "ENDOGENOUS",
       "title": "Perp Swaps & Basis Funding",
       "status": "LIVE",
-      "reading": "OKX +0.0081% / 8h",
-      "detail": "Basis -0.061% · arb execution SKIP",
+      "reading": "OKX +0.0068% / 8h",
+      "detail": "Basis -0.033% · arb execution SKIP",
       "owner": "NAV + CG + CORTEX",
       "tag": "SKIP SUB"
     },
@@ -928,8 +932,8 @@
       "group": "ENDOGENOUS",
       "title": "On-Chain Activity & UTXO",
       "status": "LIVE",
-      "reading": "MVRV 0.969 · SOPR 1.003",
-      "detail": "Exch net -6,262 BTC · scrapes may lag",
+      "reading": "MVRV 0.951 · SOPR 0.926",
+      "detail": "Exch net -54,549 BTC · scrapes may lag",
       "owner": "NAV + CG",
       "tag": null
     },
@@ -938,8 +942,8 @@
       "group": "ENDOGENOUS",
       "title": "Technical Structure & Levels",
       "status": "LIVE",
-      "reading": "$46,938 · GATE WAIT",
-      "detail": "EMA21 $48,883 · SMA200 $68,708",
+      "reading": "$47,143 · GATE WAIT",
+      "detail": "EMA21 $48,718 · SMA200 $68,639",
       "owner": "NAV + GATE",
       "tag": null
     },
@@ -948,8 +952,8 @@
       "group": "ENDOGENOUS",
       "title": "Miner Economics & Hash Rate",
       "status": "LIVE",
-      "reading": "856.9 EH/s (-20.9% 30d)",
-      "detail": "Est retarget -5.70% · CG 4 miner slugs",
+      "reading": "856.6 EH/s (-17.3% 30d)",
+      "detail": "Est retarget -5.62% · CG 4 miner slugs",
       "owner": "NAV + CG",
       "tag": null
     },
@@ -968,7 +972,7 @@
       "group": "ENDOGENOUS",
       "title": "Holder Behavior & Realized Value",
       "status": "PARTIAL",
-      "reading": "NUPL -0.038 · Profit 53.7%",
+      "reading": "NUPL -0.054 · Profit 50.8%",
       "detail": "CG 4 P/L slugs · no free CDD / LTH split",
       "owner": "NAV + CG",
       "tag": null
@@ -978,7 +982,7 @@
       "group": "ENDOGENOUS",
       "title": "Exchange Reserves & Arb",
       "status": "PARTIAL",
-      "reading": "CB -9.4 bps · Sprd 0.12%",
+      "reading": "CB -12.1 bps · Sprd 0.12%",
       "detail": "Flows only (no absolute reserve bal.) · arb SKIP",
       "owner": "NAV + OFI",
       "tag": "SKIP SUB"
@@ -988,7 +992,7 @@
       "group": "ENDOGENOUS",
       "title": "Mempool & Tx Plumbing",
       "status": "LIVE",
-      "reading": "Fees 1 sat/vB · 83,165 txs",
+      "reading": "Fees 2 sat/vB · 86,814 txs",
       "detail": "mempool.space live · Bitcoin L1 MEV SKIP",
       "owner": "NAV (mempool.space)",
       "tag": "SKIP SUB"
