@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "built_ts": 1798559960.0,
-  "evaluated_utc": "2026-12-29T15:59:19Z",
-  "evaluated_sgt": "2026-12-29 23:59 SGT",
-  "alarm_state": "WATCH",
-  "summary": "L13 tip #982188 OK · L15 bitstamp_usdc:-2bps, coinbase_usdt:-10bps, kraken_usdt:-10bps · non-price sentinel WATCH",
+  "built_ts": 1798579728.0,
+  "evaluated_utc": "2026-12-29T21:28:47Z",
+  "evaluated_sgt": "2026-12-30 05:28 SGT",
+  "alarm_state": "CALM",
+  "summary": "L13 tip #982213 OK · L15 bitstamp_usdc:-2bps, coinbase_usdt:-10bps, kraken_usdt:-10bps · non-price sentinel CALM",
   "telegram_active": false,
   "gaps": []
 }
