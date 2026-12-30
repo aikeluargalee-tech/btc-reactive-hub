@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
   "app": "btc-reactive-hub",
-  "pack_no": 35,
-  "built_ts": 1798653347.0,
-  "built_utc": "2026-12-30 17:55 UTC",
-  "built_sgt": "2026-12-31 01:55 SGT",
-  "built_iso_utc": "2026-12-30T17:55:46Z",
+  "pack_no": 36,
+  "built_ts": 1798674988.0,
+  "built_utc": "2026-12-30 23:56 UTC",
+  "built_sgt": "2026-12-31 07:56 SGT",
+  "built_iso_utc": "2026-12-30T23:56:28Z",
   "sources": {
     "nav": {
       "name": "BTC-AI-Navigator",
@@ -37,56 +37,56 @@
   },
   "source_health": {
     "nav": {
-      "status": "OK",
+      "status": "PARTIAL",
       "age_h": 1.91,
       "error": null
     },
     "gate": {
       "status": "OK",
-      "age_h": 11.54,
+      "age_h": 17.55,
       "torn": false,
       "error": null
     },
     "news": {
       "status": "DEGRADED",
-      "age_min": 20.1,
+      "age_min": 60.7,
       "healthy": 33,
       "failed": 1,
       "error": null
     },
     "macro": {
       "status": "GREEN_NOISE",
-      "age_min": 142.6,
+      "age_min": 137.2,
       "score": 0,
       "tradfi_open": true,
       "error": null
     },
     "coinglass": {
       "status": "OK",
-      "age_h": 6.1,
-      "batch": 57,
+      "age_h": 4.47,
+      "batch": 58,
       "error": null
     }
   },
   "box_counts": {
-    "LIVE": 13,
-    "PARTIAL": 13,
+    "LIVE": 12,
+    "PARTIAL": 14,
     "GAP": 1,
     "SKIP": 1
   },
   "verdict": {
     "schema_version": "1.0",
-    "pack_no": 35,
-    "verdict_id": "SYN-2026-12-30T1755Z",
+    "pack_no": 36,
+    "verdict_id": "SYN-2026-12-30T2356Z",
     "llm_adapter": "DISABLED_DETERMINISTIC",
-    "evaluated_utc": "2026-12-30T17:55:46Z",
-    "evaluated_sgt": "2026-12-31 01:55 SGT",
-    "expires_utc": "2026-12-30T21:55:46Z",
-    "expires_sgt": "2026-12-31 05:55 SGT",
+    "evaluated_utc": "2026-12-30T23:56:28Z",
+    "evaluated_sgt": "2026-12-31 07:56 SGT",
+    "expires_utc": "2026-12-31T03:56:28Z",
+    "expires_sgt": "2026-12-31 11:56 SGT",
     "confidence_status": "PARTIAL",
     "input_health": {
       "tide_age_h": 1.91,
-      "lightning_age_min": 20.1,
+      "lightning_age_min": 60.7,
       "endogenous_age_h": 1.91,
       "gate_status": "OK",
       "macro_matrix_state": "GREEN_NOISE",
@@ -95,12 +95,99 @@
     },
     "clusters": [
       {
-        "cluster_id": "L-L15-4560",
+        "cluster_id": "L-L12-0404",
+        "stream": "LIGHTNING",
+        "lanes": [
+          "L12"
+        ],
+        "root_driver": "NIST issues guidance on migrating to post-quantum cryptography - Crypto Briefing",
+        "news_type": "SOFT_CHATTER",
+        "source_tier": "UNVERIFIED",
+        "independent_sources_n": 1,
+        "sources": [
+          "gn_btc_protocol_quantum"
+        ],
+        "item_count": 7,
+        "earliest_pub_ts": 1798654500.0,
+        "earliest_pub_utc": "2026-12-30 18:15 UTC",
+        "earliest_pub_sgt": "2026-12-31 02:15 SGT",
+        "primary_urls": [
+          "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRjZpN2pkV0Z2cHloNmlBQWRPMzctc2VxTmd0WWQ5Ul9XT2NoVHR2WWdEbGhjTEp0TXhCY3FpMjFKSF9JQjJ3MGhtelBGcU55YUhkM3JZOXptMkRhV0dRanZ4MGZPVDZxYWZka0hwUjEyc3pCSFVUM2gzWU5LMFZFbl9Mbw?oc=5",
+          "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTMlNZZFJha3JPZW9rNldiVkVsNHN3WndTYTZDZlJpbHRSOThxMWxZU2JCVGg4OF9oVTZZQXc5S2RaTlp5ZFB6cXZ1QzlzUlJnT1VoNnRvSGFSZ1ZUM2paMzNzNTh5SC1pSkg1bkE3OHFsTXVBODl3NGt4NW8?oc=5",
+          "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU2Y3SHA3WXlOdkFSUkZNUW1lbEVfSkxSWTBMQlRLMThGenRhVy15WG0yRktkR19EQ1lDc0FqZnp0VHZjcmNmQ004WDBsRkJEc04zZGxxQkNGZWZheWtmUWx6WE1tcVBlVWZYNlNjQmpReVRCSlBSMGtyWHBrel9CQkZRQndwMl9BRDNLVUdMNERPUXVMT09xZ3JaYlAzYmJ0UEFfZTFJbGxZdENIcHVkUXR4WlZwV19QbTg4?oc=5",
+          "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV2FSODE1QTRpMm9ZNmVvbnRBOW1IaWkyYWpiZ2tJYW96eHI0VS1PX0JyWUJBYmJGU3RSZ29SelVkdzJvRE1ieHUtdzlEM3N1NE45UDBxSHRYWDhKVXlqWHRhaEdfdDA2dHVmYVEzb1dSczF6UFU2SXBuVDctSHB6b2NVUmk1OGZ1OF84RjJvWlFfQXVtMG9GZm9HS3p2NzgxN3VNS1B6OUtuQQ?oc=5"
+        ],
+        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
+        "devils_advocate": {
+          "priced_in_score": 0,
+          "exhaustion_flag": true,
+          "latency_min": 341.5,
+          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
+          "missing_evidence": [],
+          "endogenous_refs": {
+            "okx_funding_pctl_90d": 59.3,
+            "oi_mcap_pctl": null,
+            "dvol_pctl_251d": 89.6,
+            "liq_24h_total_usd": null,
+            "fear_greed": 10.0,
+            "price_chg_24h_pct": 1.05
+          }
+        },
+        "reaction": {
+          "band": "AMBIENT",
+          "veto_codes": [],
+          "rule_triggered": "DEFAULT_AMBIENT"
+        }
+      },
+      {
+        "cluster_id": "L-L12-8973",
+        "stream": "LIGHTNING",
+        "lanes": [
+          "L12"
+        ],
+        "root_driver": "USG Follow-Up Joint Statement on Post Quantum Cryptography - National Security Agency (NSA) (.gov)",
+        "news_type": "SOFT_CHATTER",
+        "source_tier": "UNVERIFIED",
+        "independent_sources_n": 1,
+        "sources": [
+          "gn_btc_protocol_quantum"
+        ],
+        "item_count": 1,
+        "earliest_pub_ts": 1798668185.0,
+        "earliest_pub_utc": "2026-12-30 22:03 UTC",
+        "earliest_pub_sgt": "2026-12-31 06:03 SGT",
+        "primary_urls": [
+          "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOXzFDRGFXQ1cyRnkwRVlwcVZneE5iUzJ3ZXlEcjZQUTB3eTBOZHJOSmczSUlsQ05oWVZlRGtaZDZVaFFyNjFMVmdVNjZrSG1WRVRPX2xhVElQR3o1Ti03X01UMEE5SjBRUXdSU2JnOFpZdkZScXUwRU9XRDJpMXdmdlJJdU1ob2dwYkVYd2NzSmVMaFR3S0J1X0RweFdLZ0pvTHJVN3A2TThvclhUUFBQWHlDMFc3LXdaNkcweWJZQVh2dGN1U2NNR09acHpuQ09jY3dnSElpYzQ2MTFaOTVvUTRBcGRJZw?oc=5"
+        ],
+        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
+        "devils_advocate": {
+          "priced_in_score": 0,
+          "exhaustion_flag": true,
+          "latency_min": 113.4,
+          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
+          "missing_evidence": [],
+          "endogenous_refs": {
+            "okx_funding_pctl_90d": 59.3,
+            "oi_mcap_pctl": null,
+            "dvol_pctl_251d": 89.6,
+            "liq_24h_total_usd": null,
+            "fear_greed": 10.0,
+            "price_chg_24h_pct": 1.05
+          }
+        },
+        "reaction": {
+          "band": "AMBIENT",
+          "veto_codes": [],
+          "rule_triggered": "DEFAULT_AMBIENT"
+        }
+      },
+      {
+        "cluster_id": "L-L15-6387",
         "stream": "LIGHTNING",
         "lanes": [
           "L15"
         ],
-        "root_driver": "New York updates stablecoin rules to match federal GENIUS Act - Crypto Briefing",
+        "root_driver": "Treasury State Stablecoin Rules Take Effect Under GENIUS Act - CoinMarketCap",
         "news_type": "SOFT_CHATTER",
         "source_tier": "UNVERIFIED",
         "independent_sources_n": 1,
@@ -108,28 +195,28 @@
           "gn_stablecoin_liquidity"
         ],
         "item_count": 3,
-        "earliest_pub_ts": 1798641934.0,
-        "earliest_pub_utc": "2026-12-30 14:45 UTC",
-        "earliest_pub_sgt": "2026-12-30 22:45 SGT",
+        "earliest_pub_ts": 1798650633.0,
+        "earliest_pub_utc": "2026-12-30 17:10 UTC",
+        "earliest_pub_sgt": "2026-12-31 01:10 SGT",
         "primary_urls": [
-          "https://news.google.com/rss/articles/CBMickFVX3lxTE5PYWczS2MyWGZJakRQWkZFREtvdVd4Sl9vRG9tSTJua19QNm5CQ2lROU9Rem52QXFEZlo3cEhCcXYtQ2tSUklYTVJTa20wYzlSRV9FNTZjYzFOMHdjaDdtVnNmaHdIVXFleWdlejQ0WTRtUQ?oc=5",
-          "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeFJHSXc0TDZpNDZqdXpLa3gtTFRRd0E5YzRwbEJGLWFrdXRrYWgwOUVic3haNjdlR3czNjBwcS1SRTJqVzZZc3RUUXJSZ1pjcWxBYTRWNlB3NlBjcy1OaWtrSDNmYm50UExJZ3RhOFI3OUN4ZFBWSjB3MXREbWZ0bmdhdEo5M2pQb2NNTFlqTGZEa0kwWVlPb19ZVldBZ0wyN3R6cll2WElqanBlX2JzLWx0R0FreE5G?oc=5",
-          "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOFdxTi02NHVDaU5EUTBVMXZOaTZSdkg1dVc1bTYwdXVBR09PZWRKZHV4bzgzbE84bVpzeklhcWUwRjVqTzRRWkJlMzEybXplSWcxNnNvX0t5aGNWLVlGekpBLU9QZWpCQmdPLXNaSkxfWjJ4TmFOU2ZyQWgzeFBxTjYybTFxdmtRdzdzUnBDRldCZnA2cmtyZHh2Sk1NU1NTMmNYYWxKbnNScVA1dTY1Sg?oc=5"
+          "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdGFBTWNJbXJULXlCV0NOUExvSjVNLTF0a2xWZG9yaFJEZTJERHBOYzR3Sk1JTDBkQThkbHpmVVJzTlJPNk1MT25DNHJNV19nMm9CbHVfNHNwTkRjMHFBdTFpMkM2OU1TcHBuU0ZKcmVzQlI3Y1pHV2JFUUNHQTBTaTgzQ2JzOUR1VjBmVWc5VUZCNGFXSFczU3ZJbU0?oc=5",
+          "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xWXBqakRaN2dxTUlKOWNxYkE2RjlIX0lXdnpkU3JMbGJmWXZQNGVOcmFDeFUxNG9NMTBYcmdrdFctbk9CbmVGb1JiUmZpMTNqdnRDdDNIcGNuMEVrQS0xa1oxellMUVd1T1kzTlk0S283SDBJenJZRg?oc=5",
+          "https://news.google.com/rss/articles/CBMickFVX3lxTE5PYWczS2MyWGZJakRQWkZFREtvdVd4Sl9vRG9tSTJua19QNm5CQ2lROU9Rem52QXFEZlo3cEhCcXYtQ2tSUklYTVJTa20wYzlSRV9FNTZjYzFOMHdjaDdtVnNmaHdIVXFleWdlejQ0WTRtUQ?oc=5"
         ],
         "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
         "devils_advocate": {
           "priced_in_score": 0,
           "exhaustion_flag": true,
-          "latency_min": 190.2,
+          "latency_min": 405.9,
           "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
           "missing_evidence": [],
           "endogenous_refs": {
-            "okx_funding_pctl_90d": 48.1,
-            "oi_mcap_pctl": 54.0,
+            "okx_funding_pctl_90d": 59.3,
+            "oi_mcap_pctl": null,
             "dvol_pctl_251d": 89.6,
-            "liq_24h_total_usd": 61929504.22,
+            "liq_24h_total_usd": null,
             "fear_greed": 10.0,
-            "price_chg_24h_pct": 1.15
+            "price_chg_24h_pct": 1.05
           }
         },
         "reaction": {
@@ -139,127 +226,39 @@
         }
       },
       {
-        "cluster_id": "L-L10-0330",
+        "cluster_id": "L-L15-7591",
         "stream": "LIGHTNING",
         "lanes": [
-          "L10"
+          "L15"
         ],
-        "root_driver": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug - Decrypt",
+        "root_driver": "Solana Leads Stablecoin Growth With $110 Million in 24 Hours - Cryptonews.net",
         "news_type": "SOFT_CHATTER",
         "source_tier": "UNVERIFIED",
         "independent_sources_n": 1,
         "sources": [
-          "gn_crypto_exchange_risk"
-        ],
-        "item_count": 6,
-        "earliest_pub_ts": 1798638900.0,
-        "earliest_pub_utc": "2026-12-30 13:55 UTC",
-        "earliest_pub_sgt": "2026-12-30 21:55 SGT",
-        "primary_urls": [
-          "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CUDMwUVdzb24xbGZoUU51YTlaS054Ylc4WjgwSGJ0X3kxRnJqT0M4ajFNYzJXN0xrM3Fob1JrbUpLT29GRklkSC1IbHl5QWJhOUZVOGEyTXdfUkx2VlUxaGhTUGkzWUhzdzdPV1pEWFMtOUxXd3ZZ?oc=5",
-          "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3eDVBQ0x3c3dlT0FGVTlvUU1paEgwLUpjd3A4b3VjbVA3UG5iSW1aTm52b2NxX19BX3dGOFl6NWNGU2dDZnlzRDliZGo0RzZKTGZxbA?oc=5",
-          "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSWxheFhyOXBhZTdxM1BZNEJGQXZTYkVqendya0NYSEFEQjFENVZUVXRZMzl3ZWxZdFR5Q3R0eHZud2Zqa1U4UUwzc0tud1E3ZkhSNmlaTDA0akJlQjZxWnlzLTk5MEhmN2ZaSElkZGpFX2pybFc5UlhoQmdhQWJwbThrLUI2UUVrbmcweUFjYk5WOHJYSEpNQng5U1l2TWlFbVdLcVdhTjk1ZElkRlNNTlJJZmdnZTB4SkdDT1RCcmZnaVZHT3lXTU1uZw?oc=5",
-          "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ1Z3ZWlrdVdaOW1uWUNqQkJ2SWlpVXpKc2V1ME94MldqZDNHZFJHa2oxZlNnZm1uNV9iRHF4UXZlV0lvMnhpNG8teHhlU1g4TGFWWWZUOHZKSGpuZ3BTa0I1akl2bWtKTDlEQk1fOFBzcVhTSUNKRmpPQzBzQUR3d25PdDZjeDkwSGk4SXpuOA?oc=5"
-        ],
-        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
-        "devils_advocate": {
-          "priced_in_score": 0,
-          "exhaustion_flag": true,
-          "latency_min": 240.8,
-          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
-          "missing_evidence": [],
-          "endogenous_refs": {
-            "okx_funding_pctl_90d": 48.1,
-            "oi_mcap_pctl": 54.0,
-            "dvol_pctl_251d": 89.6,
-            "liq_24h_total_usd": 61929504.22,
-            "fear_greed": 10.0,
-            "price_chg_24h_pct": 1.15
-          }
-        },
-        "reaction": {
-          "band": "AMBIENT",
-          "veto_codes": [],
-          "rule_triggered": "DEFAULT_AMBIENT"
-        }
-      },
-      {
-        "cluster_id": "L-L12-4365",
-        "stream": "LIGHTNING",
-        "lanes": [
-          "L12"
-        ],
-        "root_driver": "AI Warnings Trigger a Push to Replace the World’s Cryptography - Bloomberg.com",
-        "news_type": "SOFT_CHATTER",
-        "source_tier": "UNVERIFIED",
-        "independent_sources_n": 1,
-        "sources": [
-          "gn_btc_protocol_quantum"
-        ],
-        "item_count": 2,
-        "earliest_pub_ts": 1798638852.0,
-        "earliest_pub_utc": "2026-12-30 13:54 UTC",
-        "earliest_pub_sgt": "2026-12-30 21:54 SGT",
-        "primary_urls": [
-          "https://news.google.com/rss/articles/CBMiswFBVV95cUxONllxSjhsVi1ReUNTZzUyUWF0SkEyUjl2TkpGbldhN1ZmS3lvLWUwOFlJazE4MkZCOGtjNDktdVQxU1NkNzRqS2piWTNGeDVNXy1tX092NGZVNTh5OG01XzBJemtFcC1sVFprekRsLWRjWk1iemtxRmdzay1uMUZhMlZvLXN3WU9RSEFmd2o4ekZIeGV1d3U2a1hfS0RlSEJDTmNEMVZhd25iZk9qTG56cXdtQQ?oc=5",
-          "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcmZ0X3BIYlFlNmxQQ0JzUGJTVUc4TWIxWWh2THNqeXRscDFSSDhVeTdtcDVOdi1NVEtnQ1pidHdqaXZJcXZmR004ZW94R2V5aWdpaVdhTV9nbDd2aW5jcUo3QWhpREFwcldDMU9OUmxuY0dUeEJ6OFd1SERYS1lVeHBudFNqcTA?oc=5"
-        ],
-        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
-        "devils_advocate": {
-          "priced_in_score": 0,
-          "exhaustion_flag": true,
-          "latency_min": 241.6,
-          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
-          "missing_evidence": [],
-          "endogenous_refs": {
-            "okx_funding_pctl_90d": 48.1,
-            "oi_mcap_pctl": 54.0,
-            "dvol_pctl_251d": 89.6,
-            "liq_24h_total_usd": 61929504.22,
-            "fear_greed": 10.0,
-            "price_chg_24h_pct": 1.15
-          }
-        },
-        "reaction": {
-          "band": "AMBIENT",
-          "veto_codes": [],
-          "rule_triggered": "DEFAULT_AMBIENT"
-        }
-      },
-      {
-        "cluster_id": "L-L10-1556",
-        "stream": "LIGHTNING",
-        "lanes": [
-          "L10"
-        ],
-        "root_driver": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds - CoinDesk",
-        "news_type": "SOFT_CHATTER",
-        "source_tier": "UNVERIFIED",
-        "independent_sources_n": 1,
-        "sources": [
-          "gn_crypto_exchange_risk"
+          "gn_stablecoin_liquidity"
         ],
         "item_count": 1,
-        "earliest_pub_ts": 1798643500.0,
-        "earliest_pub_utc": "2026-12-30 15:11 UTC",
-        "earliest_pub_sgt": "2026-12-30 23:11 SGT",
+        "earliest_pub_ts": 1798660730.0,
+        "earliest_pub_utc": "2026-12-30 19:58 UTC",
+        "earliest_pub_sgt": "2026-12-31 03:58 SGT",
         "primary_urls": [
-          "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeUZWUlctbTdpT2lkSkVfTllLV01XbXRib09md1J4czlxd3RXaWhQLXhCaGh6QU5DTUdXVjY0WkNBMV9naDBYYllyY2tWNDJVTUtTaEhlc24yeHlqbXkyNnFCSVBYeEFsdXhReUtCNnBpQUM5b0wxR1BfSjdMUE52WF81ODlyTFNNWEwzSVJ5cGVIT05RSXRITWFjYkNySTJEcnFudEtzZ3hzOFBFbUIxY0d4VVNfZE5zU1B5Sk90T1IyUQ?oc=5"
+          "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FMHlGVnhScGRRcjYtZElzbHppaUUyUGo5M19WS3lVdVR3MHVtYXIwU2VGcW1oT3Zxb2x5cXh3MlNqcjBCTzhkTDhfS0NJUDM3VmNsaS1QdzdzUQ?oc=5"
         ],
         "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
         "devils_advocate": {
           "priced_in_score": 0,
           "exhaustion_flag": true,
-          "latency_min": 164.1,
+          "latency_min": 237.6,
           "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
           "missing_evidence": [],
           "endogenous_refs": {
-            "okx_funding_pctl_90d": 48.1,
-            "oi_mcap_pctl": 54.0,
+            "okx_funding_pctl_90d": 59.3,
+            "oi_mcap_pctl": null,
             "dvol_pctl_251d": 89.6,
-            "liq_24h_total_usd": 61929504.22,
+            "liq_24h_total_usd": null,
             "fear_greed": 10.0,
-            "price_chg_24h_pct": 1.15
+            "price_chg_24h_pct": 1.05
           }
         },
         "reaction": {
@@ -269,178 +268,43 @@
         }
       },
       {
-        "cluster_id": "L-L10-9997",
-        "stream": "LIGHTNING",
-        "lanes": [
-          "L10"
-        ],
-        "root_driver": "Bittensor founder pledges to repay users after reported $36 million TAO hack - CoinDesk",
-        "news_type": "SOFT_CHATTER",
-        "source_tier": "UNVERIFIED",
-        "independent_sources_n": 1,
-        "sources": [
-          "gn_crypto_exchange_risk"
-        ],
-        "item_count": 1,
-        "earliest_pub_ts": 1798635661.0,
-        "earliest_pub_utc": "2026-12-30 13:01 UTC",
-        "earliest_pub_sgt": "2026-12-30 21:01 SGT",
-        "primary_urls": [
-          "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdi1pNWc2WXlSRU9MTEs1SnpIcHBCUzktNU5KLWg5aTVySXRpNUZhTHNVbUZDUG95VHd6ckNlUnl2SmVCbVNVRHdEVWF2ZDZEWG56ZDhQX0h5X2l1d3RpS2pUOXRFbDlnejJOUUt6YktUUWNSczhOYzVtaEh2NGphU3dpRWhlSkpLT210cDZVbXFOTjFVeGJCUUF2UGNqQ0xlNHcxVld4LXg3RzRXc0FYUjNsY2YzRm1SLVQw?oc=5"
-        ],
-        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
-        "devils_advocate": {
-          "priced_in_score": 0,
-          "exhaustion_flag": true,
-          "latency_min": 294.8,
-          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
-          "missing_evidence": [],
-          "endogenous_refs": {
-            "okx_funding_pctl_90d": 48.1,
-            "oi_mcap_pctl": 54.0,
-            "dvol_pctl_251d": 89.6,
-            "liq_24h_total_usd": 61929504.22,
-            "fear_greed": 10.0,
-            "price_chg_24h_pct": 1.15
-          }
-        },
-        "reaction": {
-          "band": "AMBIENT",
-          "veto_codes": [],
-          "rule_triggered": "DEFAULT_AMBIENT"
-        }
-      },
-      {
-        "cluster_id": "T-T09-9299",
-        "stream": "TIDE",
-        "lanes": [
-          "T09"
-        ],
-        "root_driver": "The Trillion-Dollar Haircut",
-        "news_type": "HARD_THREAT",
-        "source_tier": "FORENSIC_SECONDARY",
-        "independent_sources_n": 5,
-        "sources": [
-          "coindesk_all",
-          "gn_ai_tech_equity_stress",
-          "gn_btc_breaking",
-          "gn_fx_yen_boj",
-          "theblock_all"
-        ],
-        "item_count": 32,
-        "earliest_pub_ts": 1798636500.0,
-        "earliest_pub_utc": "2026-12-30 13:15 UTC",
-        "earliest_pub_sgt": "2026-12-30 21:15 SGT",
-        "primary_urls": [
-          "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
-          "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
-          "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
-          "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026"
-        ],
-        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
-        "devils_advocate": {
-          "priced_in_score": 0,
-          "exhaustion_flag": true,
-          "latency_min": 280.8,
-          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
-          "missing_evidence": [],
-          "endogenous_refs": {
-            "okx_funding_pctl_90d": 48.1,
-            "oi_mcap_pctl": 54.0,
-            "dvol_pctl_251d": 89.6,
-            "liq_24h_total_usd": 61929504.22,
-            "fear_greed": 10.0,
-            "price_chg_24h_pct": 1.15
-          }
-        },
-        "reaction": {
-          "band": "AMBIENT",
-          "veto_codes": [],
-          "rule_triggered": "DEFAULT_AMBIENT"
-        }
-      },
-      {
-        "cluster_id": "T-T06-8112",
-        "stream": "TIDE",
-        "lanes": [
-          "T06"
-        ],
-        "root_driver": "Federal Judge Blocks CFTC Single-Stock Perpetuals Approvals - Bitcoin News",
-        "news_type": "SOFT_CHATTER",
-        "source_tier": "UNVERIFIED",
-        "independent_sources_n": 1,
-        "sources": [
-          "gn_crypto_regulation"
-        ],
-        "item_count": 8,
-        "earliest_pub_ts": 1798636501.0,
-        "earliest_pub_utc": "2026-12-30 13:15 UTC",
-        "earliest_pub_sgt": "2026-12-30 21:15 SGT",
-        "primary_urls": [
-          "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdjhXaVM2MmRSYmtMcFRQMkFqMjlHNVZudkFhNEd6bjZCN2p5bFJYdE5mWlBTMlZyZG1rdTRlM2l4Ry1SeTNyNjNxSDRBX21hX0p4Y0JEN3RBaWM4NWZHcWJHUGtxUEVSRXhWY3d3bWo4cGJkaW5rNWJ1bmZ3cU5ZMm12MEREaTdPMGRVbk9WVVVjTXdLS0plZHM1Nm8wX2J2WWd5YXg1eF8tUQ?oc=5",
-          "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rMERFdzdOWkIwMUl6TmM3d0g3MGFhOHc1UXl3ZVJhWWZOdmJjNWpkVGdpdGhHV2szaThkWnpXa2N6cHdNY2JKbEdoOEh3OEhjbGtBWQ?oc=5",
-          "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdVQ1dVQ1amh1ajd1ODM5a1FFdThSY1ROc2p2c1VoNklNb2VkUnJ3ZTc2OHBuekg3Y2dpVTNXaFRRVnM0X3ExRGw2TXhRWmJsVlpWajVGNGpBR3VGbk1fek1UNzYxazJJX3RZVkVEMFFsc3JZdjAzck1wRmRmSk1raDRpSmcxUQ?oc=5",
-          "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWWZWOC1nekhzYUxMVmpYLW1sX1EyWHE1Q0dzaXBHUUlJWnYxdUJScTh3MnpneWdFWHFCR0tkRVcyTUxPTFFqQXlIRHdhTmUtSjlPT1pOOVJRNVBKeFVNcDVodXdybG94TTJYS21wSmFyTnA5ck5xdmVqQVV4bDB4d0g4cVZWYmVRQTIwVEhFWEhQNzk5NFlnSGg0VWNkNkhweU02dk94YThXTEZ3eTk4R3Q3TjZkZw?oc=5"
-        ],
-        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
-        "devils_advocate": {
-          "priced_in_score": 0,
-          "exhaustion_flag": true,
-          "latency_min": 280.8,
-          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
-          "missing_evidence": [],
-          "endogenous_refs": {
-            "okx_funding_pctl_90d": 48.1,
-            "oi_mcap_pctl": 54.0,
-            "dvol_pctl_251d": 89.6,
-            "liq_24h_total_usd": 61929504.22,
-            "fear_greed": 10.0,
-            "price_chg_24h_pct": 1.15
-          }
-        },
-        "reaction": {
-          "band": "AMBIENT",
-          "veto_codes": [],
-          "rule_triggered": "DEFAULT_AMBIENT"
-        }
-      },
-      {
-        "cluster_id": "T-T01-5988",
+        "cluster_id": "T-T01-7494",
         "stream": "TIDE",
         "lanes": [
           "T01"
         ],
-        "root_driver": "First Mid Bancshares Wins Federal Reserve Approval for Evergreen Merger - TradingView",
-        "news_type": "SOFT_CHATTER",
-        "source_tier": "UNVERIFIED",
-        "independent_sources_n": 1,
+        "root_driver": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+        "news_type": "HARD_ACT",
+        "source_tier": "PRIMARY",
+        "independent_sources_n": 2,
         "sources": [
+          "fed_all_releases",
           "gn_macro_fed"
         ],
-        "item_count": 16,
-        "earliest_pub_ts": 1798635995.0,
-        "earliest_pub_utc": "2026-12-30 13:06 UTC",
-        "earliest_pub_sgt": "2026-12-30 21:06 SGT",
+        "item_count": 43,
+        "earliest_pub_ts": 1798653047.0,
+        "earliest_pub_utc": "2026-12-30 17:50 UTC",
+        "earliest_pub_sgt": "2026-12-31 01:50 SGT",
         "primary_urls": [
-          "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQ0I3ci1nb0d0STZIeVdIWkVDRFZjZ0tFY3lsd1NwdGdZdDkyRXFMQWFKdWgyOC1STmY2YjZNRHYybFI4SFBPTkdoUTFUMGhxNk9uM1hra3VKbWo2a3FpN01rZmRURWpBemRKM2RYN3pDVk40cTVLNU9qZEdDLVJmY1pkZVdyYkxSUEhvaWVZb0w4Z2paTGRGTEdwaWpNSjNFYkxncG05UXRKaTUxMUM2MXlvbHRvdkN2SlRiT3l4ZUxXc3Y3LVlCUm9CbmhJQQ?oc=5",
-          "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPamdSaGFfRHd3VU9iS1hURmd1SGc1ZFhzMUhJVUpBek8zckdpMVlfTzM3MFotOU5YQnZyNTVrQXBfcFl3NnNKRGpyci1DYUxXMUZORTJROTRrOUR6WXlVcHBUcDliQWEzSnpYdXBQZl9MbHU3Nm9SdzR6cDNKTmgzaGVHdE03cXhq?oc=5",
-          "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeGhCcF81ZUZyLTREVzA0WHdiRTRIZHlKWU92ajFTLUxBVGtwS08yelFsZmNZc3lBNVA2WWlrX3hKaUxwTmNLeVI5RkwtbTZSMXF5NnRkYklrajU5eFVrRkJGc2swdnhxMU9pWWZSMnVkLUNudGtIQVNsZlB5eDdrWXJSVlg2WEV0MVZRM2F6QQ?oc=5",
-          "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZUNncW91cGZGZ3YxU3JCdFRTM2tLMG9Dcm5VanVIUndfc0NpNHFvZEhPek5zZTFqb2VrZHBNeGFNZ1Y1dUFaaVZSbEQ2aDJxd0szd0dqcWpOck8wcjFCNVBGM0xYWWswY1lZZlY5NkJtWG4teVU2WEpvNHd4QVktZ0F3?oc=5"
+          "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+          "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRmZqU280TGxrOGllTUpnMlFTc0ZvN0h4SDNIcFZxOXQ4aUhWdFJhckxIYmU0NVFpRl9yNTA0akZiNGE5elFtQmZ1VU14a204VTB0WTR4ZDA0WWZGSVQ5cEpjTTJnbjVKNUZoNU84V1Fpam9RNFMydzZDUXFjdTE0UEpKSkpaYThDbHc?oc=5",
+          "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbVdXcXpLWFpqSU5WMmZRc1FkNmJaUWg0MEk2N3c1eWhBRUQ3NFJRaFZjbWx3SUR6elh6ZnlFZVowM1FwSnZqdkV2cVpsNklVOVhlTEVmaDJKdFhqTi1uMkN2TkdYblh5Uy0xYnJjeHhsTDdiRWFmRm5melFXM28xM0ozaGlUSk9GbDYzTHE5YnNvbTBqTUJ2Z0M4Y2kzZldTRGhLMWZuSGozTGlBVmgzSzdQWC1RS0Jqd3huNFlEdXVEYmFfbkZkTGdFV3Q5RlhFX0FVb3VRUlcyaTlnT1RXMFFmemd3U3FFa1Jxek5mejc?oc=5",
+          "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JOE5LdDlhcFYzeFFaX1pLWnNWaVNWRzFjNFVLemw5dE41MHM4MnNneXgzRHFadUxwVXRhbWUtUXZpMTIyc3hIX0Y2Z1ZSUUtCMEdUUm5CX1BpTDZIRWhVR2Ffc04?oc=5"
         ],
         "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
         "devils_advocate": {
           "priced_in_score": 0,
           "exhaustion_flag": true,
-          "latency_min": 289.2,
+          "latency_min": 365.7,
           "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
           "missing_evidence": [],
           "endogenous_refs": {
-            "okx_funding_pctl_90d": 48.1,
-            "oi_mcap_pctl": 54.0,
+            "okx_funding_pctl_90d": 59.3,
+            "oi_mcap_pctl": null,
             "dvol_pctl_251d": 89.6,
-            "liq_24h_total_usd": 61929504.22,
+            "liq_24h_total_usd": null,
             "fear_greed": 10.0,
-            "price_chg_24h_pct": 1.15
+            "price_chg_24h_pct": 1.05
           }
         },
         "reaction": {
@@ -450,39 +314,44 @@
         }
       },
       {
-        "cluster_id": "T-T09-1573",
+        "cluster_id": "T-T09-2553",
         "stream": "TIDE",
         "lanes": [
           "T09"
         ],
-        "root_driver": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+        "root_driver": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
         "news_type": "HARD_THREAT",
         "source_tier": "FORENSIC_SECONDARY",
-        "independent_sources_n": 1,
+        "independent_sources_n": 3,
         "sources": [
-          "coindesk_all"
+          "gn_ai_tech_equity_stress",
+          "gn_btc_breaking",
+          "theblock_all"
         ],
-        "item_count": 1,
-        "earliest_pub_ts": 1798643500.0,
-        "earliest_pub_utc": "2026-12-30 15:11 UTC",
-        "earliest_pub_sgt": "2026-12-30 23:11 SGT",
+        "item_count": 20,
+        "earliest_pub_ts": 1798651309.0,
+        "earliest_pub_utc": "2026-12-30 17:21 UTC",
+        "earliest_pub_sgt": "2026-12-31 01:21 SGT",
         "primary_urls": [
-          "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds"
+          "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+          "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+          "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
+          "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaExxakN3NGJDYnFPNjQyRDktV19XQjhXZzMwOUJTMDhzLWR2WWxXVUZ5SFp6Sy1weXIyT09hZlM0U1ZZcndhdVNmVlE1RnhfZjJpNnk4RGR5WW1PUjRzUzVYRl9NN2F3U01DWW5rLVFFZ0YyRTVFLXcwNWplNEVfMno0NDZEZmN1?oc=5"
         ],
         "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
         "devils_advocate": {
           "priced_in_score": 0,
           "exhaustion_flag": true,
-          "latency_min": 164.1,
+          "latency_min": 394.7,
           "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
           "missing_evidence": [],
           "endogenous_refs": {
-            "okx_funding_pctl_90d": 48.1,
-            "oi_mcap_pctl": 54.0,
+            "okx_funding_pctl_90d": 59.3,
+            "oi_mcap_pctl": null,
             "dvol_pctl_251d": 89.6,
-            "liq_24h_total_usd": 61929504.22,
+            "liq_24h_total_usd": null,
             "fear_greed": 10.0,
-            "price_chg_24h_pct": 1.15
+            "price_chg_24h_pct": 1.05
           }
         },
         "reaction": {
@@ -492,96 +361,12 @@
         }
       },
       {
-        "cluster_id": "T-T09-2449",
+        "cluster_id": "T-T09-0231",
         "stream": "TIDE",
         "lanes": [
           "T09"
         ],
-        "root_driver": "Viral Post Claims Satoshi Mined Bitcoin With a PlayStation 3. Is It True? - Yahoo Finance",
-        "news_type": "SOFT_CHATTER",
-        "source_tier": "UNVERIFIED",
-        "independent_sources_n": 1,
-        "sources": [
-          "gn_btc_breaking"
-        ],
-        "item_count": 1,
-        "earliest_pub_ts": 1798642800.0,
-        "earliest_pub_utc": "2026-12-30 15:00 UTC",
-        "earliest_pub_sgt": "2026-12-30 23:00 SGT",
-        "primary_urls": [
-          "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOFBCaFFBR2NFMVpKa2hMUDB2ZUFrTzE2WE1qMlhjc0dTcnA1anNLa3VIc1JpVEZfbi1qaThRZW9nM1Y5amtfUnRrUktBcFg4dmdkMFZmQkhoQUo0ajlWRnc2eHlhNmdrT0RGM1BSLVFuMUNWNU1HXzdCQm91dWhIZ2dxQ0dyMHk2dk4xcl9PdTduZUxJdk9obGdyYTA?oc=5"
-        ],
-        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
-        "devils_advocate": {
-          "priced_in_score": 0,
-          "exhaustion_flag": true,
-          "latency_min": 175.8,
-          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
-          "missing_evidence": [],
-          "endogenous_refs": {
-            "okx_funding_pctl_90d": 48.1,
-            "oi_mcap_pctl": 54.0,
-            "dvol_pctl_251d": 89.6,
-            "liq_24h_total_usd": 61929504.22,
-            "fear_greed": 10.0,
-            "price_chg_24h_pct": 1.15
-          }
-        },
-        "reaction": {
-          "band": "AMBIENT",
-          "veto_codes": [],
-          "rule_triggered": "DEFAULT_AMBIENT"
-        }
-      },
-      {
-        "cluster_id": "T-T09-1487",
-        "stream": "TIDE",
-        "lanes": [
-          "T09"
-        ],
-        "root_driver": "Some Analysts See Bitcoin at $100,000. Bettors Are Not Convinced - BeInCrypto",
-        "news_type": "SOFT_CHATTER",
-        "source_tier": "UNVERIFIED",
-        "independent_sources_n": 1,
-        "sources": [
-          "gn_btc_breaking"
-        ],
-        "item_count": 1,
-        "earliest_pub_ts": 1798642800.0,
-        "earliest_pub_utc": "2026-12-30 15:00 UTC",
-        "earliest_pub_sgt": "2026-12-30 23:00 SGT",
-        "primary_urls": [
-          "https://news.google.com/rss/articles/CBMibEFVX3lxTFAydTZGS3ZNYjV1c3BVYWRKdGU2MWJteWZUMUYycTVWRkxGZGR2ZFVZU3RHcnhhbHNLWDdqbU9RX28wQXRhak0waFdDTjhnaXR3eU9MOVFXYTQxWG93eHNTdWctbTY4Z24yV2ZjYg?oc=5"
-        ],
-        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
-        "devils_advocate": {
-          "priced_in_score": 0,
-          "exhaustion_flag": true,
-          "latency_min": 175.8,
-          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
-          "missing_evidence": [],
-          "endogenous_refs": {
-            "okx_funding_pctl_90d": 48.1,
-            "oi_mcap_pctl": 54.0,
-            "dvol_pctl_251d": 89.6,
-            "liq_24h_total_usd": 61929504.22,
-            "fear_greed": 10.0,
-            "price_chg_24h_pct": 1.15
-          }
-        },
-        "reaction": {
-          "band": "AMBIENT",
-          "veto_codes": [],
-          "rule_triggered": "DEFAULT_AMBIENT"
-        }
-      },
-      {
-        "cluster_id": "T-T09-9727",
-        "stream": "TIDE",
-        "lanes": [
-          "T09"
-        ],
-        "root_driver": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
+        "root_driver": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
         "news_type": "HARD_THREAT",
         "source_tier": "FORENSIC_SECONDARY",
         "independent_sources_n": 2,
@@ -590,27 +375,242 @@
           "theblock_all"
         ],
         "item_count": 2,
-        "earliest_pub_ts": 1798641971.0,
-        "earliest_pub_utc": "2026-12-30 14:46 UTC",
-        "earliest_pub_sgt": "2026-12-30 22:46 SGT",
+        "earliest_pub_ts": 1798669862.0,
+        "earliest_pub_utc": "2026-12-30 22:31 UTC",
+        "earliest_pub_sgt": "2026-12-31 06:31 SGT",
         "primary_urls": [
-          "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
-          "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZUlMWVJhUFpqUVVlcmZOaWxqQVpiVDRMOFczVmRCVC1yUi1kNnhoQ2xlV2hSLTV4UGdQNjUtLTBLbmRwc28zNS0zS3U5RHJTRElyVnFiQ2wzVDJkdkZtdUFrV2hOY2hCWFlnaDZMS05feFpXV3E0ODl2UzJQWXpQaGpYRTBYUzlTMkdVVm9lWVg2UG9EZFJKd2ZVTE56OEhSVkF3RjB5dUsyOThHVE0zZ0Q2dG01d3AtZVBQS3Y2VXp2TWNVUXJTLWlrZjM0Nlo5Vms3amJneC0zMmJXNU1lTFRFU2xfODQ?oc=5"
+          "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+          "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSUpWMk9YTWFNbkdTV0tUbENqREFUdTV2YTgzRHd3YWgzZGIxZ1hKd1N4dzI0RnpMWGNuU1VPUVBzOXJaaVNSaFlJZFFtWk51c2FibHl2czRKLWJJaGVfSmxxMl9qU2t3YmtrZWdHZnBZckM5a3pwNmlLYXlVVmRabzdQZE1pUHQ1ZnVtVjd6bHBVdkJTZ2NDYTdRTmxOZEp4cDZtSEc0VVZVYkRWeVJFRzR4NXNraG5qTjJqUlN5Wlp2b1Q3MTRoNFYzRk1YcGs1RV83RnJn?oc=5"
         ],
         "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
         "devils_advocate": {
           "priced_in_score": 0,
           "exhaustion_flag": true,
-          "latency_min": 189.6,
+          "latency_min": 85.4,
           "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
           "missing_evidence": [],
           "endogenous_refs": {
-            "okx_funding_pctl_90d": 48.1,
-            "oi_mcap_pctl": 54.0,
+            "okx_funding_pctl_90d": 59.3,
+            "oi_mcap_pctl": null,
             "dvol_pctl_251d": 89.6,
-            "liq_24h_total_usd": 61929504.22,
+            "liq_24h_total_usd": null,
             "fear_greed": 10.0,
-            "price_chg_24h_pct": 1.15
+            "price_chg_24h_pct": 1.05
+          }
+        },
+        "reaction": {
+          "band": "AMBIENT",
+          "veto_codes": [],
+          "rule_triggered": "DEFAULT_AMBIENT"
+        }
+      },
+      {
+        "cluster_id": "T-T09-0743",
+        "stream": "TIDE",
+        "lanes": [
+          "T09"
+        ],
+        "root_driver": "BTC price at 6 PM EST on Dec 30, 2026 - Robinhood",
+        "news_type": "SOFT_CHATTER",
+        "source_tier": "UNVERIFIED",
+        "independent_sources_n": 1,
+        "sources": [
+          "gn_btc_breaking"
+        ],
+        "item_count": 1,
+        "earliest_pub_ts": 1798668421.0,
+        "earliest_pub_utc": "2026-12-30 22:07 UTC",
+        "earliest_pub_sgt": "2026-12-31 06:07 SGT",
+        "primary_urls": [
+          "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2xCcDdmT3dlSE1mNVFhLWI1dlJyc3pyMjlkbkdJX0RVV2dGeE5SX3JWY3pTOXVNTDRYQ09mZktwRjlwM1k3RzMtdzhqWUwwdUJENXFwT0lUMmRTeC1Jams2MkI3bjhrZDN4amQzODl5ZmU5Tjk2TmdZVkVKUkM2b3o2YTE2SGRXY3RHbTdyTXg2MmtTQzJVWDY2TXluaWNPQWlpaUNtRTVaaUxjMHhJ?oc=5"
+        ],
+        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
+        "devils_advocate": {
+          "priced_in_score": 0,
+          "exhaustion_flag": true,
+          "latency_min": 109.5,
+          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
+          "missing_evidence": [],
+          "endogenous_refs": {
+            "okx_funding_pctl_90d": 59.3,
+            "oi_mcap_pctl": null,
+            "dvol_pctl_251d": 89.6,
+            "liq_24h_total_usd": null,
+            "fear_greed": 10.0,
+            "price_chg_24h_pct": 1.05
+          }
+        },
+        "reaction": {
+          "band": "AMBIENT",
+          "veto_codes": [],
+          "rule_triggered": "DEFAULT_AMBIENT"
+        }
+      },
+      {
+        "cluster_id": "T-T09-5366",
+        "stream": "TIDE",
+        "lanes": [
+          "T09"
+        ],
+        "root_driver": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+        "news_type": "HARD_THREAT",
+        "source_tier": "FORENSIC_SECONDARY",
+        "independent_sources_n": 2,
+        "sources": [
+          "coindesk_all",
+          "gn_btc_breaking"
+        ],
+        "item_count": 2,
+        "earliest_pub_ts": 1798666983.0,
+        "earliest_pub_utc": "2026-12-30 21:43 UTC",
+        "earliest_pub_sgt": "2026-12-31 05:43 SGT",
+        "primary_urls": [
+          "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+          "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNREg5U0RicnVCeFl3UXZ2dFFMMjdpZFBzaWlpUXM4QzU5bXlveVpKRkJNMHhzMllZM012NUZRVEJ2YVBfMWJrZ1JRbk4zX2FYb2JxeEY3RS1jTXZYc2ZWcDNvMmNqZjE0emhYQ3NPWFBSSm1nZTcweDFHVUpsQnFpdFFtX2t1QVRlTXVhTXJLS2dQY2ZTWjJxY25HQjRSQVdON2ZtOW5ZQ1pHdDJra3BOeW8yUHc5TEZSUVBuTnRLdktUdWNpdjUyZUlSTGladnc1dDZSLWFn?oc=5"
+        ],
+        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
+        "devils_advocate": {
+          "priced_in_score": 0,
+          "exhaustion_flag": true,
+          "latency_min": 133.4,
+          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
+          "missing_evidence": [],
+          "endogenous_refs": {
+            "okx_funding_pctl_90d": 59.3,
+            "oi_mcap_pctl": null,
+            "dvol_pctl_251d": 89.6,
+            "liq_24h_total_usd": null,
+            "fear_greed": 10.0,
+            "price_chg_24h_pct": 1.05
+          }
+        },
+        "reaction": {
+          "band": "AMBIENT",
+          "veto_codes": [],
+          "rule_triggered": "DEFAULT_AMBIENT"
+        }
+      },
+      {
+        "cluster_id": "T-T05-6854",
+        "stream": "TIDE",
+        "lanes": [
+          "T05"
+        ],
+        "root_driver": "BTC NTA 30-12-2026 $1.91362 - BusinessDesk",
+        "news_type": "SOFT_CHATTER",
+        "source_tier": "UNVERIFIED",
+        "independent_sources_n": 1,
+        "sources": [
+          "gn_btc_etf_institutional"
+        ],
+        "item_count": 2,
+        "earliest_pub_ts": 1798665696.0,
+        "earliest_pub_utc": "2026-12-30 21:21 UTC",
+        "earliest_pub_sgt": "2026-12-31 05:21 SGT",
+        "primary_urls": [
+          "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JTHpsQ0EyUFJmSTM3Ukpaa1FnNkJheXZZbU1EZUc3TGNmZnp0VnYyQXZLMWhaWnJ4WjhfT3VmXy1vX2lWMW11Z2l6QTZLcUVuS0tNajg4cHBjUXhLYzJQcVpCaUhHM1JQLU1nME1uNUZ0UHdaSVNoQjBR?oc=5",
+          "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43emkzaXlMNnZoaU9GRklTaG1MT2V4czRZX3ZYWDZZU0F1TzdCOFBxZVZ1Z25BdUNKd1hzSUZqX2tiSjQ0TWZYSmtKQkliM3VxMjFDRQ?oc=5"
+        ],
+        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
+        "devils_advocate": {
+          "priced_in_score": 0,
+          "exhaustion_flag": true,
+          "latency_min": 154.9,
+          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
+          "missing_evidence": [],
+          "endogenous_refs": {
+            "okx_funding_pctl_90d": 59.3,
+            "oi_mcap_pctl": null,
+            "dvol_pctl_251d": 89.6,
+            "liq_24h_total_usd": null,
+            "fear_greed": 10.0,
+            "price_chg_24h_pct": 1.05
+          }
+        },
+        "reaction": {
+          "band": "AMBIENT",
+          "veto_codes": [],
+          "rule_triggered": "DEFAULT_AMBIENT"
+        }
+      },
+      {
+        "cluster_id": "T-T09-8430",
+        "stream": "TIDE",
+        "lanes": [
+          "T09"
+        ],
+        "root_driver": "Bitcoin at 'Rare' Support as Star Trader Eyes $200,000 Next Cycle - Benzinga",
+        "news_type": "SOFT_CHATTER",
+        "source_tier": "UNVERIFIED",
+        "independent_sources_n": 1,
+        "sources": [
+          "gn_btc_breaking"
+        ],
+        "item_count": 2,
+        "earliest_pub_ts": 1798664406.0,
+        "earliest_pub_utc": "2026-12-30 21:00 UTC",
+        "earliest_pub_sgt": "2026-12-31 05:00 SGT",
+        "primary_urls": [
+          "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnNEbXkwN2djdzFTWGxtNnB3UTBOMDc2ekxnM3ROY3ZWd3V5MGs1YnJtcVBvNmZKbEZ3bGlSZG1jQmV4TWxXX1MxVU5mYnNfSE9XeUlsYWY3b3llNzE1cXQ1S0tHT3ljYXlnNjBLN3h1dnZubnNTWTc1UzFsdnZwM2I5NktmNTZjWi1KU1NxZEY4U3BxN2ppU1dUNndEMVBZQjU4TDVjb1E2blBxbXpCbTlkSThzS0dDNlc2V0ZCSDQ?oc=5",
+          "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWEdyYjFMakQzVkhTNjI5cU04eHV5MDU5T0ROVzFsYjJ4SUhTOEszUExUTXY5dURNNzBsU2VBYVBfeWszT0JWcHh5Ny1VRjVqcEhlUldyT0U4eDJCbFVma0o4T2I1TWNZSUtvTHpQQ0Y4OEhsVEZVem9ZaXdSYWhkckc1dkNOeW5zd1o4QWRubVdOemNkdzVneGU1OU5ZVVp1a3JfcFpGU2M5TWgxUWs2c0Nid25FMmJEa3VndEdR?oc=5"
+        ],
+        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
+        "devils_advocate": {
+          "priced_in_score": 0,
+          "exhaustion_flag": true,
+          "latency_min": 176.4,
+          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
+          "missing_evidence": [],
+          "endogenous_refs": {
+            "okx_funding_pctl_90d": 59.3,
+            "oi_mcap_pctl": null,
+            "dvol_pctl_251d": 89.6,
+            "liq_24h_total_usd": null,
+            "fear_greed": 10.0,
+            "price_chg_24h_pct": 1.05
+          }
+        },
+        "reaction": {
+          "band": "AMBIENT",
+          "veto_codes": [],
+          "rule_triggered": "DEFAULT_AMBIENT"
+        }
+      },
+      {
+        "cluster_id": "T-T09-5049",
+        "stream": "TIDE",
+        "lanes": [
+          "T09"
+        ],
+        "root_driver": "What Would $100 a Month in Bitcoin or Solana Since 2021 Be Worth Today? - Yahoo Finance",
+        "news_type": "SOFT_CHATTER",
+        "source_tier": "UNVERIFIED",
+        "independent_sources_n": 1,
+        "sources": [
+          "gn_btc_breaking"
+        ],
+        "item_count": 2,
+        "earliest_pub_ts": 1798663320.0,
+        "earliest_pub_utc": "2026-12-30 20:42 UTC",
+        "earliest_pub_sgt": "2026-12-31 04:42 SGT",
+        "primary_urls": [
+          "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR2Rfc3BGYy1VTFNvamhzRXlzUUhyTnpuZFhhOG1lM01mNjZxWGRNdXBiaE5ZSVd5RUJ4cENyQjZzWEpFMlRRSXQ2RDUtOFpjTFZnVEdfU3pIa09nbS1na1FGeVhCc1I5elUwMWRIeExLV2I4UFhDNldXeTN4dGVCUGVJSkFDdWhNOVRFbElLUEY2MzE5dGxVeFBmTQ?oc=5",
+          "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZnQyQm51eTB1R1NJdFFENmZHTHJtZ210QldQd1pmZkUxU3Q2SkRWRzV0UUtFVmlMVFRjdWlrSGp3MnZRX0hGNDRKRHBlWHI4MUdEV0ZoRE9idnUyRTFORHF0eUtfTmJ5TE1JVGYyMXpHMUlNeEdOUUhZakZwdmtIeDFFemI1dTJtRldfT21VcVBka05WRTlBajJSblN2YTNUdUJpQmRqa3BGd2lYOUt5bVU0YWl0TE5Ec2JhWG9yUE91ZHUydG44?oc=5"
+        ],
+        "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
+        "devils_advocate": {
+          "priced_in_score": 0,
+          "exhaustion_flag": true,
+          "latency_min": 194.5,
+          "counter_thesis": "Routine headline during GREEN_NOISE macro backdrop — no cross-asset surprise proven.",
+          "missing_evidence": [],
+          "endogenous_refs": {
+            "okx_funding_pctl_90d": 59.3,
+            "oi_mcap_pctl": null,
+            "dvol_pctl_251d": 89.6,
+            "liq_24h_total_usd": null,
+            "fear_greed": 10.0,
+            "price_chg_24h_pct": 1.05
           }
         },
         "reaction": {
@@ -634,7 +634,7 @@
     "status": "OK",
     "verdict": "WAIT",
     "torn": false,
-    "age_h": 11.54,
+    "age_h": 17.55,
     "built_ts": 1798611808.0,
     "layer_g": "CLEAR",
     "layer_a": "MID_RANGE",
@@ -658,8 +658,8 @@
       "group": "TIDE",
       "title": "Central Banks & Liquidity",
       "status": "LIVE",
-      "reading": "10Y 5.07% · Real 2.87%",
-      "detail": "NetLiq $5.86T · ECB 2.75% · 16 items",
+      "reading": "10Y 5.06% · Real 2.89%",
+      "detail": "NetLiq $5.86T · ECB 2.75% · 44 items",
       "owner": "NAV + News + Matrix",
       "tag": null
     },
@@ -669,7 +669,7 @@
       "title": "Geopolitics & Energy",
       "status": "PARTIAL",
       "reading": "Matrix: GREEN_NOISE",
-      "detail": "1 active items · WTI tiebreaker · no Brent/TTF",
+      "detail": "0 active items · WTI tiebreaker · no Brent/TTF",
       "owner": "Matrix + News",
       "tag": null
     },
@@ -678,7 +678,7 @@
       "group": "TIDE",
       "title": "Sovereign Debt & FX",
       "status": "PARTIAL",
-      "reading": "DXY 106.77",
+      "reading": "DXY 106.98",
       "detail": "USDJPY/US10Y in Matrix · no deficit/auction-tail feed",
       "owner": "NAV + GATE + Matrix",
       "tag": null
@@ -688,7 +688,7 @@
       "group": "TIDE",
       "title": "Cross-Asset Risk & Credit",
       "status": "LIVE",
-      "reading": "SPX 7,367 · VIX 16.1",
+      "reading": "SPX 7,331 · VIX 16.8",
       "detail": "HY OAS 3.51% · 60d corr +0.50 · Z52 -1.20",
       "owner": "NAV + Matrix",
       "tag": null
@@ -699,7 +699,7 @@
       "title": "Institutional & ETF Flows",
       "status": "PARTIAL",
       "reading": "1D -$600,000 · 20D -$1.45B",
-      "detail": "0 active items · no AUM/issuer split",
+      "detail": "2 active items · no AUM/issuer split",
       "owner": "NAV + CG + News",
       "tag": null
     },
@@ -708,7 +708,7 @@
       "group": "TIDE",
       "title": "Policy, Tax & Regulation",
       "status": "PARTIAL",
-      "reading": "8 active (72h)",
+      "reading": "1 active (72h)",
       "detail": "SEC + CFTC press & enf. LIVE · no tax/bill tracker",
       "owner": "News Radar",
       "tag": null
@@ -739,7 +739,7 @@
       "title": "Media & Retail Narrative",
       "status": "PARTIAL",
       "reading": "F&G 10/100 (Extreme Fear)",
-      "detail": "40 headlines (72h) · no search-trend index",
+      "detail": "32 headlines (72h) · no search-trend index",
       "owner": "NAV + News",
       "tag": null
     },
@@ -748,7 +748,7 @@
       "group": "LIGHTNING",
       "title": "Exchange & Custodian Breaches",
       "status": "PARTIAL",
-      "reading": "8 active (72h)",
+      "reading": "0 active (72h)",
       "detail": "Coinbase/Kraken status + T3 · no Binance/OKX RSS",
       "owner": "News + CORTEX",
       "tag": null
@@ -768,7 +768,7 @@
       "group": "LIGHTNING",
       "title": "Cryptography & Quantum",
       "status": "PARTIAL",
-      "reading": "2 active (72h)",
+      "reading": "8 active (72h)",
       "detail": "NIST news + T3 quantum · no CSRC/IACR feed",
       "owner": "News + CORTEX",
       "tag": null
@@ -778,7 +778,7 @@
       "group": "LIGHTNING",
       "title": "Protocol Core & Consensus",
       "status": "LIVE",
-      "reading": "Tip #982322 · MATCH",
+      "reading": "Tip #982363 · MATCH",
       "detail": "Core RSS + GH releases + dual-explorer canary",
       "owner": "NAV + News",
       "tag": null
@@ -798,7 +798,7 @@
       "group": "LIGHTNING",
       "title": "Stablecoin Depegs & Bank Runs",
       "status": "PARTIAL",
-      "reading": "3 active (72h)",
+      "reading": "4 active (72h)",
       "detail": "CORTEX S1 peg veto is loopback/Telegram only",
       "owner": "CORTEX + News",
       "tag": null
@@ -817,9 +817,9 @@
       "id": "E01",
       "group": "ENDOGENOUS",
       "title": "Liquidation Cascades & Leverage",
-      "status": "LIVE",
-      "reading": "OI $35.12B · Liq $61.9M",
-      "detail": "OI/MCap 54th pct · heatmaps ESTIMATED",
+      "status": "PARTIAL",
+      "reading": "OI N/A · Liq N/A",
+      "detail": "Heatmaps ESTIMATED",
       "owner": "NAV + CG + CORTEX",
       "tag": "ESTIMATED"
     },
@@ -829,7 +829,7 @@
       "title": "Order Book Depth & Magnets",
       "status": "LIVE",
       "reading": "30D POC $46,850",
-      "detail": "L2 ±1% imb +1.2% (3 venues)",
+      "detail": "L2 ±1% imb -2.1% (3 venues)",
       "owner": "NAV + SR-Bands",
       "tag": null
     },
@@ -838,8 +838,8 @@
       "group": "ENDOGENOUS",
       "title": "Microstructure & Order Flow",
       "status": "LIVE",
-      "reading": "Spot 24H +198 BTC",
-      "detail": "Perp 7D +3,622 BTC · HFT slippage SKIP",
+      "reading": "Spot 24H -195 BTC",
+      "detail": "Perp 7D +3,627 BTC · HFT slippage SKIP",
       "owner": "NAV + Whale-Flow",
       "tag": "SKIP SUB"
     },
@@ -848,8 +848,8 @@
       "group": "ENDOGENOUS",
       "title": "Derivatives, Options & Vol",
       "status": "LIVE",
-      "reading": "DVOL 59.2 (90th pct)",
-      "detail": "P/C 0.793 · Max Pain $48,000",
+      "reading": "DVOL 60.0 (90th pct)",
+      "detail": "P/C 0.796 · Max Pain $48,000",
       "owner": "NAV + OFI + CORTEX",
       "tag": "ESTIMATED"
     },
@@ -858,8 +858,8 @@
       "group": "ENDOGENOUS",
       "title": "Perp Swaps & Basis Funding",
       "status": "LIVE",
-      "reading": "OKX +0.0039% / 8h",
-      "detail": "Basis -0.060% · arb execution SKIP",
+      "reading": "OKX +0.0050% / 8h",
+      "detail": "Basis -0.055% · arb execution SKIP",
       "owner": "NAV + CG + CORTEX",
       "tag": "SKIP SUB"
     },
@@ -878,7 +878,7 @@
       "group": "ENDOGENOUS",
       "title": "Technical Structure & Levels",
       "status": "LIVE",
-      "reading": "$48,872 · GATE WAIT",
+      "reading": "$48,850 · GATE WAIT",
       "detail": "EMA21 $48,872 · SMA200 $68,229",
       "owner": "NAV + GATE",
       "tag": null
@@ -888,8 +888,8 @@
       "group": "ENDOGENOUS",
       "title": "Miner Economics & Hash Rate",
       "status": "LIVE",
-      "reading": "927.6 EH/s (+2.0% 30d)",
-      "detail": "Est retarget +6.80% · CG 4 miner slugs",
+      "reading": "934.0 EH/s (+2.0% 30d)",
+      "detail": "Est retarget +7.26% · CG 4 miner slugs",
       "owner": "NAV + CG",
       "tag": null
     },
@@ -928,7 +928,7 @@
       "group": "ENDOGENOUS",
       "title": "Mempool & Tx Plumbing",
       "status": "LIVE",
-      "reading": "Fees 4 sat/vB · 181,620 txs",
+      "reading": "Fees 2 sat/vB · 173,198 txs",
       "detail": "mempool.space live · Bitcoin L1 MEV SKIP",
       "owner": "NAV (mempool.space)",
       "tag": "SKIP SUB"
