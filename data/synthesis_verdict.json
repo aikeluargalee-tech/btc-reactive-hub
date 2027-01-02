@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0",
-  "pack_no": 44,
-  "verdict_id": "SYN-2027-01-02T0823Z",
+  "pack_no": 45,
+  "verdict_id": "SYN-2027-01-02T1543Z",
   "llm_adapter": "DISABLED_DETERMINISTIC",
-  "evaluated_utc": "2027-01-02T08:23:22Z",
-  "evaluated_sgt": "2027-01-02 16:23 SGT",
-  "expires_utc": "2027-01-02T12:23:22Z",
-  "expires_sgt": "2027-01-02 20:23 SGT",
+  "evaluated_utc": "2027-01-02T15:43:09Z",
+  "evaluated_sgt": "2027-01-02 23:43 SGT",
+  "expires_utc": "2027-01-02T19:43:09Z",
+  "expires_sgt": "2027-01-03 03:43 SGT",
   "confidence_status": "DEGRADED_UNAVAILABLE",
   "input_health": {
-    "tide_age_h": 4.81,
-    "lightning_age_min": 17.5,
-    "endogenous_age_h": 4.81,
+    "tide_age_h": 4.27,
+    "lightning_age_min": 7.8,
+    "endogenous_age_h": 4.27,
     "gate_status": "OK",
     "macro_matrix_state": "GREEN_NOISE",
     "coinglass_status": "OK",
@@ -19,67 +19,68 @@
   },
   "clusters": [
     {
-      "cluster_id": "L-L10-8658",
+      "cluster_id": "L-L15-7443",
+      "stream": "LIGHTNING",
+      "lanes": [
+        "L15"
+      ],
+      "root_driver": "Ripple Pushed for Stablecoin Relief in Australia: What Did ASIC Approve? - Coinpaper",
+      "news_type": "SOFT_CHATTER",
+      "source_tier": "UNVERIFIED",
+      "independent_sources_n": 1,
+      "sources": [
+        "gn_stablecoin_liquidity"
+      ],
+      "item_count": 2,
+      "earliest_pub_ts": 1798890483.0,
+      "earliest_pub_utc": "2027-01-02 11:48 UTC",
+      "earliest_pub_sgt": "2027-01-02 19:48 SGT",
+      "primary_urls": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeVRMcVdFaUlsNExITzFOMGplQkxnaHhpajhsMzJpY2V2T1g2XzNlWVZPeTB1TjVuVjZLT2hjb3VGTG9RQUY0YlpnLXVvRG5pRFYybkh0THZCQlZybmdVemRDWXlacFppMmpxNDdUSllIY00tT2ZvLTExb0N6b2ZYcWI1SnJ4a3BfWjdJbUVzZnc0aUEwVmlQM05QWlBjYTA?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZnNVUmYtRHJ0TmQxZTJBNDlEYnNyZXlrRGdWQ2NBRVp6cmItR19Qb1IyXzJBbDdOS29GV1FEcHhqdW9memhfODRxT1JWV1dNV2tPUWRTZmhXYUZUSTNiQTU1Rlg2dTJ3Rmo0bUFrQWpRVS1RdnZycWZGOGxoY3lrS2liZEZXYS16YzVETC10czZRaTlROGgxNTYxOVI5c0Jh?oc=5"
+      ],
+      "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
+      "devils_advocate": {
+        "priced_in_score": null,
+        "exhaustion_flag": null,
+        "latency_min": 235.1,
+        "counter_thesis": "DEGRADED — endogenous positioning unavailable or stale (>2h); refusing to default priced_in_score to 0.",
+        "missing_evidence": [
+          "fresh_nav_endogenous_ctx"
+        ],
+        "endogenous_refs": {}
+      },
+      "reaction": {
+        "band": "AMBIENT",
+        "veto_codes": [],
+        "rule_triggered": "DEFAULT_AMBIENT"
+      }
+    },
+    {
+      "cluster_id": "L-L10-6167",
       "stream": "LIGHTNING",
       "lanes": [
         "L10"
       ],
-      "root_driver": "Delayed Sends & Receives - VARA",
-      "news_type": "HARD_ACT",
-      "source_tier": "PRIMARY",
-      "independent_sources_n": 1,
-      "sources": [
-        "coinbase_status"
-      ],
-      "item_count": 1,
-      "earliest_pub_ts": 1798868690.0,
-      "earliest_pub_utc": "2027-01-02 05:44 UTC",
-      "earliest_pub_sgt": "2027-01-02 13:44 SGT",
-      "primary_urls": [
-        "https://status.coinbase.com/incidents/p2x3qnpfzz7p"
-      ],
-      "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
-      "devils_advocate": {
-        "priced_in_score": null,
-        "exhaustion_flag": null,
-        "latency_min": 158.5,
-        "counter_thesis": "DEGRADED — endogenous positioning unavailable or stale (>2h); refusing to default priced_in_score to 0.",
-        "missing_evidence": [
-          "fresh_nav_endogenous_ctx"
-        ],
-        "endogenous_refs": {}
-      },
-      "reaction": {
-        "band": "AMBIENT",
-        "veto_codes": [],
-        "rule_triggered": "T1_NON_CORE_OR_ALTCOIN_ITEM"
-      }
-    },
-    {
-      "cluster_id": "L-L12-0767",
-      "stream": "LIGHTNING",
-      "lanes": [
-        "L12"
-      ],
-      "root_driver": "Is Quantum Computing the 'Big Bad Wolf' Threatening Bitcoin and Cybersecurity? D-Wave CEO Says It's 'Actu - Benzinga",
+      "root_driver": "AML Crypto helps freeze $170K after $1.6M exchange hack - Crypto News",
       "news_type": "SOFT_CHATTER",
       "source_tier": "UNVERIFIED",
       "independent_sources_n": 1,
       "sources": [
-        "gn_btc_protocol_quantum"
+        "gn_crypto_exchange_risk"
       ],
       "item_count": 1,
-      "earliest_pub_ts": 1798848066.0,
-      "earliest_pub_utc": "2027-01-02 00:01 UTC",
-      "earliest_pub_sgt": "2027-01-02 08:01 SGT",
+      "earliest_pub_ts": 1798889400.0,
+      "earliest_pub_utc": "2027-01-02 11:30 UTC",
+      "earliest_pub_sgt": "2027-01-02 19:30 SGT",
       "primary_urls": [
-        "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOSFd3bDF6UlJ4Yk9HTXRpR3VVM29IY25vcEZIb3lVVXNVZ1NDdHdaM2wzN081SWJ0ZzZEN3UyRXJFeVAyR001WG5mX0R0UHFlNUl2MlctVUVaemtWYjRwUlAwS3lzTjZDbFZvYm12aXhva0V5NVdMbHU1YUtGcFkzaFR3NWpUQ2s4LTBGenhzTFlINjZjUjdiMi1fdERqMnFfMWRtTUU2dVppSHZpTWoxZW95NWNwa2J3ZFJTNlVPbUtsbUFVMW1vcWhpUldOWFNMdXowNHhER2Z4MmVaZnhNVmtwTmNzM01hWmFYaVZVcDZISE5QU25XNW9wZVd0S1U?oc=5"
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2SGh2d21nX25VRnpCV0c3WHd4Y2Q0QXJtY01ZS1hndnV5bXRoY2tfY3B0NUxoZ1QzUHYza3lweUNMM2VLd1pnbDZIaExFUGlpdW1wYUluOFFMSjlubU1UdDVOa3FGOWhVbXc?oc=5"
       ],
       "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
       "devils_advocate": {
         "priced_in_score": null,
         "exhaustion_flag": null,
-        "latency_min": 502.3,
+        "latency_min": 253.2,
         "counter_thesis": "DEGRADED — endogenous positioning unavailable or stale (>2h); refusing to default priced_in_score to 0.",
         "missing_evidence": [
           "fresh_nav_endogenous_ctx"
@@ -93,30 +94,33 @@
       }
     },
     {
-      "cluster_id": "L-L12-2586",
-      "stream": "LIGHTNING",
+      "cluster_id": "T-T02-0019",
+      "stream": "TIDE",
       "lanes": [
-        "L12"
+        "T02"
       ],
-      "root_driver": "Quip Account And Kohaku Pq-account Offer Post-quantum Ethereum Signatures - Quantum Zeitgeist",
+      "root_driver": "Iran US War Trump - Rutland Herald",
       "news_type": "SOFT_CHATTER",
       "source_tier": "UNVERIFIED",
       "independent_sources_n": 1,
       "sources": [
-        "gn_btc_protocol_quantum"
+        "gn_geopolitical_financial"
       ],
-      "item_count": 1,
-      "earliest_pub_ts": 1798836427.0,
-      "earliest_pub_utc": "2027-01-01 20:47 UTC",
-      "earliest_pub_sgt": "2027-01-02 04:47 SGT",
+      "item_count": 36,
+      "earliest_pub_ts": 1798886115.0,
+      "earliest_pub_utc": "2027-01-02 10:35 UTC",
+      "earliest_pub_sgt": "2027-01-02 18:35 SGT",
       "primary_urls": [
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZzV6aTBjelgza3ZVd2RzUThOTEJZbGtvakZHeE1LbVFSdlBaeDl4bkxtWmJnUi1qVWlFcVhabXV5LUw0RUlMQlQybnZnTVVRYWtrRUdleS1oeS1rUndGSXN4WEZmVXVRX1dCNXZXUkJhZ1Fpa2hFZm5XRHR1cGU4WFRmZHA1Y1l1QWJtSQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMzBDVmNaUmtleURzN0oyUkNYT2l0SHlaSXpnendSWVUwbnktcDBIc3ZJSUpEd0sxZnJnR0hzUWJzOTZubnZROWNwVUpvdG5MLTJlb0hoRlh5V2dDX0lnN2p3TzVwMWR1dHBhUndnR191YkdUSGpRdk9mWl9jWUJPZDk4blZ2VHhNR3dkWkc0Uzc3VDNSc0poUkVSTll5YUtwZlVmcXpIdmFIR1k?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUTkxNDlhR1VDbWEyODZ4czVyVkdwQmdYbXktLUVBSWNBY3d5bWV1ZFBIZFJyQThSMVlhU0JIWmZPbjlteGFEVHRJbFA2dmw3ZF8wb2Etamg5ZXdDSmRTODZzcEViaE5OMWdnNU5mSzhMVTJmRmZBTzVLUnRqTThwZzdMT2k0TVhKLUJjMFgwVmVibjBlOE5sNXU0MFRZS2NyaUlReG04aUtfVG94aG0tUk1uMkVzS2JCdHExWFJoMA?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUlVd3RWLWJhc0pRb2lmb2tGZ0FiTzU4RDZ0RTlRd25QeTNrbWowUW95a0lTUDlLT2FGM3NCZkMwUW85UHA0Z2xQY01lMFEzNV9obTdNUTh3Q1JDV3AtMDM1N1dES0ZxLUZRT1UwV2ZGQmJ4MnZlTTNBSDVTcFoyQUljQ3A2U21zN25ocVoyaUlIb2RpM0FDYWVxYm1mMDVzUnhWTzFJQVNDNDdKMVpmc25CTGNaYU0zYlYzRkFWTQ?oc=5",
+        "https://news.google.com/rss/articles/CBMilAJBVV95cUxPX1NHWEZrUDgxdHhmLXlzSDV4M0RSWGVQb25KT1o0eWJ5Wm9ESElhdF9BeUJ1ZHR1R245QmJ6VmZPRFpLWER3eHM2MmptNmVCUkRsSVQxZmJxMVotRmp6VkxWWkthc3NoQXF6eXVEWmlWU3pRMk1vLUlNRHZ2UGVBVTlkRUJoV3FrYUdOXzNjYVNrWk5zNkVQS0xqSm1ieXR1aGIwV2VfQ1FTZ3dQLUxDLTkyV0J6cE5EOHBDemhxMnFPS293NmlpQ2lwZ21lMThyN1gzd3plX2tlZjhSd2FHYm9rMHp1WElXYTgxc2N5SDV6MmxOVWxHeW03UkM2cnNneUtNcFRBNHBoRnBIYmI3MWViNmk?oc=5"
       ],
       "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
       "devils_advocate": {
         "priced_in_score": null,
         "exhaustion_flag": null,
-        "latency_min": 696.3,
+        "latency_min": 307.9,
         "counter_thesis": "DEGRADED — endogenous positioning unavailable or stale (>2h); refusing to default priced_in_score to 0.",
         "missing_evidence": [
           "fresh_nav_endogenous_ctx"
@@ -130,111 +134,34 @@
       }
     },
     {
-      "cluster_id": "L-L16-4427",
-      "stream": "LIGHTNING",
-      "lanes": [
-        "L16"
-      ],
-      "root_driver": "Elevated R2 Latency",
-      "news_type": "HARD_ACT",
-      "source_tier": "PRIMARY",
-      "independent_sources_n": 1,
-      "sources": [
-        "cloudflare_status"
-      ],
-      "item_count": 1,
-      "earliest_pub_ts": 1798835760.0,
-      "earliest_pub_utc": "2027-01-01 20:36 UTC",
-      "earliest_pub_sgt": "2027-01-02 04:36 SGT",
-      "primary_urls": [
-        "https://www.cloudflarestatus.com/incidents/j3evxpmhjttq"
-      ],
-      "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
-      "devils_advocate": {
-        "priced_in_score": null,
-        "exhaustion_flag": null,
-        "latency_min": 707.4,
-        "counter_thesis": "DEGRADED — endogenous positioning unavailable or stale (>2h); refusing to default priced_in_score to 0.",
-        "missing_evidence": [
-          "fresh_nav_endogenous_ctx"
-        ],
-        "endogenous_refs": {}
-      },
-      "reaction": {
-        "band": "AMBIENT",
-        "veto_codes": [],
-        "rule_triggered": "T1_NON_CORE_OR_ALTCOIN_ITEM"
-      }
-    },
-    {
-      "cluster_id": "T-T09-6424",
+      "cluster_id": "T-T09-7102",
       "stream": "TIDE",
       "lanes": [
         "T09"
       ],
-      "root_driver": "BTC price range on Jan 2, 2027 at 4am EST Prediction Market - Robinhood",
+      "root_driver": "How Bitcoin price moves when US spot ETFs close - Crypto News",
       "news_type": "SOFT_CHATTER",
       "source_tier": "UNVERIFIED",
-      "independent_sources_n": 1,
+      "independent_sources_n": 2,
       "sources": [
-        "gn_btc_breaking"
-      ],
-      "item_count": 3,
-      "earliest_pub_ts": 1798837434.0,
-      "earliest_pub_utc": "2027-01-01 21:03 UTC",
-      "earliest_pub_sgt": "2027-01-02 05:03 SGT",
-      "primary_urls": [
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQekRfbXBjdkpHdks5YVZlanlwbVZ4MEVKcF9LYTBZbWMxbFZNVnVGaUI1UV8yaFZaUGtSeE43d01BLVpWOFBPekJpclByNWhCV1ZwQm9sUUJ0TGtQYjdITERhdTNlczNReWdfZmtyZGF3R0tOMk4tVjZxNWN0MXFtLUFJbGRhWjVSRENsc1lfZWVXMnMxU0NodHRONldjVVJKRXpsR3d4ckpvYnJvX243bUNFdWc?oc=5",
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaG5CMTZpRWt2SWJBNy1WcE1fckVOdFhRWElLR0hrVW1SdEEzRnRyT3JEaEptM3EzazlFMUgySmxKTDFLN3Rha3ltNXMyQ3VkZXpRSFpybVdiNVRnZkhPbkZoY245Q0N3aHZXbUR0RXJxem45YkJwRXlqVW9zVUlSWl92alB5bEloQ1NtTnVVRDZtemJQb2d3TjYtemFjbUZqMjhzSDJFbmpnS2Y4bFR1Unhnbmg?oc=5",
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUjFKbG4xUlBtRDFkMUVKSmJKbHNyVV94UlNVdS1lZEI4SnF1a0ZVRGtYVDBabFo1MFpxQ2lhbkpBX0haZW5CZ0lOQmdHSHlsT0x2U2dqdTZnQTNJZ0tkZTJLN2VxbHdjVVRZY1FTdk5qWXB2VXZMWEpLalNMN2duV0NMTmxPTUpZbU5rQW1vRHpkMHpFU3JVODhBUDItam82d3NJRFpKY0kzYnFPN05MNGN6S0o?oc=5"
-      ],
-      "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
-      "devils_advocate": {
-        "priced_in_score": null,
-        "exhaustion_flag": null,
-        "latency_min": 679.5,
-        "counter_thesis": "DEGRADED — endogenous positioning unavailable or stale (>2h); refusing to default priced_in_score to 0.",
-        "missing_evidence": [
-          "fresh_nav_endogenous_ctx"
-        ],
-        "endogenous_refs": {}
-      },
-      "reaction": {
-        "band": "AMBIENT",
-        "veto_codes": [],
-        "rule_triggered": "DEFAULT_AMBIENT"
-      }
-    },
-    {
-      "cluster_id": "T-T09-1725",
-      "stream": "TIDE",
-      "lanes": [
-        "T09"
-      ],
-      "root_driver": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
-      "news_type": "HARD_THREAT",
-      "source_tier": "FORENSIC_SECONDARY",
-      "independent_sources_n": 3,
-      "sources": [
-        "coindesk_all",
         "gn_ai_tech_equity_stress",
         "gn_btc_breaking"
       ],
-      "item_count": 33,
-      "earliest_pub_ts": 1798848060.0,
-      "earliest_pub_utc": "2027-01-02 00:01 UTC",
-      "earliest_pub_sgt": "2027-01-02 08:01 SGT",
+      "item_count": 21,
+      "earliest_pub_ts": 1798886587.0,
+      "earliest_pub_utc": "2027-01-02 10:43 UTC",
+      "earliest_pub_sgt": "2027-01-02 18:43 SGT",
       "primary_urls": [
-        "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmaXFqRlQzMFM0cWFZUE9KQnVMamIybGthblZNRjZiUG12ZldjSVhYTHIydDNpbFpWZWdTLVJqTE5kMDJKY1ptR2M0dFF3Ni10LUdDS2JkNGJoUmxuUjNnZnhMN0haSC1faG84LURBcGdGWWdfNndwaWFydw?oc=5",
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLWlwOVZkSWMzUlNTWDBaa3R4SGlXYW1yQy1EQk1sRER5OEdVTWNya2h6OVMzLVdIMWdzRjZoV2RoQVpsVDhBR3hMSU9lTEU3UHFpdXpIbVlKSjlEMTdFUUJjWWlLR09ZZDRrSTVqUGxVbDBSdTNVZEYyS2pGTWZ4V3dvVllMSl9iM1FGOUZPSGh1elBlNWZ5b1QzalFhUGd3RXBLMjg0SzZTY1ZQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfMmZ0TFFtWkQyYnFndVlsdmN0QUJIN2lRTVVqaEs0U0JaNDV1MVlTa0dKQ0gtaUwta2FqalRqS19lbXU3MXNZVFZkMXpTcHlqdFdmOUVZX0c?oc=5"
+        "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByc0J0SE5uOGVWSlkwcTJDakVMeDUzU1pJUlE2SUdaN1dGQzlfNFNKcDNQWVo0WjBzLUExNkw5YXZHdVZWTlJMS3JSTHhRbXl2b1E?oc=5",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR0JzUDZiYVlLaFFFWkVtZm5CZVFseU9iT2J2Sk1BVGVtWUg1cFhraVJKX2NzOFZpRkpaQ3dOaGJzUE9lRUdOMkpDWkxGN3JZVnZsU0lQaHgtQ3AwaUd6V2lGejdTYVUxSXVMWHJBSVVPRDhVSjNxSnM1al85cU5oVkltcVl1aExCRFM4UkVwMTJzZ25NdjRVSkJRZEhiUHBQQ2F5cUNFcGhfLW1Z?oc=5",
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZVGdEcnd0NUViZ1hQOE0tQllsTmdvcDJfWFhJV0dUdkJaOWI4WXR1YklVdjA0TENmb1pjTzJYZ2YxY19TYm9MNVlER25wZ044OE1YalJFQ2owR29FREdkbVd0VENFd2xrWGlIcmNoZE1TS2g1cXdTVXd3dUc?oc=5",
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGZ0Vi1mdEVhazVaYm1tYnZscllOcTROQnM1b1J5MVdYbXpCc2VDTTN5TTRoa2YzRTk4TWo2U014SWlFTzFIMXZub2hNOGt3T2ZFbXhvc2FwZTVjdzlBZENuR21aYTZzaFprUG9BaGlBNDhscFdZTWhLbWVJVG1uNw?oc=5"
       ],
       "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
       "devils_advocate": {
         "priced_in_score": null,
         "exhaustion_flag": null,
-        "latency_min": 502.4,
+        "latency_min": 300.0,
         "counter_thesis": "DEGRADED — endogenous positioning unavailable or stale (>2h); refusing to default priced_in_score to 0.",
         "missing_evidence": [
           "fresh_nav_endogenous_ctx"
@@ -248,126 +175,50 @@
       }
     },
     {
-      "cluster_id": "T-T01-1061",
+      "cluster_id": "T-T02-5043",
+      "stream": "TIDE",
+      "lanes": [
+        "T02"
+      ],
+      "root_driver": "APTOPIX Iran US War Trump - Rutland Herald",
+      "news_type": "SOFT_CHATTER",
+      "source_tier": "UNVERIFIED",
+      "independent_sources_n": 1,
+      "sources": [
+        "gn_geopolitical_financial"
+      ],
+      "item_count": 2,
+      "earliest_pub_ts": 1798900260.0,
+      "earliest_pub_utc": "2027-01-02 14:31 UTC",
+      "earliest_pub_sgt": "2027-01-02 22:31 SGT",
+      "primary_urls": [
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxQamVEU3ZSSEo4alQwOXAzdXVHZEZZMzFRanNxRENZV2JCajZLak1malhrSklMNG9mRjVueVc5Y1ZLbC1sNWtoS1R3Vmdsa1Y3UTRhdmhHcndmRmtuZFNQYXpYbVJubldLOWJtS3IwalF5ZVo1ZmIwRXJvTlBOd2N2V0JHbGZWel9QOXNyejdLR1VOOTRFRnZyNldiS3l4UkZrV0ZGVXpxRFE5MFRNdWtkeVRqUEtzUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQWN0QlJ3R1lUdkR4dUctMDdCNmRFSXZaWUdNRVo1QnZNTk9Bc3g1dzMwRGNXT24teWVjenpLSnNJeVJhQnhUMnlwWHFDZGRVUVNDMXRiVWdOS0dLLTVDM2FqVFJGUlhjeEg3Z0tUN1FadmFlSUFpUHU4bHE3bGwwSmRnYnR3YmozQmNFQ1BYVGJ2dTlFMDlNTlZGQ3ltTFZqSHZFcE8zaUJURnhSUEJUNlNEbVVIbmhNVzhud2gwQ3Y?oc=5"
+      ],
+      "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
+      "devils_advocate": {
+        "priced_in_score": null,
+        "exhaustion_flag": null,
+        "latency_min": 72.2,
+        "counter_thesis": "DEGRADED — endogenous positioning unavailable or stale (>2h); refusing to default priced_in_score to 0.",
+        "missing_evidence": [
+          "fresh_nav_endogenous_ctx"
+        ],
+        "endogenous_refs": {}
+      },
+      "reaction": {
+        "band": "AMBIENT",
+        "veto_codes": [],
+        "rule_triggered": "DEFAULT_AMBIENT"
+      }
+    },
+    {
+      "cluster_id": "T-T01-3266",
       "stream": "TIDE",
       "lanes": [
         "T01"
       ],
-      "root_driver": "Inflation Is Running Hot. 3 Ways Retirees Can Protect Their Income in 2027. - Yahoo Finance",
-      "news_type": "SOFT_CHATTER",
-      "source_tier": "UNVERIFIED",
-      "independent_sources_n": 1,
-      "sources": [
-        "gn_macro_fed"
-      ],
-      "item_count": 2,
-      "earliest_pub_ts": 1798848480.0,
-      "earliest_pub_utc": "2027-01-02 00:08 UTC",
-      "earliest_pub_sgt": "2027-01-02 08:08 SGT",
-      "primary_urls": [
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYU4waHExM096MVU2RFNrZ0hwaGhfR3QxNFRjRVZQeGh3dnNEakdyQjJWTGYxcVJfS0Ita2FnVnNJcDBHblM1cWszYUFPSllMa1B0dXltbHpmU1l0b0xIcFRlRzFVVWEzTE05Zzl1UGxmWmstVkF0MkdnYjB2aWdfZjZ0c3B6UUprcVRhZ25oNA?oc=5",
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONjZmSllEMFkzMnRZcnk0Mzl6TGJTMlFMWUZkWWVLSnpJUERjTDhNVmVnZElXaWl3ZWpTbElVY0t4TGJxaEZZa2xYaWJNWVdkdy1INlFOUXNTS2xjLUdqZDV0RWpvVTkwZnFtMTdDbFdzSDMtdjFHd0k2RUxCVnd5Z08xUXgzZWpuRFZNUl8yb2N6RnE5czMzUEJSSTV5Q19uNndGVURDXzBFejhBcUY3SldqNE1ndmhh?oc=5"
-      ],
-      "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
-      "devils_advocate": {
-        "priced_in_score": null,
-        "exhaustion_flag": null,
-        "latency_min": 495.4,
-        "counter_thesis": "DEGRADED — endogenous positioning unavailable or stale (>2h); refusing to default priced_in_score to 0.",
-        "missing_evidence": [
-          "fresh_nav_endogenous_ctx"
-        ],
-        "endogenous_refs": {}
-      },
-      "reaction": {
-        "band": "AMBIENT",
-        "veto_codes": [],
-        "rule_triggered": "DEFAULT_AMBIENT"
-      }
-    },
-    {
-      "cluster_id": "T-T09-0352",
-      "stream": "TIDE",
-      "lanes": [
-        "T09"
-      ],
-      "root_driver": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after strikes on Iran - South China Morning Post",
-      "news_type": "SOFT_CHATTER",
-      "source_tier": "UNVERIFIED",
-      "independent_sources_n": 1,
-      "sources": [
-        "gn_btc_breaking"
-      ],
-      "item_count": 2,
-      "earliest_pub_ts": 1798870622.0,
-      "earliest_pub_utc": "2027-01-02 06:17 UTC",
-      "earliest_pub_sgt": "2027-01-02 14:17 SGT",
-      "primary_urls": [
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWlJSQnNuUkdvYzB6dktrZWpQOHdpenI0OENMaHpuV2hlN2t1V3Z6d1FvSENHTnhMdVpPWTdDUkYxNmtNeTVsaktRSHNlRmRGMDJvZWdOUXktLTBRTUxMbzR0TTMxTEIxQ2JhVFhxNzNvbGFlYV9SV1hFaGtUb1hyOVhVNHlyYkU5X0p5TVBUMDVzR2ppVkwyc2RmLUI1bVc0WmJ4QWt0NGJIT01VOXpnU2hka1dTQkJEYnhxN0MyY3ZhTDFfdnNrekdydjREWjNtLTg5SXlqVQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWlJSQnNuUkdvYzB6dktrZWpQOHdpenI0OENMaHpuV2hlN2t1V3Z6d1FvSENHTnhMdVpPWTdDUkYxNmtNeTVsaktRSHNlRmRGMDJvZWdOUXktLTBRTUxMbzR0TTMxTEIxQ2JhVFhxNzNvbGFlYV9SV1hFaGtUb1hyOVhVNHlyYkU5X0p5TVBUMDVzR2ppVkwyc2RmLUI1bVc0WmJ4QWt0NGJIT01VOXpnU2hka1dTQkJEYnhxN0MyY3ZhTDFfdnNrekdydjREWjNtLTg5SXlqVdIB1wFBVV95cUxPUmMwT2NOQTRROE9qNDF2c3QzakkyZThlUDhFN0UyRUtLbGUwNlQ5ZnZ2Nl9sV0t5c3pVZHEweVhYZjVfNUpDMGlZdGl1YkRQbDJ2NTRtbkdRYV80a2N3QWhDbUR5Z3JuZzNtczcyMkROeW9NYVRBX2ZrZ0dRRmh6cmRyTy00YnZrVGl0LUhFck92dEdzVDVKN3ZqejJ2M21QUkowX3U1NlRxSkRiN05jMWpBRHZFUUFzWVV0ektwemR6SUkxNndmbk1sTGdUWlM5aU42TXNVMA?oc=5"
-      ],
-      "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
-      "devils_advocate": {
-        "priced_in_score": null,
-        "exhaustion_flag": null,
-        "latency_min": 126.3,
-        "counter_thesis": "DEGRADED — endogenous positioning unavailable or stale (>2h); refusing to default priced_in_score to 0.",
-        "missing_evidence": [
-          "fresh_nav_endogenous_ctx"
-        ],
-        "endogenous_refs": {}
-      },
-      "reaction": {
-        "band": "AMBIENT",
-        "veto_codes": [],
-        "rule_triggered": "DEFAULT_AMBIENT"
-      }
-    },
-    {
-      "cluster_id": "T-T09-6944",
-      "stream": "TIDE",
-      "lanes": [
-        "T09"
-      ],
-      "root_driver": "BTC price at 2 AM EST on Jan 2, 2027 - Robinhood",
-      "news_type": "SOFT_CHATTER",
-      "source_tier": "UNVERIFIED",
-      "independent_sources_n": 1,
-      "sources": [
-        "gn_btc_breaking"
-      ],
-      "item_count": 2,
-      "earliest_pub_ts": 1798866188.0,
-      "earliest_pub_utc": "2027-01-02 05:03 UTC",
-      "earliest_pub_sgt": "2027-01-02 13:03 SGT",
-      "primary_urls": [
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYmVhcS1Ca0paY2RRYlNPcEJ5bV8tNS11WU9WWVZaWFFMblhOT3FmdlJjUmh5QlM3VXNBQ0VnTDlqUmpUajB6ZmE2RG5IYmg3V1V2N21NOG4ycFhWeWFmdi1TVG42TmhxZHJqMENoaWFxcHA3Z3c2dDhzUUUwem96cGNTYk0tTmFJMlNMaGFLTzh5OGJoRDVBakh5ZG5wbzZwYjFQWGMwSlF3c1NOS2c?oc=5",
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVhqZU5nMnQwTmxGRi1oV0oxUzZNUUFIV0Y2bFROelBJdGNZdGdCSkhfRFFQaVZVXzBRVmlaTmFlTk5zVE9rZ1NHTlE2N0tHNnp5VThjMWNwRVpITV9GS1ZteDRYZ0dXUFlleVRORFJGUXMwSjFEdWhDLVBraldZUjhuajk3NGJmN2F2X0ZyLVEzY3lwUEFEM2ZremdIX09XWlFpYndtaWFsUDgxYWc?oc=5"
-      ],
-      "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
-      "devils_advocate": {
-        "priced_in_score": null,
-        "exhaustion_flag": null,
-        "latency_min": 200.2,
-        "counter_thesis": "DEGRADED — endogenous positioning unavailable or stale (>2h); refusing to default priced_in_score to 0.",
-        "missing_evidence": [
-          "fresh_nav_endogenous_ctx"
-        ],
-        "endogenous_refs": {}
-      },
-      "reaction": {
-        "band": "AMBIENT",
-        "veto_codes": [],
-        "rule_triggered": "DEFAULT_AMBIENT"
-      }
-    },
-    {
-      "cluster_id": "T-T01-1093",
-      "stream": "TIDE",
-      "lanes": [
-        "T01"
-      ],
-      "root_driver": "Morici: Fed’s misplaced optimism on inflation - Toledo Blade",
+      "root_driver": "Colombia’s Inflation Expected to Keep Rising Through First Half of 2027 - ColombiaOne.com",
       "news_type": "SOFT_CHATTER",
       "source_tier": "UNVERIFIED",
       "independent_sources_n": 1,
@@ -375,20 +226,20 @@
         "gn_macro_fed"
       ],
       "item_count": 8,
-      "earliest_pub_ts": 1798848000.0,
-      "earliest_pub_utc": "2027-01-02 00:00 UTC",
-      "earliest_pub_sgt": "2027-01-02 08:00 SGT",
+      "earliest_pub_ts": 1798887600.0,
+      "earliest_pub_utc": "2027-01-02 11:00 UTC",
+      "earliest_pub_sgt": "2027-01-02 19:00 SGT",
       "primary_urls": [
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeklFR0lsYzVqWUdLS2pDVjVKcXZRMnhzOGVtaDNhR2s3bmx4bjFGNENIUmdHLTJ5LVBQamxINzNNX2xhTjBUVWhuWldMakJyOEwydkZkOVdDVkFtbzNRZTZVMHZ1aDBuSW14UjVkeGpJVkJRWExfZkxyRFJVOHBDNGx0RjUxbmxVbjFIck05V2x4T1M3NEJ5YzNCUDNfN2QtTlpyeGNFZ1lKampSTUhJTG1kdEY4MkloWVFNSF9B?oc=5",
-        "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNDAxcS1aaW12a2tqeHF4bEVlYTFkR0ZOMzliQk1jYmI1OUtwd0Z3V1NZR3J4czhtcHFNSDNIaGxpRFZpdTZXRXBEMThHV0wwR2dMdDFfZHNHOHRXZVBJUEM5RHc5QXlVVy1rbzZDWUJaTnU1Qm5YdXVscm01V2pyR09FcjhRWTJ5WVFPVVQ5SnVIWkxYaHptOEhMR0RDMHQ2OGttTXlOay1ZWTFUV3ZRd21CZUlzeF9xdzRqcHJkNnNNQ1NReFpkMTJoTFc?oc=5",
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZThmbGRJZVp0T09YMkxaRTBnQjdmTHVTTGxRWVhEbjBwemtLZUEtSGJLSjZDb1IxSG1OcHBjZ0JXTWZBMzVRWlJ5OVB5WU9LR3dudllUYVhqYU1kY0FZU2VFSUhJdjZlNVpndmpQMGZJVWdHZmpsWFR0elBtRGFBczdpb0hPZkNpN2FLSVVIdEFzRk9WRTNyTWpJU1JlbkcyY1ZrUWJDRFZyRUhhZU5XTWVDbURoYnc?oc=5",
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX2xJYl9FcDB1Uk5kenlINjlnOFQ1NmliRmx1VlNjbnFQRUZpaXZXSjQxdkV3bVhGN0ZKZHVCbXE5ckNOZmNhODAzQTc5UkVIbWRJWXZ0YUFuY0ZPS0xRaF95dGlkb1JRU21LejRNYzBOMm5CZnNoWi1SaDdUdzl5YUpWMnFhbnF5RF96ZjdTSXFsaWpVRVV0dTZNY2EtM2hBeTh1ajdXOVFFcC1ncXBZ?oc=5"
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BVDgtc09yMS1DVXZxd2wzQkFRLS05SjhscXhnQjJZeDFFUU1HdENucE83RGp5TUYxZVZLaThHOE0yRWlacGRJbFl2dEpNcVMwSk0zU2t4TUoyT1gxcGZBNU41S3BHeF9MNGZlS0NlOGR6MXRQb1lV?oc=5",
+        "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUkpnOXpBOHJjSG1IaTBJQ1pmVlF5dHhaV0xuMUhfRlhkNk80N1ZMRVJXQnZRT1VwdC10X19jMDZ4eUNiWXZ3VUN4ay1VSG5pcmR5dWZ0UEpsQ014RzlQOTVDNVAybVdlQVlESVNVZGNFYkVVc2ZNTTN3QU96RHBNZEcxUmxKUTFVb2xwZVlDekhQaTVlS0xEZFNZS28wd2Q0MkdvbmRBbkRNSG9qa1lBVUlWcm1ZRzhnUWhrN2Z4SkpBYUVUNFpSTHpta1ppLUtmZ0tLdC03Z2hPSE4zMG5vTGVOSDUyQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZVdXYzNJbGlSbm95QXdsUnhHLXFGSnRfZzhOVzBwV3ItTnZMYXY2elduNUNFSzl5SkdneXpJZHdPd29wMUZILTdrLXplWFNkQ29WUFlLX3NlVEZwaEx4dkJFWjVhNjVRSEp6SmpDQ0ZPZXdFNzVzUHBSYjd4RzR6Z2Y4dkF6RHdZZHdyRzY5QUE0cVl1QzJNX2VJc3Z0SnpTckZRSGVkNjhiVTYzRUx6OUpXa2YtN1VxWmx5Z1FPYXN6QmFKaGVWSWZRTnc?oc=5",
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUVFsUGJjbkNtRE92cHBEbTJ6WXdVN2VEaTFaa1J5ZGVYcWN2Z3BsdGw2Wnd5Z1ZMN0JmdzNEYld2OXVxQnRFaWJHU3IyRmgyRE1MZTFISmZpa2F0WlJYX0haUldjbGdoVkc3UUxROVNyTmRRaV9kN1J0UGE4cVhyTFE0YVIyTUJ5ZU8wM04xRmNXazBKOHBTakpuTFpVN1Rub05LZzJEaXBWekluTmx0djJzbHpZZlhmTWgxMkZYMVE?oc=5"
       ],
       "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
       "devils_advocate": {
         "priced_in_score": null,
         "exhaustion_flag": null,
-        "latency_min": 503.4,
+        "latency_min": 283.2,
         "counter_thesis": "DEGRADED — endogenous positioning unavailable or stale (>2h); refusing to default priced_in_score to 0.",
         "missing_evidence": [
           "fresh_nav_endogenous_ctx"
@@ -402,31 +253,71 @@
       }
     },
     {
-      "cluster_id": "T-T09-6745",
+      "cluster_id": "T-T01-0506",
+      "stream": "TIDE",
+      "lanes": [
+        "T01"
+      ],
+      "root_driver": "President Donald Trump Just Called the Federal Reserve \"Our Country's Most Dangerous Enemy\" -- but He's Completely Missed the Mark on Inflation - Yahoo Finance",
+      "news_type": "SOFT_CHATTER",
+      "source_tier": "UNVERIFIED",
+      "independent_sources_n": 1,
+      "sources": [
+        "gn_macro_fed"
+      ],
+      "item_count": 2,
+      "earliest_pub_ts": 1798898761.0,
+      "earliest_pub_utc": "2027-01-02 14:06 UTC",
+      "earliest_pub_sgt": "2027-01-02 22:06 SGT",
+      "primary_urls": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMWtLTUhuLVNzOWxpWEgya2VON1BUcEhldVYtXzlyYjZpdDNIRDVkRV9EY2stNXVxSE9uZE1ZUjlXMjlpTmNPTTFZdThrWXVwaVg4dVV4R3dNVmtwN2xFRGc4Y3JoeW4wTU5PV3hoOXVYXzdPbTFISFhqMy1abko3RGdlclpzdmVBMDE1Mi1ua1JmTVlWc21zUUNHLTY5RTg4?oc=5",
+        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUTdxbkhlMEkwdlJSd3Zxc1lOdGxnTkYxeHJra3MzN2NreWduVmVXY0tMS2F2dFd1TFlqRTBueS1rSk9JdHdhel9lLWZSckZSZWZEcXhSbk9uVzB6OHVNM21RTHpCSkxBMmkzSGFqbzZIRmRXQnJJRXlXLWtDSHVnTDAwZE1zald6VWhqc0liMFhyaVhEY2xrbmlhVWVIVzBqUnRMSE5IVGJuNi1GbEFXZXBYTjU4MWNqa3FKOTdFWXNqX3FMdWh1R2ZISmU2T2VkWjVta2JjSDhRQVZjUEp6LXp3?oc=5"
+      ],
+      "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
+      "devils_advocate": {
+        "priced_in_score": null,
+        "exhaustion_flag": null,
+        "latency_min": 97.1,
+        "counter_thesis": "DEGRADED — endogenous positioning unavailable or stale (>2h); refusing to default priced_in_score to 0.",
+        "missing_evidence": [
+          "fresh_nav_endogenous_ctx"
+        ],
+        "endogenous_refs": {}
+      },
+      "reaction": {
+        "band": "AMBIENT",
+        "veto_codes": [],
+        "rule_triggered": "DEFAULT_AMBIENT"
+      }
+    },
+    {
+      "cluster_id": "T-T09-9754",
       "stream": "TIDE",
       "lanes": [
         "T09"
       ],
-      "root_driver": "BTC price at 10 PM EST on Jan 1, 2027 - Robinhood",
+      "root_driver": "BTC price at 10 AM EST on Jan 2, 2027 - Robinhood",
       "news_type": "SOFT_CHATTER",
       "source_tier": "UNVERIFIED",
       "independent_sources_n": 1,
       "sources": [
         "gn_btc_breaking"
       ],
-      "item_count": 2,
-      "earliest_pub_ts": 1798837438.0,
-      "earliest_pub_utc": "2027-01-01 21:03 UTC",
-      "earliest_pub_sgt": "2027-01-02 05:03 SGT",
+      "item_count": 4,
+      "earliest_pub_ts": 1798887848.0,
+      "earliest_pub_utc": "2027-01-02 11:04 UTC",
+      "earliest_pub_sgt": "2027-01-02 19:04 SGT",
       "primary_urls": [
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVFhDNjl1cnZPTmxtNXEyRmZTT2pVZHdRb1pVRnRTLTVDaUR1TnJMMTB3VjFUT0xKVXAxVjhPWnhzenNHbEpvQ2JZa2Y5N1Yxb0tUeG5aZ3JNbS1UQmpISU5vUHNCaDlxVmFnTzFtYlRMTUgwOTc1NmU4WGltR3pObFh0VDRRUVlUeFNSOWJISlllckVJUEZiZ0ZWUFhHRzgwZC00dkRYLU9tem82Qjcw?oc=5",
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM3RBb3hzTnBpbGtRZ0tDdFRPUjM5YWdJNWJkcGM4Vl9ud3U4Ml9UWERCV0pVSkoyN3NEZXhSRFI5SDFCQUdJNkNGUjc0V0J4YWhQeTlWSFktREZ0bVZEWG9Sd3FPRTZuVGlJLXlVaWgwVFY0WXIwNlA5Y0ZjVkljYS1aQS1sdkF5aFRKTU9zSkFMbndDSVZaU3JwVzlobklOLVotMFBndDhZSlU0bVE?oc=5"
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS3FWVHRPUHFyYTNqWjQ5QlJfT2dkWEVCNjNDUFlwTHh2WVZ4TDVsWTVtcW5yZ2NwQm9qZXdWOUtYN0JOeWNVaGVxWGREV284NW5BX3I2clVUNVVSSzdGckdTTVdPcS15OG5lbDl1WEcyT1VRaUxNNzZDSENJUk52UHZSNXQzOXhrRnNZc0MxY1BQbEhURjIxbEc3bWhSYWpYb1BVcE50Mm56cmlmN3lN?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU2RNWVBHbVpESGVuaWNCMHh2M0VNWnpaWUhNTU92QW14NS04cllaOEQwV2pGaXZycXR6TmoyVW1FVTh3ZV9lb0swWlRYSWNzMDBjWERFVUpRZ1dsVDJLQ0NfSUhwZlluV0xNbndmVmc3YVNjb2x2OEFQM3czbTRzSk1IekdjNUZvRExGVHExRWI1VElvSjlEbEZTVEh6WjdsMldXaUw1eHl6ZUR4a1E?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU3NfRUw5UVRYUjdOcDJJSXZ0ZXV3UlJ2LU96S0h2M0lRV0RsYVZ4WU5qRzFzdkZvMEl0bDQtU3JmVm01WGJqa2VvNlZROGlVemIxNnhnQmVfbmpGYTdyYlpDanFoaXFaZnkwSV9kOVo5cWEzaGI5MExwTzUwSlNFLUZUUmxodmw0OVpNX0E5b2hPcTQtZjRIRHdTamtIUy1VTWhyOUVucGNKdVVmMGc?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM25NbkdYZ0Y0dmM0SDBhcDUzVl9OUzhXeVU5eWI5U1BldVRpdkhPcFBuOENJRG56MjF6SUxJdzFYRFdQdE9mTGtqUkdyTDdmN2hWZHhBdG5pb0VvSWZZMlFrX3dndDROS2V6cHpPR0E4dnB2enctUUgyVGhXb1hyaVlUdVFZUnYyc0dtYi1FLXJqMGc1YkZuYzFkRFZ0UGNUOVZTUU9uS0hSMVV1UUE?oc=5"
       ],
       "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
       "devils_advocate": {
         "priced_in_score": null,
         "exhaustion_flag": null,
-        "latency_min": 679.4,
+        "latency_min": 279.0,
         "counter_thesis": "DEGRADED — endogenous positioning unavailable or stale (>2h); refusing to default priced_in_score to 0.",
         "missing_evidence": [
           "fresh_nav_endogenous_ctx"
@@ -440,31 +331,143 @@
       }
     },
     {
-      "cluster_id": "T-T06-6894",
+      "cluster_id": "T-T09-6898",
       "stream": "TIDE",
       "lanes": [
-        "T06"
+        "T09"
       ],
-      "root_driver": "Compliance without a rulebook: How OKX is preparing for crypto regulation - Compliance Week",
+      "root_driver": "Bitcoin is Predicted to Reach $ 50,684 By Jan 07, 2027 - Cryptonews.net",
       "news_type": "SOFT_CHATTER",
       "source_tier": "UNVERIFIED",
       "independent_sources_n": 1,
       "sources": [
-        "gn_crypto_regulation"
+        "gn_btc_breaking"
       ],
-      "item_count": 2,
-      "earliest_pub_ts": 1798850413.0,
-      "earliest_pub_utc": "2027-01-02 00:40 UTC",
-      "earliest_pub_sgt": "2027-01-02 08:40 SGT",
+      "item_count": 1,
+      "earliest_pub_ts": 1798898385.0,
+      "earliest_pub_utc": "2027-01-02 13:59 UTC",
+      "earliest_pub_sgt": "2027-01-02 21:59 SGT",
       "primary_urls": [
-        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkV3YndBajhIaG83Y3g1RnA5bERiQjRNNXNMSjZrSjU0SVZYeUVyQW85OUR1d1ZMbk1lcUhGc2pMUTFMbjJKUllqTXoxZUZOcDBram0tbWdsSGhpVUVHZWR6ZTFOOWRXTUp2UEtoMlpiVXNRRWZNcERSWjcxOEVLbnhMUUpVSEM2X1V5MDdjTVd6R20yTVpnRW1TVVE2OFlqaTFfUkN1TjRZZnNZRUstZHdtYmxITWNvSVFyUmxFV3JmM0U0Y25jYzNrQXZnN2J1ckdkdA?oc=5",
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNek5HLTkzV0VFUTQxQ0xhTVN1RFVPanhFTVN1MDNNb2phR3dRQWFVYzdOV296S2VYTGxBMnFfM0NnZzlEVXdfbWtmcXhUZ3VNOXZKRVNfU25peW80R3RMOWh5Y25iMVlxbDg0WmM4bk5DWFpYSU1Bb2ZWd2NfTF9DNU9oc091dmF2VG90VE4wNTAyTExSN0Jr?oc=5"
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90VGFmWW1wemlRTDNQOFlJOVl4NlAtOEJOcXM3WGVGTk5jZHBBYTZNbV9KR0VZRU5SRmx0RHBXYWV6WlVOMDMtR0NTcWc3Zkx5T3lyNjdfUmE?oc=5"
       ],
       "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
       "devils_advocate": {
         "priced_in_score": null,
         "exhaustion_flag": null,
-        "latency_min": 463.2,
+        "latency_min": 103.4,
+        "counter_thesis": "DEGRADED — endogenous positioning unavailable or stale (>2h); refusing to default priced_in_score to 0.",
+        "missing_evidence": [
+          "fresh_nav_endogenous_ctx"
+        ],
+        "endogenous_refs": {}
+      },
+      "reaction": {
+        "band": "AMBIENT",
+        "veto_codes": [],
+        "rule_triggered": "DEFAULT_AMBIENT"
+      }
+    },
+    {
+      "cluster_id": "T-T09-6914",
+      "stream": "TIDE",
+      "lanes": [
+        "T09"
+      ],
+      "root_driver": "Oil surges 10% in weekend trading as U.S., Israel attack Iran",
+      "news_type": "HARD_THREAT",
+      "source_tier": "FORENSIC_SECONDARY",
+      "independent_sources_n": 2,
+      "sources": [
+        "coindesk_all",
+        "gn_btc_breaking"
+      ],
+      "item_count": 2,
+      "earliest_pub_ts": 1798897663.0,
+      "earliest_pub_utc": "2027-01-02 13:47 UTC",
+      "earliest_pub_sgt": "2027-01-02 21:47 SGT",
+      "primary_urls": [
+        "https://www.coindesk.com/markets/2027/01/02/oil-surges-10-in-weekend-trading-on-hyperliquid-as-u-s-israel-attack-iran",
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNmhsNHoyM3VkdHhRR0RvMDBIem5RWjJQU01tc3c3cGdhUzA3QkhUekxfMnpqM1lfTnlialkwYTNmRGZwWFNlLWh6X3lpSEtYWGtCQ0xKaXU4a1BmTFlvemhmLWE0Rks2aWRYSGJoSnJIZFFMVlQ3eUprOUR0dEVpeGZsanB6a1JTZHVJbnpFSTdYRWN0QlA3QVZKSm1LUzgxVkpaVTg1X1puV0lCVTcwVEZLZklXMzRC?oc=5"
+      ],
+      "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
+      "devils_advocate": {
+        "priced_in_score": null,
+        "exhaustion_flag": null,
+        "latency_min": 115.4,
+        "counter_thesis": "DEGRADED — endogenous positioning unavailable or stale (>2h); refusing to default priced_in_score to 0.",
+        "missing_evidence": [
+          "fresh_nav_endogenous_ctx"
+        ],
+        "endogenous_refs": {}
+      },
+      "reaction": {
+        "band": "AMBIENT",
+        "veto_codes": [],
+        "rule_triggered": "DEFAULT_AMBIENT"
+      }
+    },
+    {
+      "cluster_id": "T-T09-7368",
+      "stream": "TIDE",
+      "lanes": [
+        "T09"
+      ],
+      "root_driver": "Bitcoin ETF Selling Falls 75%. Is a Relief Coming? - Yahoo Finance",
+      "news_type": "SOFT_CHATTER",
+      "source_tier": "UNVERIFIED",
+      "independent_sources_n": 1,
+      "sources": [
+        "gn_btc_breaking"
+      ],
+      "item_count": 1,
+      "earliest_pub_ts": 1798896199.0,
+      "earliest_pub_utc": "2027-01-02 13:23 UTC",
+      "earliest_pub_sgt": "2027-01-02 21:23 SGT",
+      "primary_urls": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMjR4NzE2cVo2ZUQxTlR3UU9reEF0UmlIb1FNRERhOEY1anM5ejFfYW5aeXNQNDE4UXNqVzZQdWptblVocmJEa3lid0RjcjEwbHpTbzFFbTBwQTdJdFgyV3M0cDRtWXBYUXAzVE1EdFJ4TkJMNTFCZDZWMjcyaWZxWTQ0VGgzdjNNS0QwZk1nU21SanhmNVBvQg?oc=5"
+      ],
+      "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
+      "devils_advocate": {
+        "priced_in_score": null,
+        "exhaustion_flag": null,
+        "latency_min": 139.8,
+        "counter_thesis": "DEGRADED — endogenous positioning unavailable or stale (>2h); refusing to default priced_in_score to 0.",
+        "missing_evidence": [
+          "fresh_nav_endogenous_ctx"
+        ],
+        "endogenous_refs": {}
+      },
+      "reaction": {
+        "band": "AMBIENT",
+        "veto_codes": [],
+        "rule_triggered": "DEFAULT_AMBIENT"
+      }
+    },
+    {
+      "cluster_id": "T-T05-5366",
+      "stream": "TIDE",
+      "lanes": [
+        "T05"
+      ],
+      "root_driver": "Bitcoin ETF End 2026 In The Red For The First Time - Cointribune",
+      "news_type": "SOFT_CHATTER",
+      "source_tier": "UNVERIFIED",
+      "independent_sources_n": 1,
+      "sources": [
+        "gn_btc_etf_institutional"
+      ],
+      "item_count": 1,
+      "earliest_pub_ts": 1798895100.0,
+      "earliest_pub_utc": "2027-01-02 13:05 UTC",
+      "earliest_pub_sgt": "2027-01-02 21:05 SGT",
+      "primary_urls": [
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY3NFNDBoamN1LU1xTFZqeEhBa2ZVU3laY0xvR2tERUczTjJfR01sN3hyZlpwTGtSWXhqamc0ZFM0RDNqaE9tQ2VrMEJYVHJldlBQVmpGU3lDdmluc1VHLS1ZRG5ZY3lXOEhTdlFaTHFWYlZiaGxTc1dYMVVCOG9JUWRITVJ4S293c1E?oc=5"
+      ],
+      "what_was_not_said": "Deterministic RSS clustering only — LLM verification disabled ($0 mode).",
+      "devils_advocate": {
+        "priced_in_score": null,
+        "exhaustion_flag": null,
+        "latency_min": 158.2,
         "counter_thesis": "DEGRADED — endogenous positioning unavailable or stale (>2h); refusing to default priced_in_score to 0.",
         "missing_evidence": [
           "fresh_nav_endogenous_ctx"
